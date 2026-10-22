@@ -1,0 +1,5 @@
+set(ALG_NAME tinyjambu)
+set(ALG_DIR lwc-finalists/tinyjambu)
+set(ALG_SRCS encrypt.c)
+set(ALG_API ON)
+include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

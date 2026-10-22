@@ -1,0 +1,18 @@
+# Fixed clock: the C6 default is already 160 MHz; stated so it cannot drift.
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_160=y
+
+# Commands are typed over the native USB port. On the C6 the default console is
+# UART0 and the USB port only gets an output-only secondary copy, so typed input
+# would be ignored. Make USB Serial/JTAG the primary console.
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+# The default is -Og (debug). Benchmark at -O2, as the x86 study did.
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_COMPILER_OPTIMIZATION_ASSERTIONS_SILENT=y
+
+# A run is a tight loop on the single core, which starves the idle task. The
+# idle-task watchdog would reset the chip within seconds.
+CONFIG_ESP_TASK_WDT_CHECK_IDLE_TASK_CPU0=n
+
+# No power management and no radio: a steady load for the meter.
+CONFIG_PM_ENABLE=n

@@ -1,0 +1,5 @@
+set(ALG_NAME grain)
+set(ALG_DIR lwc-finalists/grain-128aead)
+set(ALG_SRCS grain128aead-v2.c)
+set(ALG_API ON)
+include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

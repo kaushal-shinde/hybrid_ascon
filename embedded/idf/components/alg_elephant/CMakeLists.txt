@@ -1,0 +1,6 @@
+set(ALG_NAME elephant)
+set(ALG_DIR lwc-finalists/elephant)
+set(ALG_SRCS encrypt.c;spongent.c)
+set(ALG_API ON)
+set(ALG_DEFS PrintState=elephant_PrintState)
+include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

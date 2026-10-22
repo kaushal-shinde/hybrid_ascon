@@ -1,0 +1,11 @@
+STATS ascon  best of 8, 4096 B: enc 374953 cycles = 91.54 cyc/B   dec 380526 cycles = 92.90 cyc/B
+STATS sipcon64  best of 8, 4096 B: enc 288731 cycles = 70.49 cyc/B   dec 295063 cycles = 72.04 cyc/B
+STATS tinyjambu  best of 8, 4096 B: enc 1120205 cycles = 273.49 cyc/B   dec 1119259 cycles = 273.26 cyc/B
+STATS xoodyak  best of 8, 4096 B: enc 1737462 cycles = 424.19 cyc/B   dec 1725317 cycles = 421.22 cyc/B
+STATS giftcofb  best of 8, 4096 B: enc 9898348 cycles = 2416.59 cyc/B   dec 9899291 cycles = 2416.82 cyc/B
+STATS grain  best of 8, 4096 B: enc 46198713 cycles = 11278.98 cyc/B   dec 45734321 cycles = 11165.61 cyc/B
+STATS sparkle  best of 8, 4096 B: enc 469800 cycles = 114.70 cyc/B   dec 484795 cycles = 118.36 cyc/B
+STATS elephant  best of 8, 4096 B: enc 144147947 cycles = 35192.37 cyc/B   dec 144148641 cycles = 35192.54 cyc/B
+STATS isap  best of 8, 4096 B: enc 3201053 cycles = 781.51 cyc/B   dec 3199842 cycles = 781.21 cyc/B
+STATS photonbeetle  best of 8, 4096 B: enc 107358809 cycles = 26210.65 cyc/B   dec 107363698 cycles = 26211.84 cyc/B
+STATS romulus  best of 8, 4096 B: enc 16507492 cycles = 4030.15 cyc/B   dec 16546784 cycles = 4039.74 cyc/B

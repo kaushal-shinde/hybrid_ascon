@@ -1,0 +1,6 @@
+set(ALG_NAME romulus)
+set(ALG_DIR lwc-finalists/romulus)
+set(ALG_SRCS encrypt.c;decrypt.c;romulus_n_reference.c;skinny_reference.c)
+set(ALG_API ON)
+set(ALG_DEFS AddKey=rom_AddKey;MixColumn=rom_MixColumn;RC=rom_RC)
+include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)
