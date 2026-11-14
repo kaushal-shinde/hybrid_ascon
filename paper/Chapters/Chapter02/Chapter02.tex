@@ -1,0 +1,105 @@
+% Related work: context, competing constructions, and recent comparisons.
+\chapter{Related Work}
+\chaptermark{Related Work}
+\HRule\par\vspace{2cm}
+\label{sec:related}
+
+\section{Lightweight Cryptography}
+Lightweight cryptography addresses the implementation of cryptographic
+services on devices with limited processing capability, memory, circuit area
+and energy. Its objective is to reduce implementation cost while maintaining
+well-defined security requirements. The appropriate trade-off depends on the
+application: a small sensor may prioritize code size and energy per message,
+whereas a hardware accelerator may prioritize throughput and area efficiency.
+NIST's lightweight cryptography process evaluated authenticated encryption
+with associated data (AEAD), together with optional hashing, for these
+constrained environments \cite{nist-lwc-report,nist-lwc-final}.
+
+The resulting literature covers both construction design and implementation
+methodology. Sponge and duplex constructions provide a framework for
+absorbing data into a permutation state and producing cryptographic outputs
+\cite{sponge,duplex}. Hardware benchmarking introduced common interfaces and
+reported area, latency and throughput, while microcontroller studies examined
+execution cost and memory requirements \cite{lwc-api,mohajerani,renner}.
+These approaches establish that lightweight performance must be assessed
+against a stated platform, workload and implementation strategy. A fast
+software implementation need not yield the smallest or fastest hardware core.
+
+\section{Ascon and Its Competitors}
+Ascon combines a permutation-based construction with a compact substitution
+layer and word-wise linear diffusion. Dobraunig \emph{et al.}\ describe the
+Ascon v1.2 family and its authenticated-encryption and hashing designs
+\cite{caesar}. Following its selection in 2023, NIST published SP~800-232
+in August 2025, specifying Ascon-AEAD128, Ascon-Hash256, Ascon-XOF128 and
+Ascon-CXOF128 \cite{nist-sp800-232}. The standardized functions must be
+distinguished from earlier competition variants when comparing implementations.
+
+The other nine NIST finalists were Elephant, GIFT-COFB, Grain-128AEAD,
+ISAP, PHOTON-Beetle, Romulus, SPARKLE and its AEAD scheme SCHWAEMM,
+TinyJAMBU, and Xoodyak \cite{nist-lwc-final}. These candidates offer
+alternative design choices rather than interchangeable implementations of
+the same primitive. For example, Xoodyak uses the Cyclist construction with
+the Xoodoo permutation \cite{xoodyak}; ISAP emphasizes resistance to
+implementation attacks through its mode design \cite{isap}; and SPARKLE
+uses an ARX permutation built around the Alzette ARX-box
+\cite{sparkle,alzette}. Their differing internal structures motivate
+comparisons across execution speed, storage, circuit resources and timing.
+
+Ascon implementation studies also show that the architecture of a single
+algorithm can substantially change its cost. Gro\ss{} \emph{et al.}\ examined
+Ascon hardware implementations and side-channel behaviour \cite{gross}.
+Serialization, round-based processing and unrolling offer different balances
+between resource reuse and parallel execution. Consequently, Ascon's selection
+as a standard does not establish that every Ascon implementation outperforms
+every competing implementation on every device.
+
+\section{Recent Comparative Analysis with Ascon}
+\subsection{Comparisons Across the NIST Finalists}
+NIST's final-round report combines implementation evidence, public
+cryptanalysis and community feedback to explain the selection of Ascon
+\cite{nist-lwc-final}. Its accompanying software benchmarking framework
+provides implementations and results for all ten finalists on several
+microcontroller platforms \cite{nist-lwc-software}. This offers a useful
+reference for comparisons with Ascon while retaining the distinction between
+the algorithm and the particular implementation being tested.
+
+In 2025, Konstantopoulou \emph{et al.}\ reviewed FPGA and ASIC
+implementations of all ten finalists, including straightforward and optimized
+architectures \cite{lwc-hardware-review2025}. Their analysis characterizes
+Ascon as a balanced hardware choice and discusses how unrolling, pipelining
+and hardware reuse change the trade-offs of competing designs. For this
+thesis, the implication is that area and throughput should be interpreted
+together: a ranking assembled from different architectures or technologies
+cannot isolate the cost of a round-function change.
+
+\subsection{Software and Energy-Oriented Comparisons}
+Khan \emph{et al.}\ compared lightweight hash-function finalists using an
+AVR target and ChipWhisperer in 2025 \cite{khan-secrypt2025}. Their subsequent
+comparative preprint extends the evaluation to 22 hash functions and considers
+execution speed, memory footprint and energy through a composite E-RANK
+metric \cite{khan-hash-comparison2025}. These studies motivate reporting
+several implementation costs together. However, their hash-function workloads
+do not directly establish AEAD encryption or decryption rankings. In this
+thesis, both AEAD directions are therefore evaluated separately on ESP32-C6,
+and the CW-Lite energy model is identified explicitly in
+Chapter~\ref{sec:software}.
+
+\subsection{Recent Ascon Hardware Optimization}
+Mohamed \emph{et al.}\ presented a serialized Ascon hardware implementation
+in 2026 \cite{ascon-serialized2026}. The design reuses a single 5-bit S-box
+and processes the state over multiple cycles to target low-area and low-power
+applications. Its comparison with prior FPGA and ASIC implementations
+illustrates the resource-versus-latency trade-off within Ascon itself.
+It also highlights why a serialized core and a round-based core require
+architectural context before their performance figures are compared.
+
+Together, these studies motivate the evaluation adopted here. SipCon64 uses
+SipHash's SIPROUND \cite{siphash} in a modified Ascon-style AEAD construction
+with a narrower state; it is not an implementation of standardized Ascon.
+We compare it with Ascon-AEAD128 and the other nine finalists using reference
+C implementations on ESP32-C6 and FPGA implementations on Nexys A7.
+The comparison examines the implementation consequences of this design choice
+within the stated experimental conditions. Security properties of the modified
+construction require separate analysis, presented in
+Chapter~\ref{sec:security}, and do not follow from performance results or
+from the security of its components alone.

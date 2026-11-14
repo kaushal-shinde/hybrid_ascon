@@ -1,0 +1,24 @@
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+This thesis studies SipCon64, an experimental authenticated-encryption
+construction that combines an Ascon-inspired operating structure with the
+SIPROUND function of SipHash over a 256-bit state. It characterizes the
+selected reference implementations on an ESP32-C6 and eleven FPGA designs
+on a Nexys A7-100T, alongside diffusion and statistical randomness tests.
+
+On the ESP32-C6, SipCon64 requires 70.49 encryption cycles per byte compared
+with Ascon's 91.54 in the tested reference-C build, with retained code and
+read-only data of 4,342 and 28,166 bytes, respectively. At a common 10~MHz
+FPGA clock, the complete SipCon64 benchmark design uses 6,560 LUTs compared
+with Ascon's 7,024, while their measured 64-byte workload throughputs are
+47.848 and 58.178~Mbit/s. These results describe implementation trade-offs
+under the stated workloads and measurement boundaries.
+
+CW-Lite traces are used for relative leakage statistics and explicitly
+assumption-based RMS calculations; these do not measure absolute power or
+energy. Round-wise avalanche, the strict avalanche criterion and all fifteen
+SP~800-22 test families are examined, with individual subtest failures
+reported. Published SipHash cryptanalysis provides context for the six- and
+ten-round choices, while dedicated analysis of SipCon64's full AEAD security
+remains necessary.
+\cleardoublepage

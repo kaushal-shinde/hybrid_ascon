@@ -1,0 +1,12 @@
+algorithm,core_register_path_ns,startpoint,endpoint
+ascon,6.434,core/rc_reg[2]/C,core/st_reg[117]/D
+sipcon64,9.609,core/st_reg[129]/C,core/st_reg[250]/D
+tinyjambu,5.894,core/FSM_onehot_fsm_reg[15]/C,core/s3_reg[31]/D
+xoodyak,12.011,core/byte_off_reg[2]/C,core/a_reg[6][10]/D
+giftcofb,14.707,core/chunk_len_reg[3]/C,core/gs_reg[1][19]/D
+grain,6.986,core/FSM_sequential_fsm_reg[0]/C,core/FSM_sequential_fsm_reg[0]/D
+sparkle,18.771,core/pi_reg[2]/C,core/x1_reg[11]/D
+elephant,23.709,core/pt_len_reg[7]/C,core/fsm_reg[0]/D
+isap,13.158,core/fsm_reg[4]/C,core/perm_state_reg[110]/D
+photonbeetle,12.201,core/ad_len_reg[1]/C,core/state_reg[243]/D
+romulus,10.719,core/ad_rem_reg[15]/C,core/tbc_T_reg[120]/D

@@ -1,0 +1,26 @@
+{
+  "algorithm": "isap",
+  "algorithm_id": 9,
+  "target_hz": 10000000,
+  "capture_phase": "full-operation",
+  "initialization_definition": "Last nonce word and initial nonce-based MAC-state permutation; excludes later key-dependent rekeying",
+  "post_init_hold_cycles": 0,
+  "sources": {
+    "hardware/rtl/isap_lwc.v": "821a793e9911e7c3da5ddf7ecd910c17b04a3e1d01b47664b59da145ef97e677",
+    "chipwhisperer/fpga-experiment/build/isap/dataset_top.v": "c7c65b69fb5239eb6fe4b9d3672d70c5a61b11507611a2aa1fe372900306af7d",
+    "chipwhisperer/fpga-experiment/build/isap/cipher.v": "d7e9c008aa0c26f81b452f44fead7282f5b2d6736a91dce9dad38cfe542a352f",
+    "dataset-generation/host/patches.py": "779b22c26492060386a4f8ea028b3bc099a357edb6d2ac1a050689ffc92b76a8",
+    "dataset-generation/host/prepare_fpga.py": "4a27e47ff9e2655cde64554c7b915856adf45538a5f441b0232e3a82bda36faa",
+    "dataset-generation/host/initialization.py": "92776ad977ded765cee1e79afdc8dad3b13566f89be3e09c28c5d0a20db811e8",
+    "dataset-generation/fpga/constraints/nexys-a7-100t.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+    "chipwhisperer/fpga-experiment/build/isap/rtl/lwc_adapter.v": "57fd10df113f2bc364c0bbafc1f924559209c127a14bac73ec34b6c9b99317d4",
+    "chipwhisperer/fpga-experiment/build/isap/rtl/block_adapter.v": "150497a49a1522a8479d5cadadcde1b206d681f17de803217459f38b4252b906",
+    "chipwhisperer/fpga-experiment/build/isap/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1",
+    "chipwhisperer/fpga-experiment/build/isap/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+    "chipwhisperer/fpga-experiment/build/isap/rtl/control.v": "a26cd161788c45ea72c05ecadff633e8761bbab7fa7689ec9c21815b40c25230",
+    "chipwhisperer/fpga-experiment/prepare.py": "dc3cf53ba9cd0f3cd2197477eb088e2a9110474a8f648966e15ebd45e2359fdd"
+  },
+  "protocol": "FB-v1",
+  "message_bytes": 64,
+  "ad_bytes": 16
+}

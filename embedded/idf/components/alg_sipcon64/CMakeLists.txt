@@ -1,5 +1,5 @@
 set(ALG_NAME sipcon64)
-set(ALG_DIR sipcon64)
+set(ALG_DIR algorithms/sipcon64)
 set(ALG_SRCS sipcon64.c)
 set(ALG_API OFF)
 set(ALG_DEFS KEYBYTES=16;NPUBBYTES=16;ABYTES=16;ENCRYPT_FN=sipcon64_aead_encrypt;DECRYPT_FN=sipcon64_aead_decrypt)

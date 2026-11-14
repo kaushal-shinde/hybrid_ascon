@@ -1,0 +1,13 @@
+{
+  "ascon-aead128": "algorithms/ascon-aead128",
+  "sipcon64": "algorithms/sipcon64",
+  "siphash": "algorithms/siphash",
+  "lwc-finalists": "algorithms/lwc-finalists",
+  "verilog": "hardware/rtl",
+  "flow": "hardware/flow",
+  "graphs": "hardware/graphs",
+  "RESULTS.md": "reports/hardware-results.md",
+  "SOFTWARE-RESULTS.md": "reports/software-results.md",
+  "hardware_analysis.xlsx": "reports/hardware-analysis.xlsx",
+  "software_analysis.xlsx": "reports/software-analysis.xlsx"
+}

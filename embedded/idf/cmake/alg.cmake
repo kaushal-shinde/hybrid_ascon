@@ -10,7 +10,7 @@
 #              OFF -> pass sizes and function names explicitly (sipcon64)
 #   ALG_DEFS   any extra -D renames for colliding internal symbols
 # and then include()s this file. Sources are used in place: nothing in
-# lwc-finalists/ or the other vendored directories is copied or edited.
+# algorithms/lwc-finalists/ or the other vendored directories is copied or edited.
 
 get_filename_component(REPO "${CMAKE_CURRENT_LIST_DIR}/../../.." ABSOLUTE)
 set(ALG_SRCDIR "${REPO}/${ALG_DIR}")
@@ -25,7 +25,7 @@ list(APPEND _abs "${REPO}/software/bench/wrap/wrapper.c")
 idf_component_register(SRCS ${_abs})
 
 target_include_directories(${COMPONENT_LIB} PRIVATE
-  "${ALG_SRCDIR}" "${REPO}/lwc-finalists")
+  "${ALG_SRCDIR}" "${REPO}/algorithms/lwc-finalists")
 
 # Vendored reference code: old C. GCC 15 defaults to C23, where empty
 # parameter lists and implicit declarations are errors, so pin C11, and silence

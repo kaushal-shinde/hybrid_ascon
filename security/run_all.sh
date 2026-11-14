@@ -17,7 +17,7 @@
 #
 # Stages 1 and 2 exist because everything after them is only as good as the
 # harness producing it. Stage 1 pins the reference implementation to frozen
-# vectors, so an edit to ../sipcon64/sipcon64.c invalidates the run instead of
+# vectors, so an edit to ../algorithms/sipcon64/sipcon64.c invalidates the run instead of
 # silently changing what was measured. Stage 2 proves the statistical suite
 # accepts a CSPRNG and rejects streams known to be weak, including a 1-round
 # SipCon64.
@@ -40,7 +40,7 @@ STREAMS=streams
 mkdir -p build "$RESULTS" "$STREAMS" graphs
 
 CC_OPTS="-O3 -march=native -Wall -Wextra"
-REF=../sipcon64/sipcon64.c
+REF=../algorithms/sipcon64/sipcon64.c
 
 echo "=== 0. build ==================================================="
 gcc $CC_OPTS -fopenmp -o build/avalanche    src/avalanche.c    $REF -lm

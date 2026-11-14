@@ -6,7 +6,7 @@
  * confident numbers about nothing, so this runs first in run_all.sh and the
  * pipeline stops if any check fails.
  *
- * The two frozen vectors below were generated from ../../sipcon64/sipcon64.c
+ * The two frozen vectors below were generated from ../../algorithms/sipcon64/sipcon64.c
  * on 2026-10-01 and pinned here deliberately. If the reference implementation
  * is ever edited, these fail and every measurement in this directory is
  * correctly invalidated rather than silently describing a different function.

@@ -15,7 +15,7 @@ fifteen tests while still falling to differential, linear, cube or algebraic
 attacks, none of which these tests look for. What follows establishes that
 SipCon64 has no gross statistical defect and locates the round at which its
 diffusion saturates. The statement in
-[`../sipcon64/README.md`](../sipcon64/README.md) — that the construction has had
+[`../algorithms/sipcon64/README.md`](../algorithms/sipcon64/README.md) — that the construction has had
 **no dedicated cryptanalysis** — is exactly as true after this work as before
 it, and `../RESULTS.md` §8.3 caveat 12 is not discharged by anything here.
 
@@ -361,8 +361,8 @@ and neither is near the threshold the verdict depends on.
    §4.1 but not cross-checked against NIST's `assess`, which is unavailable
    here. The validation is strong evidence of correctness; it is not the same
    as matching the reference implementation vector-for-vector.
-7. **This measures the reference C**, the same code `../SOFTWARE-RESULTS.md`
-   profiles. The Verilog in `../verilog/` was not re-tested here, and
+7. **This measures the reference C**, the same code `../reports/software-results.md`
+   profiles. The Verilog in `../hardware/rtl/` was not re-tested here, and
    `../RESULTS.md` §1.1 still records the hybrid's RTL as the least-verified
    design in that file.
 
@@ -416,7 +416,7 @@ version of the cipher itself. The construction has no gross statistical defect.
 
 | what | how |
 |---|---|
-| permutation & AEAD under test | [`../sipcon64/sipcon64.c`](../sipcon64/sipcon64.c), linked in and called directly — not re-implemented |
+| permutation & AEAD under test | [`../algorithms/sipcon64/sipcon64.c`](../algorithms/sipcon64/sipcon64.c), linked in and called directly — not re-implemented |
 | reference pinned by | `src/selftest.c`, frozen `p^12` and AEAD vectors (15 checks, `results/selftest.txt`) |
 | avalanche / SAC / word diffusion | `src/avalanche.c`, 32 768 samples, seed 20260929 |
 | AEAD avalanche | `src/avalanche.c`, 2 048 samples, seed 20260929 |
@@ -426,7 +426,7 @@ version of the cipher itself. The construction has no gross statistical defect.
 
 **Tools:** GCC 13.3.0 (`-O3 -march=native -fopenmp`), Python 3.12.4, numpy
 2.0.2, scipy 1.14.1. Machine: Intel Core i7-6700, 8 threads — the same host as
-`../SOFTWARE-RESULTS.md`.
+`../reports/software-results.md`.
 
 Reproduce with `./run_all.sh` (~12 min). Every stream is regenerated from seed
 20260929, so `streams/` is not version-controlled; `results/` and `graphs/`

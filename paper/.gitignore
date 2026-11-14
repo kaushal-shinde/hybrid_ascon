@@ -7,3 +7,9 @@
 *.toc
 *.synctex.gz
 main.pdf
+
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+IITG_Thesis.pdf

@@ -1,5 +1,5 @@
 set(ALG_NAME xoodyak)
-set(ALG_DIR lwc-finalists/xoodyak)
+set(ALG_DIR algorithms/lwc-finalists/xoodyak)
 set(ALG_SRCS encrypt.c;Xoodyak.c;Xoodoo-reference.c)
 set(ALG_API ON)
 include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

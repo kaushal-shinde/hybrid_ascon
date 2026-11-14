@@ -5,7 +5,7 @@ NIST SP 800-22 Rev. 1a statistical test suite, implemented for this project.
 All fifteen tests of the specification are here. The suite is implemented
 rather than installed because NIST's `assess` reference binary is not packaged
 for this machine, and the repository's convention is that the tooling behind a
-number lives next to the number (see ../../flow/ and ../../software/bench/).
+number lives next to the number (see ../../hardware/flow/ and ../../software/bench/).
 
 Being a from-scratch implementation, it is validated before it is trusted --
 see validate_sts.py, which runs it on streams whose verdict is known in advance

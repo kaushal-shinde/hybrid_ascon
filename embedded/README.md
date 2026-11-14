@@ -23,6 +23,7 @@ default console is UART0 and typed input over USB would be ignored).
 | command | effect |
 |---|---|
 | `<algo> enc\|dec [size] [secs]` | run that operation on `size`-byte messages (default 4096, max 16384), either 100 calls (default) or `secs` seconds (1-3600); stops by itself, or type `stop`. Prints bytes, calls and time. |
+| `sim <algo> enc\|dec [N]` | fixed set: N calls (default 10,000, max 10,000,000) of 1500 B, enc and dec run separately; stops by itself and prints bytes, calls and time |
 | `stop` / `idle` | end the run; the CPU idles (the meter baseline) |
 | `busy` | tight loop with no crypto |
 | `stats <algo>` | cycles/byte, encrypt and decrypt (not for the meter run) |

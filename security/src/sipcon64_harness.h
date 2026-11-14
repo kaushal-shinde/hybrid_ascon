@@ -2,7 +2,7 @@
  * Shared definitions for the SipCon64 security harness.
  *
  * The permutation and the AEAD come straight from the project's own reference
- * implementation, ../../sipcon64/sipcon64.c, which is linked in. Nothing is
+ * implementation, ../../algorithms/sipcon64/sipcon64.c, which is linked in. Nothing is
  * re-implemented here: the thing measured is the artefact the rest of the
  * project builds, simulates and ships, so a result here cannot drift away from
  * a second private copy of the cipher.
@@ -27,7 +27,7 @@
 #include <stdint.h>
 #include <string.h>
 
-#include "../../sipcon64/sipcon64.h"
+#include "../../algorithms/sipcon64/sipcon64.h"
 
 #define SEC_WORDS SIPCON64_STATEWORDS      /* 4 */
 #define SEC_BITS (SEC_WORDS * 64)          /* 256 */

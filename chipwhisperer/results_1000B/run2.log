@@ -1,0 +1,39 @@
+(ChipWhisperer Scope WARNING|File _OpenADCInterface.py:957) Unexpected sync byte in processData(): 0x2
+(ChipWhisperer Scope ERROR|File OpenADC.py:824) Received fewer points than expected: 0 vs 24400
+scope.gain.mode                          changed from low                       to high                     
+scope.gain.gain                          changed from 0                         to 30                       
+scope.gain.db                            changed from 5.5                       to 24.8359375               
+scope.adc.basic_mode                     changed from low                       to rising_edge              
+scope.adc.samples                        changed from 24400                     to 5000                     
+scope.adc.trig_count                     changed from 293870279                 to 304342839                
+scope.clock.adc_src                      changed from clkgen_x1                 to clkgen_x4                
+scope.clock.adc_freq                     changed from 29538471                  to 29538459                 
+scope.clock.adc_rate                     changed from 29538471.0                to 29538459.0               
+scope.clock.clkgen_div                   changed from 1                         to 26                       
+scope.clock.clkgen_freq                  changed from 192000000.0               to 7384615.384615385        
+scope.io.tio1                            changed from serial_tx                 to serial_rx                
+scope.io.tio2                            changed from serial_rx                 to serial_tx                
+scope.io.hs2                             changed from None                      to clkgen                   
+scope.io.tio_states                      changed from (1, 0, 0, 0)              to (0, 1, 0, 0)             
+ascon enc: already captured, kept
+ascon dec: already captured, kept
+sipcon64 enc: already captured, kept
+{'algo': 'sipcon64', 'mode': 'dec', 'size': 1000, 'n': 999, 'mean': 0.0024810491443672156, 'std': 0.001993943420270187, 'p2p': 0.2823282266641642}
+{'algo': 'tinyjambu', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.0024774490906762296, 'std': 0.0014132638995028944, 'p2p': 0.1707880859375}
+{'algo': 'tinyjambu', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024681064293032785, 'std': 0.0014292688079842802, 'p2p': 0.176494140625}
+{'algo': 'xoodyak', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.002469930920210041, 'std': 0.0014327619777448764, 'p2p': 0.1754599609375}
+{'algo': 'xoodyak', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.002463978091380635, 'std': 0.0014401024465274426, 'p2p': 0.1782744140625}
+{'algo': 'giftcofb', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.0024625584736808403, 'std': 0.0014552872067043001, 'p2p': 0.1757275390625}
+{'algo': 'giftcofb', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024659495869620903, 'std': 0.001433867402943528, 'p2p': 0.17190234375}
+{'algo': 'grain', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.0024579063540599386, 'std': 0.0014601828053251327, 'p2p': 0.175728515625}
+{'algo': 'grain', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024695054351306354, 'std': 0.0014558773834229236, 'p2p': 0.1759755859375}
+{'algo': 'sparkle', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.002470263511782787, 'std': 0.0020185434037111503, 'p2p': 0.3026669921875}
+{'algo': 'sparkle', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024659813652663934, 'std': 0.002000118018955541, 'p2p': 0.2859501953125}
+{'algo': 'elephant', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.00246860595703125, 'std': 0.0014322661558640653, 'p2p': 0.1732333984375}
+{'algo': 'elephant', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024393089219390367, 'std': 0.0014465381116785772, 'p2p': 0.17406640625}
+{'algo': 'isap', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.0024210441614369877, 'std': 0.0014343006093990739, 'p2p': 0.1745341796875}
+{'algo': 'isap', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024365596983862703, 'std': 0.0014527061961182933, 'p2p': 0.179240234375}
+{'algo': 'photonbeetle', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.0024427861648309425, 'std': 0.0014768818515673058, 'p2p': 0.1801513671875}
+{'algo': 'photonbeetle', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024460809826460043, 'std': 0.0014737309238292244, 'p2p': 0.1798837890625}
+{'algo': 'romulus', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.0024320424964779713, 'std': 0.001460180642015845, 'p2p': 0.1792470703125}
+{'algo': 'romulus', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.00242405261430584, 'std': 0.001454607536742242, 'p2p': 0.178021484375}

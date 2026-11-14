@@ -6,7 +6,7 @@ Verilog headers) into one final results.csv for the software analysis."""
 import csv, json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = "/home/nesec/Desktop/projects/ascon hybrid/software/results.csv"
+OUT = os.path.join(HERE, "..", "results.csv")
 
 raw = {}
 with open(os.path.join(HERE, "raw_results.csv")) as f:
@@ -91,7 +91,7 @@ print("wrote", OUT)
 
 # throughput curve: same display names as SPEC above, copied alongside
 # results.csv so it has one home next to the dataset it complements
-CURVE_OUT = "/home/nesec/Desktop/projects/ascon hybrid/software/curve_results.csv"
+CURVE_OUT = os.path.join(HERE, "..", "curve_results.csv")
 name_by_label = {label: spec[0] for label, spec in SPEC.items()}
 with open(os.path.join(HERE, "curve_results.csv")) as f, \
      open(CURVE_OUT, "w", newline="") as out:

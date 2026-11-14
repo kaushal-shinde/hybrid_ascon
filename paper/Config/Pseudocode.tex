@@ -1,0 +1,45 @@
+\newcounter{alg}[chapter]
+\renewcommand{\thealg}{\thechapter.\arabic{alg}}
+\newcounter{algln}
+\newlength{\algnumw}\setlength{\algnumw}{1.6em}   % line-number gutter
+\newlength{\alggap}\setlength{\alggap}{0.45em}    % gutter -> text gap
+\newlength{\algind}\setlength{\algind}{1.0em}     % one indent level
+%%% Wrapped in a minipage so the block is an unbreakable box: an algorithm
+%%% that does not fit in the remaining column moves to the next column whole,
+%%% instead of splitting and leaving a headerless remainder behind.
+\newenvironment{algo}[1]{%
+  \par\addvspace{6pt}\refstepcounter{alg}\setcounter{algln}{0}%
+  \noindent\begin{minipage}{\columnwidth}%
+  \hrule height0.9pt\relax
+  \vspace{1.5pt}%
+  \noindent\textbf{Algorithm~\thealg}\quad #1\par
+  \vspace{1pt}%
+  \hrule height0.4pt\relax
+  \vspace{1.5pt}%
+  \small\parindent=0pt\parskip=0pt\obeylines
+}{%
+  \par\vspace{1.5pt}%
+  \hrule height0.9pt\relax
+  \end{minipage}%
+  \par\addvspace{6pt}%
+}
+%%% \aln[n] starts a numbered line indented n levels; wrapped text hangs to
+%%% the text column. \aunn[n] is the same but unnumbered.
+\newcommand{\aln}[1][0]{%
+  \hangindent=\dimexpr\algnumw+\alggap+#1\algind\relax \hangafter=1
+  \stepcounter{algln}%
+  \makebox[\algnumw][r]{\footnotesize\thealgln:}\hspace{\alggap}%
+  \hspace*{#1\algind}\ignorespaces}
+\newcommand{\aunn}[1][0]{%
+  \hangindent=\dimexpr\algnumw+\alggap+#1\algind\relax \hangafter=1
+  \makebox[\algnumw][r]{}\hspace{\alggap}\hspace*{#1\algind}\ignorespaces}
+%%% Require/Ensure sit flush left -- no number gutter -- with wrapped text
+%%% hanging to the text column, as in the algorithmic package.
+\newcommand{\areq}[1]{\hangindent=\dimexpr\algnumw+\alggap\relax\hangafter=1\textbf{Require:} #1\ignorespaces}
+\newcommand{\aens}[1]{\hangindent=\dimexpr\algnumw+\alggap\relax\hangafter=1\textbf{Ensure:} #1\ignorespaces}
+%%% Phase headings sit flush left, starting in the number margin, and
+%%% label the numbered lines that follow them.
+\newcommand{\aphase}[1]{\hangindent=\dimexpr\algnumw+\alggap\relax\hangafter=1\textit{#1}:}
+\newcommand{\kw}[1]{\textbf{#1}}
+\newcommand{\cmt}[1]{{\itshape\,$\triangleright$ #1}}
+

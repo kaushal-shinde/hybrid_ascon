@@ -1,5 +1,5 @@
 set(ALG_NAME sparkle)
-set(ALG_DIR lwc-finalists/sparkle)
+set(ALG_DIR algorithms/lwc-finalists/sparkle)
 set(ALG_SRCS encrypt.c;sparkle_ref.c)
 set(ALG_API ON)
 include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

@@ -1,0 +1,64 @@
+scope.gain.mode                          changed from low                       to high                     
+scope.gain.gain                          changed from 0                         to 30                       
+scope.gain.db                            changed from 5.5                       to 24.8359375               
+scope.adc.basic_mode                     changed from low                       to rising_edge              
+scope.adc.samples                        changed from 24400                     to 5000                     
+scope.adc.trig_count                     changed from 501688150                 to 512406072                
+scope.clock.adc_src                      changed from clkgen_x1                 to clkgen_x4                
+scope.clock.adc_freq                     changed from 28591907                  to 29538459                 
+scope.clock.adc_rate                     changed from 28591907.0                to 29538459.0               
+scope.clock.clkgen_div                   changed from 1                         to 26                       
+scope.clock.clkgen_freq                  changed from 192000000.0               to 7384615.384615385        
+scope.io.tio1                            changed from serial_tx                 to serial_rx                
+scope.io.tio2                            changed from serial_rx                 to serial_tx                
+scope.io.hs2                             changed from None                      to clkgen                   
+scope.io.tio_states                      changed from (1, 0, 0, 0)              to (0, 1, 0, 0)             
+{'algo': 'ascon', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.002483292456454918, 'std': 0.002012833159531728, 'p2p': 0.2880224609375}
+{'algo': 'ascon', 'mode': 'dec', 'size': 1000, 'n': 1000, 'mean': 0.0024677209272540982, 'std': 0.001934500475733584, 'p2p': 0.2297734375}
+{'algo': 'sipcon64', 'mode': 'enc', 'size': 1000, 'n': 1000, 'mean': 0.00247212170210041, 'std': 0.002023886012459147, 'p2p': 0.32408984375}
+Traceback (most recent call last):
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/bench/capture.py", line 106, in <module>
+    main()
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/bench/capture.py", line 84, in main
+    tr = capture_set(scope, args.traces)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/bench/capture.py", line 55, in capture_set
+    if scope.capture():              # True on timeout
+       ^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/capture/scopes/OpenADC.py", line 876, in capture
+    b = self._capture_read(samples)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/capture/scopes/OpenADC.py", line 820, in _capture_read
+    self.data_points = self.sc.readData(num_points)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/capture/scopes/_OpenADCInterface.py", line 875, in readData
+    data = self.sendMessage(CODE_READ, "ADCREAD_ADDR", None, False, bytesToRead + 1)  # BytesPerPackage)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/capture/scopes/_OpenADCInterface.py", line 290, in sendMessage
+    return self.msg_read(address, maxResp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/capture/scopes/_OpenADCInterface.py", line 214, in msg_read
+    data = self.serial.cmdReadMem(address, max_resp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/hardware/naeusb/naeusb.py", line 889, in cmdReadMem
+    return self.usbserializer.cmdReadMem(addr, dlen)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/hardware/naeusb/naeusb.py", line 637, in cmdReadMem
+    data = self._cmd_readmem_bulk(addr, dlen)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/hardware/naeusb/naeusb.py", line 626, in _cmd_readmem_bulk
+    return self._bulk_read(dlen, None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/chipwhisperer/hardware/naeusb/naeusb.py", line 584, in _bulk_read
+    return self.handle.bulkRead(self.rep, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/usb1/__init__.py", line 1488, in bulkRead
+    transferred = self._bulkTransfer(endpoint, data, length, timeout)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/usb1/__init__.py", line 1434, in _bulkTransfer
+    mayRaiseUSBError(libusb1.libusb_bulk_transfer(
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/usb1/__init__.py", line 129, in mayRaiseUSBError
+    __raiseUSBError(value)
+  File "/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/.venv/lib/python3.12/site-packages/usb1/__init__.py", line 121, in raiseUSBError
+    raise __STATUS_TO_EXCEPTION_DICT.get(value, __USBError)(value)
+usb1.USBErrorIO: LIBUSB_ERROR_IO [-1]

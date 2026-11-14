@@ -1,0 +1,170 @@
+% Sources: chipwhisperer/fpga-experiment/runs/
+% batch64-ad16-N10000-20261110/{run-log.csv,core-timing.csv,*/batch-results.json}
+% paper-rms-64-ad16-10captures-20261111/paper-method-estimates.csv
+\chapter{Hardware Analysis}
+\chaptermark{Hardware Analysis}
+\HRule\par\vspace{2cm}
+\label{sec:hardware-analysis}
+
+\section{Implementation and Measurement Setup}
+We implemented the eleven AEAD designs on a Digilent Nexys A7-100T with
+Xilinx Artix-7 device \texttt{xc7a100tcsg324-1}, using Vivado 2026.1 for
+synthesis, placement and routing. Each build contains the cipher, its
+interface adapter, input/output registers, UART controller, batch counters
+and clock/reset circuitry. The target operates at a nominal 10~MHz; the
+exported clock measured through CW-Lite was approximately 10.0004~MHz.
+
+Each algorithm processes 64-byte messages and 16-byte associated data, with
+native nonce and tag lengths. A local FPGA controller performs 10,000
+encryptions and 10,000 decryptions in separate batches, for 220,000 timed
+operations across the eleven algorithms. Inputs are loaded once per batch;
+UART commands and output transfers are outside the hardware timing interval.
+The same input is repeated for performance measurement, not as a varying-input
+security dataset or a nonce-use recommendation.
+
+\section{Area, Timing and Throughput}
+Table~\ref{tab:nexys-performance} reports routed design LUTs and the data-path
+delay of the worst-slack register-to-register setup path with both endpoints
+inside the cipher core.LUT counts include the complete
+benchmark wrapper and are therefore not isolated cipher areas; the designs
+also use different native interfaces and adapters.
+
+The 10~MHz clock is common to all tests. A path delay extracted from a design
+routed at this clock is not a timing-closure search for maximum frequency;
+we do not infer maximum frequency by simply taking its reciprocal.
+
+For $N=10\,000$ operations, a hardware batch count $C_B$ and nominal clock
+$f=10^7$~Hz, we calculate
+\begin{equation}
+t_B=\frac{C_B}{f},\qquad
+\overline{t}=\frac{t_B}{N},\qquad
+\mathcal{T}_{\mathrm{HW}}=\frac{512N}{t_B}\quad\text{bits/s}.
+\label{eq:hardware-throughput}
+\end{equation}
+The 512 payload bits exclude AD, nonce and tag. Batch time includes local
+restart gaps; summed adapter-operation time is recorded separately. These
+are means derived from one fixed-count batch per direction, not statistics
+across independently repeated batches.
+
+\begin{table}[H]
+\centering
+\caption[Nexys A7 implementation and throughput]{Nexys A7 results at nominal 10~MHz: 10,000 operations per direction,
+64-byte payload and 16-byte AD. LUTs include the wrapper; delay is restricted
+to synchronous register data paths inside the core.}
+\label{tab:nexys-performance}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+& Design & Core path & \multicolumn{2}{c}{Throughput (Mbit/s)}\\
+Algorithm & LUTs & (ns) & Enc. & Dec.\\
+\hline
+Ascon-AEAD128 & 7,024 & 6.434 & 58.178 & 58.178 \\
+SipCon64 & 6,560 & 9.609 & 47.848 & 47.848 \\
+TinyJAMBU & 12,163 & 5.894 & 6.059 & 6.059 \\
+Xoodyak & 13,346 & 12.011 & 32.819 & 31.800 \\
+GIFT-COFB & 13,102 & 14.707 & 15.375 & 15.148 \\
+Grain-128AEAD & 12,239 & 6.986 & 2.651 & 2.647 \\
+SPARKLE & 14,166 & 18.771 & 46.543 & 46.543 \\
+Elephant & 16,605 & 23.709 & 5.246 & 5.246 \\
+ISAP & 14,154 & 13.158 & 6.755 & 6.755 \\
+PHOTON-Beetle & 13,674 & 12.201 & 35.067 & 35.067 \\
+Romulus & 13,311 & 10.719 & 18.156 & 18.156 \\
+\hline
+\end{tabular}
+\end{table}
+
+Ascon has the highest payload throughput in these fixed-clock tests,
+58.178~Mbit/s in both directions, followed by SipCon64 at 47.848~Mbit/s and
+SPARKLE at 46.543~Mbit/s. Ascon's batch takes 0.0880064~s, giving
+8.80064~$\mu$s per operation; SipCon64 takes 0.1070064~s, giving
+10.70064~$\mu$s. Their summed adapter costs are 85 and 104 cycles per call,
+respectively. SipCon64's complete design uses 6,560 LUTs versus Ascon's
+7,024, approximately 6.6\% fewer, while its extracted core path is longer
+(9.609 versus 6.434~ns).
+
+TinyJAMBU has the shortest extracted core path, 5.894~ns, but reaches only
+6.059~Mbit/s because its workload takes 842 adapter cycles per call. Thus
+shorter combinational delay does not imply greater throughput at a shared
+operating frequency. Grain has the lowest throughput, approximately
+2.65~Mbit/s, while Elephant has the largest complete-design LUT count,
+16,605. The observed ordering combines round costs, iteration counts and
+interface overhead; it does not isolate the round-function substitution alone.
+
+\section{CW-Lite RMS-Model Results}
+A separate acquisition collects 10000 full-operation traces for each algorithm
+and direction, 220000 traces in total. The regulated 5~V board input passes
+through a nominal 0.1~$\Omega$ JP3 shunt. CW501 senses the differential shunt
+signal, CW503 powers the probe, and CW501's output feeds CW-Lite MEASURE.
+JA1 connects to TIO4 for triggering, JA2 supplies the 10~MHz reference to HS1,
+and the boards share ground. The ADC is synchronized at nominal 40~MS/s;
+record length and decimation are selected to cover the operation plus margin.
+Every captured operation's output is checked against C.
+
+We apply the RMS-based calculation of Khan \emph{et al.}
+\cite{khan-secrypt2025} with the FPGA circuit's own parameters. The assumed
+ADC scale is 1~V per normalized unit, CW501's nominal gain is 10, the shunt
+is 0.1~$\Omega$ and supply is 5~V. The CW-Lite gain is read back and converted
+from dB using $10^{g/20}$. The active window is the initial segment matching
+the measured operation duration; trigger latency is not calibrated. Full-record
+RMS values are retained separately to expose sensitivity to the idle margin.
+
+The resulting AC-amplitude and energy quantities are
+\begin{align}
+\widetilde{I}_{\mathrm{RMS}}&=
+\frac{\widetilde{V}_{\mathrm{RMS}}}{0.1~\Omega},\nonumber\\
+\widetilde{P}_{\mathrm{RMS}}&=5~\mathrm{V}\,
+\widetilde{I}_{\mathrm{RMS}},\qquad
+\widetilde{E}=\widetilde{P}_{\mathrm{RMS}}\frac{C_{\mathrm{op}}}{10^7},
+\label{eq:hardware-rms-model}
+\end{align}
+where $C_{\mathrm{op}}$ is the adapter's operation-cycle count, excluding the
+batch restart gap. Energy per payload bit is $\widetilde{E}/512$.
+Table~\ref{tab:nexys-rms} reports the ten-trace means. Multiplying the mean
+model energy by 10,000 would give a projected batch model value, not a
+measurement of energy during the timed batch.
+
+\begin{table}[H]
+\centering
+\caption[Nexys A7 RMS-model results]{FPGA RMS-model outputs, averaged over ten traces per direction.
+Power and energy labels denote assumed-scale model values, not calibrated
+board consumption. Payload is 64 bytes, AD is 16 bytes.}
+\label{tab:nexys-rms}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrr}
+\hline
+Algorithm & Mode & Model $P$ & Model $E$ & Model $E$/bit\\
+& & (mW) & (nJ) & (nJ/bit)\\
+\hline
+Ascon-AEAD128 & enc & 86.946 & 739.045 & 1.443 \\
+Ascon-AEAD128 & dec & 70.982 & 603.344 & 1.178 \\
+SipCon64 & enc & 80.233 & 834.425 & 1.630 \\
+SipCon64 & dec & 83.323 & 866.564 & 1.693 \\
+TinyJAMBU & enc & 82.223 & 6,923.164 & 13.522 \\
+TinyJAMBU & dec & 88.511 & 7,452.617 & 14.556 \\
+Xoodyak & enc & 75.614 & 1,156.890 & 2.260 \\
+Xoodyak & dec & 82.709 & 1,306.808 & 2.552 \\
+GIFT-COFB & enc & 89.508 & 2,953.773 & 5.769 \\
+GIFT-COFB & dec & 84.373 & 2,826.507 & 5.521 \\
+Grain-128AEAD & enc & 84.316 & 16,256.133 & 31.750 \\
+Grain-128AEAD & dec & 84.306 & 16,279.536 & 31.796 \\
+SPARKLE & enc & 67.414 & 721.333 & 1.409 \\
+SPARKLE & dec & 97.672 & 1,045.087 & 2.041 \\
+Elephant & enc & 82.354 & 8,013.071 & 15.651 \\
+Elephant & dec & 82.378 & 8,015.418 & 15.655 \\
+ISAP & enc & 78.856 & 5,953.592 & 11.628 \\
+ISAP & dec & 85.005 & 6,417.881 & 12.535 \\
+PHOTON-Beetle & enc & 89.411 & 1,278.581 & 2.497 \\
+PHOTON-Beetle & dec & 73.081 & 1,045.058 & 2.041 \\
+Romulus & enc & 84.915 & 2,369.123 & 4.627 \\
+Romulus & dec & 72.897 & 2,033.832 & 3.972 \\
+\hline
+\end{tabular}
+\end{table}
+
+For example, Ascon encryption yields a model AC voltage RMS of 1.739~mV
+and model AC current RMS of 17.389~mA, producing 86.946~mW and 739.045~nJ
+under the stated assumptions. These amplitudes are not supply voltage or DC
+current. SPARKLE has the smallest encryption model energy, 721.333~nJ,
+whereas Ascon has the smallest decryption value, 603.344~nJ.

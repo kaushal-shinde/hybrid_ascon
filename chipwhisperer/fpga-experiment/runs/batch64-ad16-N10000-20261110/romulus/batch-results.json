@@ -1,0 +1,124 @@
+{
+  "manifest": {
+    "algorithm": "romulus",
+    "algorithm_id": 11,
+    "target_hz": 10000000,
+    "capture_phase": "full-operation-batch",
+    "initialization_definition": "Last nonce handoff, zero-state and counter setup; excludes later AD-dependent SKINNY calls",
+    "post_init_hold_cycles": 0,
+    "sources": {
+      "hardware/rtl/romulus_n_lwc.v": "17aab43badf62c0509af51346460972b966690b7d1e5a73ee6d3ace9cff8380a",
+      "chipwhisperer/fpga-experiment/batch/build/romulus/dataset_top.v": "6ba40e61224ee27d273cba9c27b24325b1092255bc9eef5064723d9547faa421",
+      "chipwhisperer/fpga-experiment/batch/build/romulus/cipher.v": "c0c119ce4444b3c84f8633369f07b1db52c895e04b3c5cad3ee75e7d55f24312",
+      "dataset-generation/host/patches.py": "779b22c26492060386a4f8ea028b3bc099a357edb6d2ac1a050689ffc92b76a8",
+      "dataset-generation/host/prepare_fpga.py": "4a27e47ff9e2655cde64554c7b915856adf45538a5f441b0232e3a82bda36faa",
+      "dataset-generation/host/initialization.py": "92776ad977ded765cee1e79afdc8dad3b13566f89be3e09c28c5d0a20db811e8",
+      "dataset-generation/fpga/constraints/nexys-a7-100t.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+      "chipwhisperer/fpga-experiment/batch/build/romulus/rtl/lwc_adapter.v": "57fd10df113f2bc364c0bbafc1f924559209c127a14bac73ec34b6c9b99317d4",
+      "chipwhisperer/fpga-experiment/batch/build/romulus/rtl/block_adapter.v": "150497a49a1522a8479d5cadadcde1b206d681f17de803217459f38b4252b906",
+      "chipwhisperer/fpga-experiment/batch/build/romulus/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1",
+      "chipwhisperer/fpga-experiment/batch/build/romulus/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+      "chipwhisperer/fpga-experiment/batch/build/romulus/rtl/control.v": "2d1a85d98be8d389cf1edd7a2f8e7a802a3de1542af76ee15b0722424e6333e5",
+      "chipwhisperer/fpga-experiment/prepare.py": "dc3cf53ba9cd0f3cd2197477eb088e2a9110474a8f648966e15ebd45e2359fdd",
+      "chipwhisperer/fpga-experiment/prepare_batch.py": "7431c5fe27eca67771290de52239a8a9e70b8c728a9f3dbf710784bc22b76937"
+    },
+    "protocol": "BB-v1",
+    "message_bytes": 64,
+    "ad_bytes": 16
+  },
+  "bitstream_sha256": "f35045c870852e7e4a2ad5232ec814e279b169d0df414181a1921b52e50898fe",
+  "measured_reference_hz": 10000419.0,
+  "input_policy": "same key/nonce/plaintext/AD each operation; performance-only benchmark",
+  "rows": [
+    {
+      "algorithm": "romulus",
+      "mode": "enc",
+      "operations_N": 10000,
+      "message_bytes": 64,
+      "ad_bytes": 16,
+      "time_taken_s": 0.2820064,
+      "time_per_operation_us": 28.200639999999996,
+      "throughput_Mbps": 18.155616326437983,
+      "summed_operation_time_s": 0.279,
+      "mean_operation_cycles": 279,
+      "design_LUTs": 13311,
+      "critical_path_ns": "10.719",
+      "operating_clock_MHz": 10,
+      "measured_clock_MHz": 10.000419,
+      "maximum_clock_MHz": "",
+      "E_run_mWh": "",
+      "V_max_V": "",
+      "I_max_A": "",
+      "P_max_W": "",
+      "energy_per_operation_uJ": "",
+      "energy_per_byte_nJ": "",
+      "energy_per_bit_nJ": "",
+      "clock_forward_path_ns": "4.028",
+      "core_path_startpoint": "core/ad_rem_reg[15]/C",
+      "core_path_endpoint": "core/tbc_T_reg[120]/D"
+    },
+    {
+      "algorithm": "romulus",
+      "mode": "dec",
+      "operations_N": 10000,
+      "message_bytes": 64,
+      "ad_bytes": 16,
+      "time_taken_s": 0.2820064,
+      "time_per_operation_us": 28.200639999999996,
+      "throughput_Mbps": 18.155616326437983,
+      "summed_operation_time_s": 0.279,
+      "mean_operation_cycles": 279,
+      "design_LUTs": 13311,
+      "critical_path_ns": "10.719",
+      "operating_clock_MHz": 10,
+      "measured_clock_MHz": 10.000419,
+      "maximum_clock_MHz": "",
+      "E_run_mWh": "",
+      "V_max_V": "",
+      "I_max_A": "",
+      "P_max_W": "",
+      "energy_per_operation_uJ": "",
+      "energy_per_byte_nJ": "",
+      "energy_per_bit_nJ": "",
+      "clock_forward_path_ns": "4.028",
+      "core_path_startpoint": "core/ad_rem_reg[15]/C",
+      "core_path_endpoint": "core/tbc_T_reg[120]/D"
+    }
+  ],
+  "batches": {
+    "enc": {
+      "pilot": {
+        "completed": 10,
+        "error_count": 0,
+        "operation_cycle_sum": 2790,
+        "batch_elapsed_cycles": 2884,
+        "host_control_wall_s": 0.112107711029239
+      },
+      "measurement": {
+        "completed": 10000,
+        "error_count": 0,
+        "operation_cycle_sum": 2790000,
+        "batch_elapsed_cycles": 2820064,
+        "host_control_wall_s": 0.39999425801215693
+      },
+      "final_output_verified": true
+    },
+    "dec": {
+      "pilot": {
+        "completed": 10,
+        "error_count": 0,
+        "operation_cycle_sum": 2790,
+        "batch_elapsed_cycles": 2884,
+        "host_control_wall_s": 0.1120116320089437
+      },
+      "measurement": {
+        "completed": 10000,
+        "error_count": 0,
+        "operation_cycle_sum": 2790000,
+        "batch_elapsed_cycles": 2820064,
+        "host_control_wall_s": 0.4000301139894873
+      },
+      "final_output_verified": true
+    }
+  }
+}

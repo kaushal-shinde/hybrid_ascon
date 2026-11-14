@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Charts for SECURITY-RESULTS.md, from the CSVs in results/.
 
-Same visual conventions as ../graphs/make_graphs.py and ../software/make_graphs.py:
+Same visual conventions as ../hardware/graphs/make_graphs.py and ../software/make_graphs.py:
 white background, DejaVu Sans, 300 DPI, meant for pasting into the paper.
 
 This is a single-cipher study, so the charts carry one series and no legend --

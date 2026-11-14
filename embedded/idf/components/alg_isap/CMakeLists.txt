@@ -1,5 +1,5 @@
 set(ALG_NAME isap)
-set(ALG_DIR lwc-finalists/isap)
+set(ALG_DIR algorithms/lwc-finalists/isap)
 set(ALG_SRCS crypto_aead.c;isap.c;Ascon-reference.c)
 set(ALG_API ON)
 include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

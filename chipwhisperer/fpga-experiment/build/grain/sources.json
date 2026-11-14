@@ -1,0 +1,26 @@
+{
+  "algorithm": "grain",
+  "algorithm_id": 6,
+  "target_hz": 10000000,
+  "capture_phase": "full-operation",
+  "initialization_definition": "Last nonce word, state setup, initialization, key injection, accumulator and shift-register fill",
+  "post_init_hold_cycles": 0,
+  "sources": {
+    "hardware/rtl/grain128aead_lwc.v": "696ad813b6d1639c6791af617dd499132d1cc242cb2a0290ee565b4ffd961902",
+    "chipwhisperer/fpga-experiment/build/grain/dataset_top.v": "7198585fd00494237da81e30c7225700c2499ea793aff5b07ced29bd17eaada9",
+    "chipwhisperer/fpga-experiment/build/grain/cipher.v": "d4da324e87dc473c47d814f462a4b3b46ff5cff3ddadd8a51988e3e4a360d37d",
+    "dataset-generation/host/patches.py": "779b22c26492060386a4f8ea028b3bc099a357edb6d2ac1a050689ffc92b76a8",
+    "dataset-generation/host/prepare_fpga.py": "4a27e47ff9e2655cde64554c7b915856adf45538a5f441b0232e3a82bda36faa",
+    "dataset-generation/host/initialization.py": "92776ad977ded765cee1e79afdc8dad3b13566f89be3e09c28c5d0a20db811e8",
+    "dataset-generation/fpga/constraints/nexys-a7-100t.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+    "chipwhisperer/fpga-experiment/build/grain/rtl/lwc_adapter.v": "57fd10df113f2bc364c0bbafc1f924559209c127a14bac73ec34b6c9b99317d4",
+    "chipwhisperer/fpga-experiment/build/grain/rtl/block_adapter.v": "150497a49a1522a8479d5cadadcde1b206d681f17de803217459f38b4252b906",
+    "chipwhisperer/fpga-experiment/build/grain/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1",
+    "chipwhisperer/fpga-experiment/build/grain/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+    "chipwhisperer/fpga-experiment/build/grain/rtl/control.v": "a26cd161788c45ea72c05ecadff633e8761bbab7fa7689ec9c21815b40c25230",
+    "chipwhisperer/fpga-experiment/prepare.py": "dc3cf53ba9cd0f3cd2197477eb088e2a9110474a8f648966e15ebd45e2359fdd"
+  },
+  "protocol": "FB-v1",
+  "message_bytes": 64,
+  "ad_bytes": 16
+}

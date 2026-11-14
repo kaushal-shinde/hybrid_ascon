@@ -1,0 +1,12 @@
+{
+  "adc_hz": 40001678.0,
+  "trigger": "triggers = tio4\nmodule   = basic\n",
+  "io": "tio1         = high_z\ntio2         = high_z\ntio3         = high_z\ntio4         = high_z\npdid         = high_z\npdic         = high_z\nnrst         = high_z\nglitch_hp    = False\nglitch_lp    = False\nextclk_src   = hs1\nhs2          = None\ntarget_pwr   = False\ntio_states   = (0, 0, 0, 0)\ncdc_settings = bytearray(b'\\x00\\x00\\x00\\x00')\n",
+  "tio_before": "(0, 0, 0, 0)",
+  "capture_timeout": true,
+  "trigger_high_cycles": 0,
+  "tio_after": "(0, 0, 0, 0)",
+  "output_verified": true,
+  "total_cycles": 65578,
+  "initialization_cycles": 14
+}

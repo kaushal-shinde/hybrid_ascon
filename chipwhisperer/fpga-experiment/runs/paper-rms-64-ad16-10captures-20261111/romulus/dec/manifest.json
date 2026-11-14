@@ -1,0 +1,29 @@
+{
+  "algorithm": "romulus",
+  "mode": "dec",
+  "phase": "full-operation",
+  "samples": 1372,
+  "active_window_samples": 1116,
+  "scope": {
+    "samples": 1372,
+    "decimate": 1,
+    "gain_db": -0.0546875,
+    "adc_hz": 40001678.0,
+    "requested_adc_phase": 0,
+    "scope_serial": "50203220594a48303130313233313036",
+    "settings": "cwlite Device\nsn         = 50203220594a48303130313233313036\nfw_version = \n    major = 0\n    minor = 65\n    debug = 0\ngain = \n    mode = low\n    gain = 10\n    db   = -0.0546875\nadc = \n    state          = False\n    basic_mode     = rising_edge\n    timeout        = 5\n    offset         = 0\n    presamples     = 0\n    samples        = 1372\n    decimate       = 1\n    trig_count     = 11519719\n    fifo_fill_mode = normal\nclock = \n    adc_src       = extclk_x4\n    adc_phase     = 0\n    adc_freq      = 40001678\n    adc_rate      = 40001678.0\n    adc_locked    = True\n    freq_ctr      = 10000419\n    freq_ctr_src  = extclk\n    clkgen_src    = system\n    extclk_freq   = 10000000\n    clkgen_mul    = 2\n    clkgen_div    = 26\n    clkgen_freq   = 7384615.384615385\n    clkgen_locked = True\ntrigger = \n    triggers = tio4\n    module   = basic\nio = \n    tio1         = high_z\n    tio2         = high_z\n    tio3         = high_z\n    tio4         = high_z\n    pdid         = high_z\n    pdic         = high_z\n    nrst         = high_z\n    glitch_hp    = False\n    glitch_lp    = False\n    extclk_src   = hs1\n    hs2          = None\n    target_pwr   = False\n    tio_states   = (0, 0, 0, 0)\n    cdc_settings = bytearray(b'\\x00\\x00\\x00\\x00')\nglitch = \n    clk_src     = target\n    mmcm_locked = True\n    width       = 10.15625\n    width_fine  = 0\n    offset      = 10.15625\n    offset_fine = 0\n    trigger_src = manual\n    arm_timing  = after_scope\n    ext_offset  = 0\n    repeat      = 1\n    output      = clock_xor\n"
+  },
+  "clock_hz": 10000000,
+  "message_bytes": 64,
+  "ad_bytes": 16,
+  "traces": 10,
+  "assumed_adc_scale_V_per_normalized_unit": 1.0,
+  "nominal_external_gain": 10.0,
+  "nominal_shunt_ohms": 0.1,
+  "nominal_supply_V": 5.0,
+  "calibration": "none; ADC scale, external response and trigger latency not calibrated; DC baseline absent",
+  "source": "https://doi.org/10.5220/0013560700003979",
+  "equations": "1-4",
+  "bitstream_sha256": "f35045c870852e7e4a2ad5232ec814e279b169d0df414181a1921b52e50898fe",
+  "utc": "2026-11-11T08:44:20.631063+00:00"
+}

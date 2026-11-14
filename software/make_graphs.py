@@ -5,8 +5,8 @@ Reads results.csv (in this same folder) and writes one PNG per chart, also
 into this folder. Plain white background, standard fonts, 300 DPI.
 
 Methodology: native x86_64 (no embedded cross-compiler on this machine),
-GCC -O2, reference C from ../ascon-aead128, ../sipcon64 and
-../lwc-finalists. See notes.md in this folder for what each column means
+GCC -O2, reference C from ../algorithms/ascon-aead128, ../algorithms/sipcon64 and
+../algorithms/lwc-finalists. See notes.md in this folder for what each column means
 and how it was measured.
 
 Usage: python3 make_graphs.py

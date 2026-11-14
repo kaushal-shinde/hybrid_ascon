@@ -8,7 +8,7 @@
  *                  plaintext with a 0 (success) return, 0 otherwise -- a
  *                  sanity check on this wrapper's own DECRYPT_FN wiring,
  *                  not a re-verification of the algorithm itself (that's
- *                  RESULTS.md's KAT runs against the RTL)
+ *                  reports/hardware-results.md's KAT runs against the RTL)
  *   - stack:       high-water-mark bytes used by encrypt(), via the
  *                  "stack painting" technique on an isolated pthread stack
  *   - curve:       (optional, argv[3]) cycles/byte encrypt-only at several

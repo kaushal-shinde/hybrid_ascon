@@ -1,0 +1,13 @@
+{
+  "ascon": "complete",
+  "sipcon64": "complete",
+  "tinyjambu": "complete",
+  "xoodyak": "complete",
+  "giftcofb": "complete",
+  "grain": "complete",
+  "sparkle": "complete",
+  "elephant": "complete",
+  "isap": "complete",
+  "photonbeetle": "complete",
+  "romulus": "complete"
+}

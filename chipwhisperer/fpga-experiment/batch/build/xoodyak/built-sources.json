@@ -1,0 +1,27 @@
+{
+  "algorithm": "xoodyak",
+  "algorithm_id": 4,
+  "target_hz": 10000000,
+  "capture_phase": "full-operation-batch",
+  "initialization_definition": "Last nonce word and initial Down(K || nonce || IDLen); no Xoodoo permutation in this setup phase",
+  "post_init_hold_cycles": 0,
+  "sources": {
+    "hardware/rtl/xoodyak_lwc.v": "f8b566f96ba0a9c72fb7fb50a9c0911c8c7bd6fb228e5a97c2180415845f8771",
+    "chipwhisperer/fpga-experiment/batch/build/xoodyak/dataset_top.v": "18f79f2214164f0270d1c28a4793488040b7b82e6d8de277d8d9fc39ac045ed9",
+    "chipwhisperer/fpga-experiment/batch/build/xoodyak/cipher.v": "3398389197990c927119959547c0eb531d85978d29d0d6f1f5a3ca847bd77f19",
+    "dataset-generation/host/patches.py": "779b22c26492060386a4f8ea028b3bc099a357edb6d2ac1a050689ffc92b76a8",
+    "dataset-generation/host/prepare_fpga.py": "4a27e47ff9e2655cde64554c7b915856adf45538a5f441b0232e3a82bda36faa",
+    "dataset-generation/host/initialization.py": "92776ad977ded765cee1e79afdc8dad3b13566f89be3e09c28c5d0a20db811e8",
+    "dataset-generation/fpga/constraints/nexys-a7-100t.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+    "chipwhisperer/fpga-experiment/batch/build/xoodyak/rtl/lwc_adapter.v": "57fd10df113f2bc364c0bbafc1f924559209c127a14bac73ec34b6c9b99317d4",
+    "chipwhisperer/fpga-experiment/batch/build/xoodyak/rtl/block_adapter.v": "150497a49a1522a8479d5cadadcde1b206d681f17de803217459f38b4252b906",
+    "chipwhisperer/fpga-experiment/batch/build/xoodyak/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1",
+    "chipwhisperer/fpga-experiment/batch/build/xoodyak/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+    "chipwhisperer/fpga-experiment/batch/build/xoodyak/rtl/control.v": "2d1a85d98be8d389cf1edd7a2f8e7a802a3de1542af76ee15b0722424e6333e5",
+    "chipwhisperer/fpga-experiment/prepare.py": "dc3cf53ba9cd0f3cd2197477eb088e2a9110474a8f648966e15ebd45e2359fdd",
+    "chipwhisperer/fpga-experiment/prepare_batch.py": "7431c5fe27eca67771290de52239a8a9e70b8c728a9f3dbf710784bc22b76937"
+  },
+  "protocol": "BB-v1",
+  "message_bytes": 64,
+  "ad_bytes": 16
+}

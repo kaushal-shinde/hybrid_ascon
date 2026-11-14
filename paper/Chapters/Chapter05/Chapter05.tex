@@ -1,0 +1,271 @@
+% IEEE TCAD -- Security Analysis section
+% Included by main.tex; do not compile standalone.
+% Measurements: ../security/results/*.csv, produced by ../security/run_all.sh.
+% Literature results concern SipHash; their attack models are stated separately
+% from the statistical experiments on SipCon64.
+
+\chapter{Security Analysis}
+\chaptermark{Security Analysis}
+\HRule\par\vspace{2cm}
+\label{sec:security}
+
+We evaluate SipCon64 through round-wise diffusion measurements, statistical
+randomness tests, and a comparison with published cryptanalysis of SipHash.
+The experiments test the SIPROUND-based permutation with SipCon64's round
+constants and the outputs of the reference AEAD implementation. The literature
+comparison identifies the round counts and attack models studied for SipHash
+and relates them to SipCon64's $p^{6}$ processing and $p^{10}$ initialization
+and finalization.
+
+The measurement harness links the reference C implementation directly and
+checks it against frozen test vectors before collecting results. The
+SP 800-22 tests were implemented locally from the specification
+\cite{sp800-22}. As a validation check, the implementation was exercised on an
+operating-system CSPRNG, a constant stream, a $64$-bit counter, the low byte of
+a linear congruential generator, and the one-round SipCon64 permutation. The
+CSPRNG passed the aggregate decision rule and the four structured controls
+were rejected. These checks exercise the implementation but do not replace a
+comparison against NIST's reference test software.
+
+\section{Round-Wise Avalanche Effect}
+\label{sec:sec-avalanche}
+
+The avalanche criterion \cite{feistel} measures how far a one-bit change to the
+input propagates through the output. For each round count $r$, each of the
+$256$ input bit positions $i$, and $N$ uniformly random states $S$, we form
+\begin{equation}
+D = p^{r}(S) \oplus p^{r}(S \oplus e_{i})
+\label{eq:diff}
+\end{equation}
+and average the Hamming weight of $D$ over all $(S,i)$. With $N = 32\,768$ this
+is $8\,388\,608$ differential pairs per round, or approximately $100.7$~M
+across all twelve round counts. The reference mean is $b/2 = 128$ changed
+bits for a $256$-bit output.
+
+Reduced-round $p^{r}$ draws its constants from the tail of the twelve-entry
+schedule, $c_{12-r},\dots,c_{11}$, which is how the construction invokes
+$p^{10}$ and $p^{6}$. The constants are part of the measurement, since they do
+not cancel from a differential when the round function's additions are modular.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{Images/avalanche-rounds}
+\caption[Round-wise avalanche of SipCon64]{Round-wise avalanche of the SipCon64 permutation: mean fraction of
+output bits changed by a single input bit flip, over $8\,388\,608$
+differential pairs per round. The shaded band is $\pm 1$ standard deviation across samples. Diamonds
+mark the round counts the construction uses.}
+\label{fig:avalanche}
+\end{figure}
+
+\begin{table}[!t]
+\centering
+\caption[Round-wise avalanche averages]{Round-wise avalanche average of the SipCon64 permutation.
+$N = 32\,768$ states $\times$ $256$ input bits per round. }
+\label{tab:avalanche}
+\small
+\begin{tabular}{crr@{\qquad}crr}
+\hline
+$r$ & avalanche & SD & $r$ & avalanche & SD\\
+\hline
+1 & 5.1668\% & 2.239\% & 7 & 50.0017\% & 3.125\%\\
+2 & 22.1842\% & 5.398\% & 8 & 50.0025\% & 3.125\%\\
+3 & 45.1081\% & 5.045\% & 9 & 49.9980\% & 3.124\%\\
+4 & 49.9904\% & 3.134\% & 10 & 49.9995\% & 3.126\%\\
+5 & 49.9990\% & 3.126\% & 11 & 50.0001\% & 3.124\%\\
+6 & 50.0016\% & 3.125\% & 12 & 49.9996\% & 3.125\%\\
+\hline
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:avalanche} and Table~\ref{tab:avalanche} give the measurement.
+The average reaches $49.9904\%$ at four rounds and remains within $0.0025$
+percentage points of $50\%$ for every round count from five to twelve. At the
+two counts the construction deploys it is $50.0016\%$ for $p^{6}$ and
+$49.9995\%$ for $p^{10}$.
+
+The spread approaches the random-bit reference as well. From round five the
+per-sample standard deviation is close to $3.125\%$, which is
+$\sqrt{b/4}/b$ for $b = 256$---the standard deviation of a
+$\mathrm{Binomial}(256, \tfrac{1}{2})$ variable after normalization by $b$. The measured standard deviations
+remain close to this reference through round twelve.
+
+We additionally evaluated the strict avalanche criterion \cite{sac}, which
+resolves the same experiment per bit pair rather than in aggregate. It asks
+\begin{equation}
+p_{ij} = \Pr[\,D_{j} = 1 \mid \text{input bit } i \text{ flipped}\,]
+       = \tfrac{1}{2}
+\label{eq:sac}
+\end{equation}
+for each of the $256 \times 256 = 65\,536$ cells, alongside
+\emph{completeness}, the fraction of $(i,j)$ pairs showing any dependence. At
+$N = 32\,768$ the per-cell sampling noise is $\sigma = 0.00276$; the mean
+absolute deviation produced by that noise alone is $\sigma\sqrt{2/\pi} =
+0.0022$ and an approximate scale for the largest absolute deviation across
+$m=65\,536$ cells is $\sigma\sqrt{2\ln m} = 0.0130$. These
+approximations provide reference values for
+Table~\ref{tab:sac}.
+
+\begin{table}[!t]
+\centering
+\caption[Strict avalanche criterion and completeness]{Strict avalanche criterion and completeness by round. The $6\sigma$
+column counts cells whose empirical flip probability differs from
+$\tfrac{1}{2}$ by more than six binomial standard deviations.}
+\label{tab:sac}
+\small
+\begin{tabular}{crrrr}
+\hline
+$r$ & worst cell & mean dev. & cells $>6\sigma$ & completeness\\
+\hline
+1 & 0.5000 & 0.4736 & 64\,020 & 33.4\%\\
+2 & 0.5000 & 0.3405 & 57\,897 & 86.2\%\\
+3 & 0.4999 & 0.0841 & 33\,516 & 100\%\\
+4 & 0.1418 & 0.0029 & 955 & 100\%\\
+5 & 0.0119 & 0.0022 & 0 & 100\%\\
+6 & 0.0136 & 0.0022 & 0 & 100\%\\
+10 & 0.0117 & 0.0022 & 0 & 100\%\\
+12 & 0.0115 & 0.0022 & 0 & 100\%\\
+\hline
+\end{tabular}
+\end{table}
+
+Completeness reaches $100\%$ at three rounds, but this records only whether
+each input bit has affected each output bit in the samples. At four rounds,
+the aggregate avalanche average is already $49.9904\%$, while $955$ cells
+($1.5\%$ of the matrix) still deviate from $\tfrac{1}{2}$ by more than
+$6\sigma$. The largest absolute deviation is $0.1418$. Thus an aggregate
+average near $50\%$ can conceal substantial bias in individual bit pairs.
+
+For the round counts of five and above listed in Table~\ref{tab:sac}, the
+mean absolute deviation is $0.0022$ and no cell exceeds $6\sigma$. The
+largest deviations range from $0.0115$ to $0.0136$, close to the sampling-noise
+reference. Both deployed counts, six and ten, fall in this range. This
+experiment detects no departure beyond the stated threshold at these counts;
+it does not bound smaller biases or different classes of distinguishers.
+
+\section{Randomness Testing}
+\label{sec:sec-sts}
+
+We ran all fifteen tests of NIST SP 800-22 \cite{sp800-22}. These expand into
+$188$ sub-tests for the deployed streams once the $148$ non-overlapping templates, the
+$18$ random-excursion-variant states, the eight random-excursion states and the
+paired serial and cumulative-sums statistics are counted; the suite includes a
+linear-complexity test, evaluated with the Berlekamp--Massey algorithm
+\cite{berlekamp-massey} over $2\,000$ blocks per sequence. Each sub-test was
+run over $128$ independent $10^{6}$-bit sequences at $\alpha = 0.01$ and is
+scored on two criteria: the proportion of passing sequences must lie within
+NIST's band, and the per-sequence $p$-values must be uniform.
+
+A per-sequence significance level of $\alpha=0.01$ does not directly
+determine the failure rate of the second-level criteria. We compute each
+sub-test's exact false-rejection probability---the proportion band is a
+$3\sigma$ normal approximation applied to a discrete binomial count, so its
+rate is neither $0.0027$ nor constant across sub-tests---sum these to an
+expected failure count, and report the Poisson tail probability of the observed
+count as an aggregate diagnostic. This Poisson approximation is a local
+decision rule rather than a NIST-defined suite-wide $p$-value; correlations
+between sub-tests can affect its calibration. The round-count table below
+labels this separate diagnostic ``suite $p$''.
+
+Five streams were tested, all generated by the cipher itself: the ciphertext of
+an all-zero message under counter nonces; the tags of those same calls, which
+come from the finalisation permutation and the key injection rather than from
+the rate; the permutation in counter mode at $p^{10}$ and at $p^{6}$; and the
+$p^{6}$ counter-mode stream restricted to the $64$-bit rate word, the portion
+of the state the mode exposes.
+
+\input{Chapters/Chapter05/nist-test-table}
+
+Table~\ref{tab:sts} lists all fifteen test families for the ciphertext
+stream. Each family can produce one or more subtests: serial and cumulative
+sums each produce two, non-overlapping templates produce 148, and the two
+random-excursion families produce eight and eighteen. The minimum uniformity
+$p$-value and lowest passing proportion are reported separately; they need
+not come from the same subtest. Random-excursion tests used 78 eligible
+ciphertext sequences rather than all 128.
+
+Three of the 148 non-overlapping-template subtests fail the passing-proportion
+criterion: each has 123 passing sequences out of 128, below the lower bound
+of approximately 0.9636. Their uniformity criterion passes. The remaining
+185 subtests pass both criteria. This is reported explicitly rather than
+labelling every test as passing. Detailed family summaries for the other
+four streams are retained with the experimental results.
+
+Under the separate local aggregate decision rule, all five streams are
+accepted: failed-subtest counts range from zero to three against expected
+counts of 1.67--1.82, with aggregate diagnostic values of 0.245--1.000. That
+decision does not erase individual subtest failures or constitute NIST
+certification. These are results of the repository's SP 800-22 implementation,
+not a run of the official NIST STS executable.
+
+\begin{table}[!t]
+\centering
+\caption[SP 800-22 round-count sweep]{SP 800-22 against round count, bare permutation in counter mode with
+all-zero capacity, $32$ sequences of $10^{6}$ bits per point.}
+\label{tab:sweep}
+\small
+\begin{tabular}{crcc@{\qquad}crcc}
+\hline
+$r$ & failed & suite $p$ & & $r$ & failed & suite $p$ &\\
+\hline
+1 & 161 & $\approx 0$ & fail & 7 & 0 & 1.000 & pass\\
+2 & 161 & $\approx 0$ & fail & 8 & 2 & 0.287 & pass\\
+3 & 141 & $10^{-190}$ & fail & 9 & 4 & 0.018 & pass\\
+4 & 1 & 0.641 & pass & 10 & 0 & 1.000 & pass\\
+5 & 2 & 0.246 & pass & 11 & 4 & 0.033 & pass\\
+6 & 1 & 0.641 & pass & 12 & 0 & 1.000 & pass\\
+\hline
+\end{tabular}
+\end{table}
+
+We then swept the round count from one to twelve on the bare permutation,
+driven by a counter against an all-zero capacity, at $32$ sequences per point.
+Table~\ref{tab:sweep} gives the result. The permutation is rejected at one, two
+and three rounds, where $161$, $161$ and $141$ of the sub-tests fail; at three
+rounds the failures span the runs, serial and overlapping-template statistics
+together with $137$ of the $148$ non-overlapping templates. From four rounds
+onward every point passes, with failure counts between $0$ and $4$ against an
+expectation near one and no trend across the range---the correlation between
+round count and failure count over $r \ge 4$ is $+0.115$. Both deployed round
+counts, $p^{6}$ and $p^{10}$, return suite statistics of $0.641$ and $1.000$.
+
+\section{Cryptanalysis of SipHash}
+\label{sec:sec-parents}
+
+SipHash-$c$-$d$ uses $c$ SIPROUND iterations per message block and $d$
+iterations during finalization. Published analyses target either such MAC
+instances or an isolated finalization component. Dobraunig \emph{et al.}
+\cite{siphash-differential} report a four-round differential finalization
+distinguisher; Niu \emph{et al.} \cite{siphash-dl} give three- and four-round
+differential-linear distinguishers; and He \emph{et al.}
+\cite{siphash-walsh} extend the finalization analysis to five rounds. A
+distinguisher detects non-random structure under a specified input/output
+model; it does not by itself recover the key or forge a tag for the full MAC.
+
+Attacks on reduced MAC instances provide a complementary perspective.
+He and Yu \cite{siphash-reduced} report distinguishers for SipHash-2-1 and
+SipHash-2-2 and a key-recovery method for SipHash-2-1; their SipHash-2-2
+result requires disregarding the padding rule. Sasaki \emph{et al.}
+\cite{siphash-forgery} study internal collisions with up to four compression
+rounds and report tag-collision forgeries for SipHash-1-1, SipHash-1-0 and
+SipHash-2-0. These results show why compression and finalization counts must
+be considered separately: additional finalization rounds cannot distinguish
+two messages that already reach an identical internal state.
+
+For SipCon64, these findings motivate evaluating the six-round data-processing
+permutation separately from the ten-round initialization/finalization
+permutation. The deployed counts exceed the cited five-round finalization
+distinguisher by one and five rounds, respectively. This is a numerical
+comparison across different interfaces, not a proven security margin. In
+particular, the five-round result shows that near-ideal avalanche and passing
+randomness tests at low round counts do not exclude more targeted
+cryptanalytic distinguishers.
+
+SipCon64 also adds round constants and changes state initialization, message
+injection and tag extraction relative to SipHash. The published attacks
+therefore require adaptation before their applicability can be established;
+these differences cannot simply be assumed to prevent them. The next
+cryptanalytic question is whether differential, differential-linear or
+internal-collision techniques can reach the six-round processing stage under
+SipCon64's accessible rate input and output. The cited literature supports
+the rationale for retaining additional rounds, while security claims for the
+complete AEAD construction require analysis of that construction itself.

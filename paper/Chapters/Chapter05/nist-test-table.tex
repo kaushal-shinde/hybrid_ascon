@@ -1,0 +1,33 @@
+% Generated from security/results/sts_detail.csv by security/sts/report_test_families.py.
+\begin{table}[H]
+\centering
+\caption[SP 800-22 test-family results]{All fifteen SP 800-22 test families on SipCon64 ciphertext:
+128 sequences of $10^6$ bits, $\alpha=0.01$. $P_T$ is the second-level
+uniformity $p$-value. For families with multiple outputs, columns show
+minimum $P_T$, lowest passing proportion (as a count), and failed/total
+subtests. Random-excursion counts use eligible sequences only.}
+\label{tab:sts}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Test & Min. $P_T$ & Min. pass & Failed/total\\
+\hline
+Frequency (monobit) & 0.8632 & 127/128 & 0/1 \\
+Block frequency & 0.8874 & 127/128 & 0/1 \\
+Runs & 0.6046 & 128/128 & 0/1 \\
+Longest run of ones & 0.6858 & 127/128 & 0/1 \\
+Binary matrix rank & 0.4636 & 127/128 & 0/1 \\
+DFT (spectral) & 0.3925 & 126/128 & 0/1 \\
+Non-overlapping template & 0.0131 & 123/128 & 3/148 \\
+Overlapping template & 0.3659 & 128/128 & 0/1 \\
+Universal & 0.9998 & 128/128 & 0/1 \\
+Linear complexity & 0.5884 & 128/128 & 0/1 \\
+Serial & 0.1728 & 126/128 & 0/2 \\
+Approximate entropy & 0.3790 & 128/128 & 0/1 \\
+Cumulative sums & 0.0876 & 125/128 & 0/2 \\
+Random excursions & 0.0822 & 76/78 & 0/8 \\
+Random excursions variant & 0.0364 & 75/78 & 0/18 \\
+\hline
+\end{tabular}
+\end{table}

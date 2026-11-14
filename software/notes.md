@@ -1,7 +1,7 @@
 # Methodology notes
 
 Companion to `results.csv` and the charts in this folder. See
-`../SOFTWARE-RESULTS.md` for the full written report; this file is the
+`../reports/software-results.md` for the full written report; this file is the
 detail reference the chart captions point to.
 
 ## Platform
@@ -17,8 +17,8 @@ ARM Cortex-M0/M3 or AVR ATmega — expect different absolute numbers there,
 though the *relative* ordering between algorithms tends to travel
 reasonably well since it's driven by algorithm structure, not platform.
 
-Source: `../ascon-aead128/aead.c`, `../sipcon64/asconsip{,64}.c`, and
-the reference C in `../lwc-finalists/*/` — the same C this project's
+Source: `../algorithms/ascon-aead128/aead.c`, `../algorithms/sipcon64/asconsip{,64}.c`, and
+the reference C in `../algorithms/lwc-finalists/*/` — the same C this project's
 hardware work is transliterated from. Sparkle/Grain/etc.'s KAT/genkat
 test-harness files were excluded from the build.
 
@@ -30,7 +30,7 @@ algorithm's own `CRYPTO_KEYBYTES`/`CRYPTO_NPUBBYTES`/`CRYPTO_ABYTES`
 
 **input_rate_bytes** — bytes absorbed per core permutation/round-function
 call (the algorithm's rate), as documented in this project's own Verilog
-transliterations of each algorithm (`../verilog/*.v` headers), cross-checked
+transliterations of each algorithm (`../hardware/rtl/*.v` headers), cross-checked
 against the C reference. Not a runtime measurement — a structural constant.
 
 **rounds** — the permutation round count(s), same source as above. Several
@@ -47,7 +47,7 @@ source would produce on an embedded target's much more size-conscious
 codegen. Treat this as "how big is the reference implementation," not "how
 big would this be on a microcontroller." **Also: `size`'s default "text"
 column is a coarser bucket than the actual `.text` ELF section** — see
-`rom_dot_text_bytes`/`rom_dot_rodata_bytes` below and `../SOFTWARE-RESULTS.md`
+`rom_dot_text_bytes`/`rom_dot_rodata_bytes` below and `../reports/software-results.md`
 §4.6 for why a large fraction of this number (11-59%, design-dependent) is
 shared-library metadata, not code.
 
@@ -66,7 +66,7 @@ by the optimizer instead). `rom_dot_text_bytes + rom_dot_rodata_bytes` is
 shared-library bookkeeping (`.dynsym`, `.dynstr`, `.rela.plt`, `.dynamic`,
 `.plt`/`.plt.sec`/`.got`, `.eh_frame`/`.eh_frame_hdr`, `.gnu.hash`,
 `.gnu.version*`, `.note.*`) that `size`'s default text bucket includes and
-this split deliberately excludes — see `../SOFTWARE-RESULTS.md` §4.6 for
+this split deliberately excludes — see `../reports/software-results.md` §4.6 for
 the full per-design table and what it means for reading `rom_bytes`.
 
 **ram_bytes** — `.data + .bss` (static/global state only). Deliberately
@@ -150,7 +150,7 @@ PHOTON-Beetle, already take real wall-clock minutes at 4096B). Written to
 (display name, matching `results.csv`'s convention) by `merge.py`. Purpose:
 a single 4096B data point can't distinguish "genuinely fast" from "fast
 once you amortize a large fixed setup cost over enough bytes" — the curve
-can. See `../SOFTWARE-RESULTS.md` §4.7 for what it found (ISAP's fixed
+can. See `../reports/software-results.md` §4.7 for what it found (ISAP's fixed
 per-call sponge-phase cost dominates dramatically at small message sizes,
 far more than any other design here).
 
@@ -180,7 +180,7 @@ loop duration/shape (a longer-running design's benchmark window gives the
 `powersave` governor more time to ramp up; a fast one may finish before it
 does) and, evidently, how much else was going on on the machine at the
 time. This is very likely the real mechanism behind the run-to-run
-variance flagged in `../SOFTWARE-RESULTS.md` §6 (including the ~32%
+variance flagged in `../reports/software-results.md` §6 (including the ~32%
 Ascon-AEAD128 swing between passes) — not just "background load," but the
 governor itself responding differently to each design's own timing profile,
 on every single run. `sudo cpupower frequency-set -g performance` (or
@@ -198,4 +198,4 @@ setting is 4`). Neither was enabled for this pass rather than asking for
 elevated access mid-task. A rough proxy (cycles × a nominal per-cycle
 energy figure) was deliberately **not** fabricated into the CSV, since a
 number that looks measured but isn't is worse than an honest gap — see
-`../SOFTWARE-RESULTS.md` for how to unblock this if it's wanted later.
+`../reports/software-results.md` for how to unblock this if it's wanted later.

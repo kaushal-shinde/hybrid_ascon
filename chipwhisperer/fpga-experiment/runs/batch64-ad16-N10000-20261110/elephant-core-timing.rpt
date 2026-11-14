@@ -1,0 +1,140 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Wed Nov 11 11:20:14 2026
+| Host         : nesec-OptiPlex-7040 running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_timing -from [get_pins -of_objects [filter [all_registers -cells] {NAME =~ core/*}] -filter {REF_PIN_NAME == Q || REF_PIN_NAME == QN}] -to [get_pins -of_objects [filter [all_registers -cells] {NAME =~ core/*}] -filter {REF_PIN_NAME == D}] -delay_type max -max_paths 1 -file {/home/nesec/Desktop/projects/ascon hybrid/chipwhisperer/fpga-experiment/runs/batch64-ad16-N10000-20261110/elephant-core-timing.rpt}
+| Design       : dataset_top
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             76.024ns  (required time - arrival time)
+  Source:                 core/pt_len_reg[7]/C
+                            (rising edge-triggered cell FDRE clocked by clock_unbuf  {rise@0.000ns fall@50.000ns period=100.000ns})
+  Destination:            core/fsm_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clock_unbuf  {rise@0.000ns fall@50.000ns period=100.000ns})
+  Path Group:             clock_unbuf
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            100.000ns  (clock_unbuf rise@100.000ns - clock_unbuf rise@0.000ns)
+  Data Path Delay:        23.709ns  (logic 7.460ns (31.465%)  route 16.249ns (68.535%))
+  Logic Levels:           27  (CARRY4=9 LUT2=1 LUT3=2 LUT4=2 LUT5=5 LUT6=8)
+  Clock Path Skew:        -0.131ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.516ns = ( 98.484 - 100.000 ) 
+    Source Clock Delay      (SCD):    -0.905ns
+    Clock Pessimism Removal (CPR):    0.480ns
+  Clock Uncertainty:      0.106ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.200ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clock_unbuf rise edge)
+                                                      0.000     0.000 r  <hidden>
+    E3                                                0.000     0.000 r  clk100mhz
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.233     2.715    clk100mhz_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.070    -4.355 r  clock_manager/CLKOUT0
+                         net (fo=1, routed)           1.719    -2.636    clock_unbuf
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096    -2.540 r  clock_buffer/O
+                         net (fo=15736, routed)       1.635    -0.905    core/clk
+    SLICE_X43Y94         FDRE                                         r  core/pt_len_reg[7]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X43Y94         FDRE (Prop_fdre_C_Q)         0.456    -0.449 f  core/pt_len_reg[7]/Q
+                         net (fo=88, routed)          1.945     1.496    core/pt_len_reg_n_0_[7]
+    SLICE_X71Y91         LUT3 (Prop_lut3_I0_O)        0.152     1.648 r  core/perm_iv[6]_i_54/O
+                         net (fo=4, routed)           1.014     2.662    core/perm_iv[6]_i_54_n_0
+    SLICE_X73Y88         LUT4 (Prop_lut4_I3_O)        0.332     2.994 r  core/perm_iv[6]_i_58/O
+                         net (fo=1, routed)           0.000     2.994    core/perm_iv[6]_i_58_n_0
+    SLICE_X73Y88         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     3.526 r  core/perm_iv_reg[6]_i_46/CO[3]
+                         net (fo=1, routed)           0.000     3.526    core/perm_iv_reg[6]_i_46_n_0
+    SLICE_X73Y89         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.222     3.748 r  core/perm_state_reg[159]_i_208/O[0]
+                         net (fo=3, routed)           1.060     4.808    core/perm_state_reg[159]_i_208_n_7
+    SLICE_X71Y91         LUT3 (Prop_lut3_I1_O)        0.327     5.135 f  core/perm_iv[6]_i_43/O
+                         net (fo=2, routed)           0.550     5.685    core/perm_iv[6]_i_43_n_0
+    SLICE_X75Y90         LUT5 (Prop_lut5_I4_O)        0.326     6.011 r  core/perm_iv[6]_i_26/O
+                         net (fo=2, routed)           0.502     6.513    core/perm_iv[6]_i_26_n_0
+    SLICE_X74Y90         LUT6 (Prop_lut6_I0_O)        0.124     6.637 r  core/perm_iv[6]_i_30/O
+                         net (fo=1, routed)           0.000     6.637    core/perm_iv[6]_i_30_n_0
+    SLICE_X74Y90         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.380     7.017 r  core/perm_iv_reg[6]_i_22/CO[3]
+                         net (fo=1, routed)           0.000     7.017    core/perm_iv_reg[6]_i_22_n_0
+    SLICE_X74Y91         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315     7.332 r  core/perm_state_reg[159]_i_92/O[3]
+                         net (fo=8, routed)           0.730     8.061    core/perm_state_reg[159]_i_92_n_4
+    SLICE_X72Y92         LUT2 (Prop_lut2_I0_O)        0.307     8.368 r  core/fsm[4]_i_61/O
+                         net (fo=1, routed)           0.000     8.368    core/fsm[4]_i_61_n_0
+    SLICE_X72Y92         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     8.900 r  core/fsm_reg[4]_i_39/CO[3]
+                         net (fo=1, routed)           0.000     8.900    core/fsm_reg[4]_i_39_n_0
+    SLICE_X72Y93         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.239     9.139 r  core/fsm_reg[4]_i_28/O[2]
+                         net (fo=3, routed)           0.774     9.914    core/fsm_reg[4]_i_28_n_5
+    SLICE_X73Y94         LUT4 (Prop_lut4_I2_O)        0.302    10.216 r  core/fsm[4]_i_52/O
+                         net (fo=1, routed)           0.000    10.216    core/fsm[4]_i_52_n_0
+    SLICE_X73Y94         CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398    10.614 r  core/fsm_reg[4]_i_30/CO[3]
+                         net (fo=1, routed)           0.000    10.614    core/fsm_reg[4]_i_30_n_0
+    SLICE_X73Y95         CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271    10.885 r  core/fsm_reg[4]_i_25/CO[0]
+                         net (fo=11, routed)          0.843    11.727    core/fsm_reg[4]_i_25_n_3
+    SLICE_X71Y94         LUT5 (Prop_lut5_I3_O)        0.399    12.126 r  core/perm_iv[6]_i_21/O
+                         net (fo=21, routed)          0.954    13.080    core/perm_iv[6]_i_21_n_0
+    SLICE_X68Y93         LUT6 (Prop_lut6_I2_O)        0.332    13.412 r  core/out_block[151]_i_20/O
+                         net (fo=5, routed)           0.313    13.725    core/out_block[151]_i_20_n_0
+    SLICE_X69Y93         LUT6 (Prop_lut6_I0_O)        0.124    13.849 r  core/perm_state[159]_i_94/O
+                         net (fo=4, routed)           0.833    14.682    core/perm_state[159]_i_94_n_0
+    SLICE_X67Y95         LUT6 (Prop_lut6_I2_O)        0.124    14.806 r  core/perm_state[159]_i_85/O
+                         net (fo=1, routed)           0.676    15.481    core/perm_state[159]_i_85_n_0
+    SLICE_X67Y98         CARRY4 (Prop_carry4_DI[2]_CO[3])
+                                                      0.398    15.879 r  core/perm_state_reg[159]_i_34/CO[3]
+                         net (fo=12, routed)          0.799    16.678    core/nb_it1
+    SLICE_X67Y94         LUT5 (Prop_lut5_I1_O)        0.124    16.802 f  core/perm_state[159]_i_163/O
+                         net (fo=2, routed)           0.455    17.257    core/perm_state[159]_i_163_n_0
+    SLICE_X68Y93         LUT6 (Prop_lut6_I0_O)        0.124    17.381 r  core/perm_state[159]_i_105/O
+                         net (fo=2, routed)           0.421    17.802    core/perm_state[159]_i_105_n_0
+    SLICE_X69Y92         LUT6 (Prop_lut6_I0_O)        0.124    17.926 r  core/perm_state[159]_i_42/O
+                         net (fo=2, routed)           0.461    18.387    core/perm_state[159]_i_42_n_0
+    SLICE_X69Y94         LUT6 (Prop_lut6_I0_O)        0.124    18.511 r  core/perm_state[159]_i_37/O
+                         net (fo=1, routed)           0.433    18.944    core/perm_state[159]_i_37_n_0
+    SLICE_X69Y94         LUT6 (Prop_lut6_I0_O)        0.124    19.068 r  core/perm_state[159]_i_15/O
+                         net (fo=1, routed)           0.642    19.710    core/perm_state[159]_i_15_n_0
+    SLICE_X68Y94         LUT5 (Prop_lut5_I3_O)        0.124    19.834 r  core/perm_state[159]_i_5/O
+                         net (fo=7, routed)           2.514    22.348    core/perm_state[159]_i_5_n_0
+    SLICE_X30Y102        LUT5 (Prop_lut5_I0_O)        0.124    22.472 r  core/fsm[0]_i_1/O
+                         net (fo=1, routed)           0.332    22.804    core/fsm[0]
+    SLICE_X30Y102        FDRE                                         r  core/fsm_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clock_unbuf rise edge)
+                                                    100.000   100.000 r  <hidden>
+    E3                                                0.000   100.000 r  clk100mhz
+                         net (fo=0)                   0.000   100.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411   101.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.162   102.573    clk100mhz_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.324    95.249 r  clock_manager/CLKOUT0
+                         net (fo=1, routed)           1.639    96.888    clock_unbuf
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    96.979 r  clock_buffer/O
+                         net (fo=15736, routed)       1.505    98.484    core/clk
+    SLICE_X30Y102        FDRE                                         r  core/fsm_reg[0]/C
+                         clock pessimism              0.480    98.965    <hidden>
+                         clock uncertainty           -0.106    98.859    <hidden>
+    SLICE_X30Y102        FDRE (Setup_fdre_C_D)       -0.031    98.828    core/fsm_reg[0]
+  -------------------------------------------------------------------
+                         required time                         98.828    <hidden>
+                         arrival time                         -22.804    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 76.024    <hidden>
+
+
+
+

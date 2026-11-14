@@ -1,0 +1,20 @@
+{
+  "measurement": "cw505-em",
+  "probe": "CW505",
+  "amplifier": "CW502",
+  "amplifier_supply_volts": 3.3,
+  "amplifier_nominal_gain_db": 20,
+  "capture": "CW1173 ChipWhisperer-Lite",
+  "target": "Nexys A7-100T",
+  "target_clock_hz": 10000000,
+  "adc_nominal_hz": 40000000,
+  "samples": 6000,
+  "initial_capture_gain_db": 0,
+  "plaintext_bytes": 4,
+  "associated_data_bytes": 4,
+  "key_policy": "fixed",
+  "pilot_traces": 10,
+  "large_run_traces_per_algorithm": 100000,
+  "probe_position": "Must be measured and recorded before capture",
+  "auto_start": false
+}

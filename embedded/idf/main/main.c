@@ -40,7 +40,28 @@
  * and stops by itself. With seconds, it runs that long instead. */
 #define CHUNKS 100
 #define MAXSECS 3600
+/* `sim <algo> enc|dec`: the second, fixed set -- SIM_CALLS calls of SIM_SIZE
+ * bytes, enc and dec run separately. Leaves the command above untouched. */
+#define SIM_SIZE 1500
+#define SIM_CALLS 10000     /* default; `sim <algo> enc|dec N` overrides it */
+#define SIM_MAXCALLS 10000000
 #define TEXT_SEED 0x20261015ULL /* now seeds only the key and nonce */
+
+/* ChipWhisperer trigger: with -DCW_TRIGGER_GPIO=2 (or any GPIO number), that pin
+ * goes high just before each enc/dec call and low just after. Off by default,
+ * so the meter benchmark is unchanged. */
+#ifdef CW_TRIGGER_GPIO
+#include "driver/gpio.h"
+#define TRIG_INIT() do { gpio_reset_pin(CW_TRIGGER_GPIO); \
+                         gpio_set_direction(CW_TRIGGER_GPIO, GPIO_MODE_OUTPUT); \
+                         gpio_set_level(CW_TRIGGER_GPIO, 0); } while (0)
+#define TRIG_HI() gpio_set_level(CW_TRIGGER_GPIO, 1)
+#define TRIG_LO() gpio_set_level(CW_TRIGGER_GPIO, 0)
+#else
+#define TRIG_INIT() ((void)0)
+#define TRIG_HI() ((void)0)
+#define TRIG_LO() ((void)0)
+#endif
 
 /* The plaintext: this paragraph, repeated to fill MAXLEN bytes. */
 static const char PARAGRAPH[] =
@@ -66,10 +87,12 @@ typedef enum { M_IDLE, M_BUSY, M_ENC, M_DEC, M_STATS, M_CHECK, M_CLOCK } rmode_t
 static volatile rmode_t g_mode = M_IDLE;
 static volatile int g_alg = -1;
 static volatile uint32_t g_size = MSGLEN; /* message bytes per call           */
-static volatile uint32_t g_secs = 0;      /* 0: CHUNKS calls, else this long  */
+static volatile uint32_t g_secs = 0;      /* 0: g_calls calls, else this long */
+static volatile uint32_t g_calls = CHUNKS;/* calls per run when g_secs is 0   */
 static volatile uint32_t g_seq = 0;
 
-static void request(rmode_t m, int alg, uint32_t size, uint32_t secs) {
+static void request(rmode_t m, int alg, uint32_t size, uint32_t secs, uint32_t calls) {
+  g_calls = calls;
   g_mode = m;
   g_alg = alg;
   g_size = size;
@@ -125,13 +148,14 @@ static int prepare(const alg_t *A, uint32_t size, unsigned long long *clen_out) 
   return 0;
 }
 
-static void announce(const char *what, const alg_t *A, uint32_t size, uint32_t secs) {
+static void announce(const char *what, const alg_t *A, uint32_t size, uint32_t secs,
+                     uint32_t ncalls) {
   if (A) {
     printf("RUNNING %s %s  text=%u B key=%d npub=%d tag=%d  free_heap=%u  ",
            A->name, what, (unsigned)size, A->key_bytes(), A->npub_bytes(), A->abytes(),
            (unsigned)esp_get_free_heap_size());
     if (secs) printf("for %u s\r\n", (unsigned)secs);
-    else printf("for %d calls\r\n", CHUNKS);
+    else printf("for %u calls\r\n", (unsigned)ncalls);
   } else
     printf("RUNNING %s\r\n", what);
 }
@@ -214,9 +238,10 @@ static void do_clock(void) {
 
 /* ------------------------------------------------------- workload task --- */
 
-/* Has this run used up its CHUNKS calls, or its seconds? */
-static int run_over(uint32_t secs, uint64_t calls, uint32_t tmask, int64_t t0) {
-  if (!secs) return calls == CHUNKS;
+/* Has this run used up its calls, or its seconds? */
+static int run_over(uint32_t secs, uint64_t calls, uint32_t ncalls, uint32_t tmask,
+                    int64_t t0) {
+  if (!secs) return calls == ncalls;
   if (calls & tmask) return 0;
   return esp_timer_get_time() - t0 >= (int64_t)secs * 1000000;
 }
@@ -228,7 +253,7 @@ static void workload(void *arg) {
   const alg_t *A = NULL;
   uint64_t calls = 0;
   int64_t t0 = 0;
-  uint32_t size = MSGLEN, secs = 0, tmask = 0;
+  uint32_t size = MSGLEN, secs = 0, tmask = 0, ncalls = CHUNKS;
   unsigned long long clen = 0, plen = 0;
 
   for (;;) {
@@ -240,16 +265,17 @@ static void workload(void *arg) {
       A = g_alg >= 0 ? &ALGS[g_alg] : NULL;
       size = g_size;
       secs = g_secs;
+      ncalls = g_calls;
       tmask = size >= 1024 ? 0 : 255; /* tiny calls: read the clock every 256th */
       calls = 0;
       switch (mode) {
         case M_ENC:
         case M_DEC:
           if (prepare(A, size, &clen)) { mode = M_IDLE; break; }
-          announce(mode == M_ENC ? "enc" : "dec", A, size, secs);
+          announce(mode == M_ENC ? "enc" : "dec", A, size, secs, ncalls);
           t0 = esp_timer_get_time();
           break;
-        case M_BUSY: announce("busy (no crypto)", NULL, 0, 0); t0 = esp_timer_get_time(); break;
+        case M_BUSY: announce("busy (no crypto)", NULL, 0, 0, 0); t0 = esp_timer_get_time(); break;
         case M_STATS: do_stats(A); mode = M_IDLE; break;
         case M_CHECK: do_check(); mode = M_IDLE; break;
         case M_CLOCK: do_clock(); mode = M_IDLE; break;
@@ -259,16 +285,21 @@ static void workload(void *arg) {
 
     switch (mode) {
       case M_ENC:
+        TRIG_HI();
         A->enc(ct, &clen, msg, size, ad0, 0, npub, key);
-        if (run_over(secs, ++calls, tmask, t0)) { finish(mode, A, size, calls, t0); mode = M_IDLE; printf("IDLE\r\n"); }
+        TRIG_LO();
+        if (run_over(secs, ++calls, ncalls, tmask, t0)) { finish(mode, A, size, calls, t0); mode = M_IDLE; printf("IDLE\r\n"); }
         break;
       case M_DEC:
-        if (A->dec(pt, &plen, ct, clen, ad0, 0, npub, key) != 0 || plen != size) {
+        TRIG_HI();
+        int dec_rc = A->dec(pt, &plen, ct, clen, ad0, 0, npub, key);
+        TRIG_LO();
+        if (dec_rc != 0 || plen != size) {
           printf("ERROR %s: decrypt rejected the ciphertext -- stopping\r\n", A->name);
           mode = M_IDLE;
           break;
         }
-        if (run_over(secs, ++calls, tmask, t0)) { finish(mode, A, size, calls, t0); mode = M_IDLE; printf("IDLE\r\n"); }
+        if (run_over(secs, ++calls, ncalls, tmask, t0)) { finish(mode, A, size, calls, t0); mode = M_IDLE; printf("IDLE\r\n"); }
         break;
       case M_BUSY: {
         volatile uint32_t x = 1;
@@ -287,13 +318,14 @@ static void help(void) {
   printf("\r\ncommands:\r\n"
          "  <algo> enc|dec [size] [secs]  run on `size`-byte messages (default 4096, max %d):\r\n"
          "                            100 calls, or `secs` seconds if given; then stop (or type stop)\r\n"
+         "  sim <algo> enc|dec [N]    fixed set: N calls (default %d) of %d B, then stop\r\n"
          "  stop | idle               stop the run; CPU idles (meter baseline)\r\n"
          "  busy                      tight loop, no crypto (can the meter see any load?)\r\n"
          "  stats <algo>              cycles/byte for enc and dec (not for the meter run)\r\n"
          "  check                     all 11 vs the x86 reference, byte for byte\r\n"
          "  clock                     cycle counter vs microsecond timer\r\n"
          "  list | help\r\n"
-         "algos:", MAXLEN);
+         "algos:", MAXLEN, SIM_CALLS, SIM_SIZE);
   for (int i = 0; i < N_ALGS; ++i) printf(" %s", ALGS[i].name);
   printf("\r\n");
 }
@@ -305,12 +337,25 @@ static void handle(char *line) {
   if (n == 0) return;
 
   if (!strcmp(tok[0], "help") || !strcmp(tok[0], "list")) help();
-  else if (!strcmp(tok[0], "stop") || !strcmp(tok[0], "idle")) request(M_IDLE, -1, MSGLEN, 0);
-  else if (!strcmp(tok[0], "busy")) request(M_BUSY, -1, MSGLEN, 0);
-  else if (!strcmp(tok[0], "check")) request(M_CHECK, -1, MSGLEN, 0);
-  else if (!strcmp(tok[0], "clock")) request(M_CLOCK, -1, MSGLEN, 0);
+  else if (!strcmp(tok[0], "sim") && (n == 3 || n == 4) && find_alg(tok[1]) >= 0 &&
+           (!strcmp(tok[2], "enc") || !strcmp(tok[2], "dec"))) {
+    uint32_t calls = SIM_CALLS;
+    char *end;
+    if (n == 4) {
+      calls = (uint32_t)strtoul(tok[3], &end, 10);
+      if (*end || calls < 1 || calls > SIM_MAXCALLS) {
+        printf("N must be 1..%d\r\n", SIM_MAXCALLS);
+        return;
+      }
+    }
+    request(tok[2][0] == 'e' ? M_ENC : M_DEC, find_alg(tok[1]), SIM_SIZE, 0, calls);
+  }
+  else if (!strcmp(tok[0], "stop") || !strcmp(tok[0], "idle")) request(M_IDLE, -1, MSGLEN, 0, CHUNKS);
+  else if (!strcmp(tok[0], "busy")) request(M_BUSY, -1, MSGLEN, 0, CHUNKS);
+  else if (!strcmp(tok[0], "check")) request(M_CHECK, -1, MSGLEN, 0, CHUNKS);
+  else if (!strcmp(tok[0], "clock")) request(M_CLOCK, -1, MSGLEN, 0, CHUNKS);
   else if (!strcmp(tok[0], "stats") && n == 2 && find_alg(tok[1]) >= 0)
-    request(M_STATS, find_alg(tok[1]), MSGLEN, 0);
+    request(M_STATS, find_alg(tok[1]), MSGLEN, 0, CHUNKS);
   else if (n >= 2 && find_alg(tok[0]) >= 0 &&
            (!strcmp(tok[1], "enc") || !strcmp(tok[1], "encrypt") ||
             !strcmp(tok[1], "dec") || !strcmp(tok[1], "decrypt"))) {
@@ -330,7 +375,7 @@ static void handle(char *line) {
         return;
       }
     }
-    request(tok[1][0] == 'e' ? M_ENC : M_DEC, find_alg(tok[0]), size, secs);
+    request(tok[1][0] == 'e' ? M_ENC : M_DEC, find_alg(tok[0]), size, secs, CHUNKS);
   } else printf("unknown command (type help)\r\n");
 }
 
@@ -365,6 +410,7 @@ void app_main(void) {
   usb_serial_jtag_vfs_use_driver();     /* blocking, interrupt-driven stdin   */
 
   init_data();
+  TRIG_INIT();
   printf("\r\n=== AEAD power-meter firmware, ESP32-C6, %d MHz, %s ===\r\n",
          CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ,
 #ifdef __OPTIMIZE__

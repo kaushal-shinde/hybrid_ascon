@@ -1,0 +1,124 @@
+{
+  "manifest": {
+    "algorithm": "sparkle",
+    "algorithm_id": 7,
+    "target_hz": 10000000,
+    "capture_phase": "full-operation-batch",
+    "initialization_definition": "Last nonce word and initial eleven-step SPARKLE permutation",
+    "post_init_hold_cycles": 0,
+    "sources": {
+      "hardware/rtl/sparkle_lwc.v": "6100d86b1ff1e6c05501bdea2574a03201c186c7038e9cece4bd5b36b75bf782",
+      "chipwhisperer/fpga-experiment/batch/build/sparkle/dataset_top.v": "fb97c75c93e2577f02082cd72e81bbbe49421d0e6aac05b08cde3ee5be0ef37f",
+      "chipwhisperer/fpga-experiment/batch/build/sparkle/cipher.v": "c3fe1425d1cb72b0ba8ba10995fb12ccf061d35031254a00e83411d01662dd87",
+      "dataset-generation/host/patches.py": "779b22c26492060386a4f8ea028b3bc099a357edb6d2ac1a050689ffc92b76a8",
+      "dataset-generation/host/prepare_fpga.py": "4a27e47ff9e2655cde64554c7b915856adf45538a5f441b0232e3a82bda36faa",
+      "dataset-generation/host/initialization.py": "92776ad977ded765cee1e79afdc8dad3b13566f89be3e09c28c5d0a20db811e8",
+      "dataset-generation/fpga/constraints/nexys-a7-100t.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+      "chipwhisperer/fpga-experiment/batch/build/sparkle/rtl/lwc_adapter.v": "57fd10df113f2bc364c0bbafc1f924559209c127a14bac73ec34b6c9b99317d4",
+      "chipwhisperer/fpga-experiment/batch/build/sparkle/rtl/block_adapter.v": "150497a49a1522a8479d5cadadcde1b206d681f17de803217459f38b4252b906",
+      "chipwhisperer/fpga-experiment/batch/build/sparkle/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1",
+      "chipwhisperer/fpga-experiment/batch/build/sparkle/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+      "chipwhisperer/fpga-experiment/batch/build/sparkle/rtl/control.v": "2d1a85d98be8d389cf1edd7a2f8e7a802a3de1542af76ee15b0722424e6333e5",
+      "chipwhisperer/fpga-experiment/prepare.py": "dc3cf53ba9cd0f3cd2197477eb088e2a9110474a8f648966e15ebd45e2359fdd",
+      "chipwhisperer/fpga-experiment/prepare_batch.py": "7431c5fe27eca67771290de52239a8a9e70b8c728a9f3dbf710784bc22b76937"
+    },
+    "protocol": "BB-v1",
+    "message_bytes": 64,
+    "ad_bytes": 16
+  },
+  "bitstream_sha256": "63bcc65916b83526da334770918ccd92a96e213331408228c276f330be3c3dee",
+  "measured_reference_hz": 10000431.0,
+  "input_policy": "same key/nonce/plaintext/AD each operation; performance-only benchmark",
+  "rows": [
+    {
+      "algorithm": "sparkle",
+      "mode": "enc",
+      "operations_N": 10000,
+      "message_bytes": 64,
+      "ad_bytes": 16,
+      "time_taken_s": 0.1100064,
+      "time_per_operation_us": 11.00064,
+      "throughput_Mbps": 46.54274660383396,
+      "summed_operation_time_s": 0.107,
+      "mean_operation_cycles": 107,
+      "design_LUTs": 14166,
+      "critical_path_ns": "18.771",
+      "operating_clock_MHz": 10,
+      "measured_clock_MHz": 10.000431,
+      "maximum_clock_MHz": "",
+      "E_run_mWh": "",
+      "V_max_V": "",
+      "I_max_A": "",
+      "P_max_W": "",
+      "energy_per_operation_uJ": "",
+      "energy_per_byte_nJ": "",
+      "energy_per_bit_nJ": "",
+      "clock_forward_path_ns": "4.028",
+      "core_path_startpoint": "core/pi_reg[2]/C",
+      "core_path_endpoint": "core/x1_reg[11]/D"
+    },
+    {
+      "algorithm": "sparkle",
+      "mode": "dec",
+      "operations_N": 10000,
+      "message_bytes": 64,
+      "ad_bytes": 16,
+      "time_taken_s": 0.1100064,
+      "time_per_operation_us": 11.00064,
+      "throughput_Mbps": 46.54274660383396,
+      "summed_operation_time_s": 0.107,
+      "mean_operation_cycles": 107,
+      "design_LUTs": 14166,
+      "critical_path_ns": "18.771",
+      "operating_clock_MHz": 10,
+      "measured_clock_MHz": 10.000431,
+      "maximum_clock_MHz": "",
+      "E_run_mWh": "",
+      "V_max_V": "",
+      "I_max_A": "",
+      "P_max_W": "",
+      "energy_per_operation_uJ": "",
+      "energy_per_byte_nJ": "",
+      "energy_per_bit_nJ": "",
+      "clock_forward_path_ns": "4.028",
+      "core_path_startpoint": "core/pi_reg[2]/C",
+      "core_path_endpoint": "core/x1_reg[11]/D"
+    }
+  ],
+  "batches": {
+    "enc": {
+      "pilot": {
+        "completed": 10,
+        "error_count": 0,
+        "operation_cycle_sum": 1070,
+        "batch_elapsed_cycles": 1164,
+        "host_control_wall_s": 0.11156273900996894
+      },
+      "measurement": {
+        "completed": 10000,
+        "error_count": 0,
+        "operation_cycle_sum": 1070000,
+        "batch_elapsed_cycles": 1100064,
+        "host_control_wall_s": 0.24015070195309818
+      },
+      "final_output_verified": true
+    },
+    "dec": {
+      "pilot": {
+        "completed": 10,
+        "error_count": 0,
+        "operation_cycle_sum": 1070,
+        "batch_elapsed_cycles": 1164,
+        "host_control_wall_s": 0.11224558000685647
+      },
+      "measurement": {
+        "completed": 10000,
+        "error_count": 0,
+        "operation_cycle_sum": 1070000,
+        "batch_elapsed_cycles": 1100064,
+        "host_control_wall_s": 0.24003292102133855
+      },
+      "final_output_verified": true
+    }
+  }
+}

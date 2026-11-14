@@ -1,0 +1,46 @@
+{
+  "ascon": {
+    "stage": "complete",
+    "utc": "2026-11-10T17:48:00.266833+00:00"
+  },
+  "sipcon64": {
+    "stage": "complete",
+    "utc": "2026-11-10T17:53:39.821004+00:00"
+  },
+  "tinyjambu": {
+    "stage": "complete",
+    "utc": "2026-11-10T17:59:20.989154+00:00"
+  },
+  "xoodyak": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:05:17.573294+00:00"
+  },
+  "giftcofb": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:10:53.448344+00:00"
+  },
+  "grain": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:16:27.140439+00:00"
+  },
+  "sparkle": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:22:11.586884+00:00"
+  },
+  "elephant": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:28:45.628060+00:00"
+  },
+  "isap": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:35:04.649761+00:00"
+  },
+  "photonbeetle": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:41:54.100499+00:00"
+  },
+  "romulus": {
+    "stage": "complete",
+    "utc": "2026-11-10T18:47:47.039058+00:00"
+  }
+}

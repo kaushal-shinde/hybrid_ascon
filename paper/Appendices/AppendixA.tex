@@ -1,0 +1,35 @@
+\chapter{Experimental Records and Reproducibility}
+\label{app:records}
+The results in this thesis are drawn from repository records. The ESP32-C6
+and FPGA workloads are distinct and must not be treated as matched-size tests.
+
+\section{ESP32-C6 records}
+The cycle measurements use 4,096-byte messages, empty AD and best-of-eight
+timing after two warm-up calls. The source files are
+\path{embedded/}\allowbreak\path{results/}\allowbreak\path{cycles_esp32c6.csv} and
+\path{chipwhisperer/}\allowbreak\path{results/}\allowbreak\path{memory_esp32c6.csv}.
+The 1,500-byte trace study uses 10,000 traces per direction, with numerical
+summaries under \path{chipwhisperer/}\allowbreak\path{results_10000_1500B/}.
+
+\section{Nexys A7 records}
+The batch measurements use 64-byte messages, 16-byte AD and 10,000 operations
+per direction at nominal 10~MHz. The recorded campaign is
+\path{chipwhisperer/}\allowbreak\path{fpga-experiment/}\allowbreak\path{runs/}\allowbreak\path{batch64-ad16-N10000-20261110/}.
+The separate ten-trace-per-direction RMS-model calculation is stored under
+\path{chipwhisperer/}\allowbreak\path{fpga-experiment/}\allowbreak\path{runs/}\allowbreak\path{paper-rms-64-ad16-10captures-20261111/}.
+Physical voltage/current and total board consumption are not established by
+these AC-coupled model calculations.
+
+\section{Statistical-test records}
+Per-subtest results and fifteen-family summaries are stored under
+\path{security/}\allowbreak\path{results/}. They use the repository's SP~800-22 implementation;
+this is distinguished from running the official NIST executable.
+
+\section{Connection records}
+The circuit diagrams and connection tables are maintained in the file
+listed below:
+\begin{quote}
+\small\path{paper/measurement-circuits.md}
+\end{quote}
+The document distinguishes the ESP32, Nexys shunt, electromagnetic and
+oscilloscope configurations.

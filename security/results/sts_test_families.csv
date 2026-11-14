@@ -1,0 +1,76 @@
+stream,test,subtests,failed_subtests,min_uniformity_p,min_pass_proportion,worst_passed,worst_sequences,worst_proportion_subtest,min_eligible_sequences,max_eligible_sequences,family_result,implementation
+ctstream,Frequency (monobit),1,0,0.8631858819462047,0.9921875,127,128,frequency,128,128,PASS,repository SP800-22 implementation
+ctstream,Block frequency,1,0,0.887367368615323,0.9921875,127,128,block-frequency,128,128,PASS,repository SP800-22 implementation
+ctstream,Runs,1,0,0.6046189446684883,1.0,128,128,runs,128,128,PASS,repository SP800-22 implementation
+ctstream,Longest run of ones,1,0,0.6857937542769792,0.9921875,127,128,longest-run,128,128,PASS,repository SP800-22 implementation
+ctstream,Binary matrix rank,1,0,0.46363065515100965,0.9921875,127,128,matrix-rank,128,128,PASS,repository SP800-22 implementation
+ctstream,DFT (spectral),1,0,0.39245576033480667,0.984375,126,128,dft-spectral,128,128,PASS,repository SP800-22 implementation
+ctstream,Non-overlapping template,148,3,0.013073251490559589,0.9609375,123,128,non-overlapping[077],128,128,HAS FAILED SUBTESTS,repository SP800-22 implementation
+ctstream,Overlapping template,1,0,0.36587670266078803,1.0,128,128,overlapping,128,128,PASS,repository SP800-22 implementation
+ctstream,Universal,1,0,0.9998294905878233,1.0,128,128,universal,128,128,PASS,repository SP800-22 implementation
+ctstream,Linear complexity,1,0,0.5884365403375236,1.0,128,128,linear-complexity,128,128,PASS,repository SP800-22 implementation
+ctstream,Serial,2,0,0.17275684663830085,0.984375,126,128,serial-1,128,128,PASS,repository SP800-22 implementation
+ctstream,Approximate entropy,1,0,0.3790234637073001,1.0,128,128,approximate-entropy,128,128,PASS,repository SP800-22 implementation
+ctstream,Cumulative sums,2,0,0.08755917095280222,0.9765625,125,128,cusum-forward,128,128,PASS,repository SP800-22 implementation
+ctstream,Random excursions,8,0,0.08217746494748562,0.9743589743589743,76,78,random-excursions[+3],78,78,PASS,repository SP800-22 implementation
+ctstream,Random excursions variant,18,0,0.03638228317037772,0.9615384615384616,75,78,random-excursions-variant[+2],78,78,PASS,repository SP800-22 implementation
+tag,Frequency (monobit),1,0,0.29323520206828035,0.984375,126,128,frequency,128,128,PASS,repository SP800-22 implementation
+tag,Block frequency,1,0,0.6208553674710526,0.9921875,127,128,block-frequency,128,128,PASS,repository SP800-22 implementation
+tag,Runs,1,0,0.14506885683439977,0.984375,126,128,runs,128,128,PASS,repository SP800-22 implementation
+tag,Longest run of ones,1,0,0.7018787680597236,1.0,128,128,longest-run,128,128,PASS,repository SP800-22 implementation
+tag,Binary matrix rank,1,0,0.5091619454125058,0.9765625,125,128,matrix-rank,128,128,PASS,repository SP800-22 implementation
+tag,DFT (spectral),1,0,0.8503371601291135,0.9921875,127,128,dft-spectral,128,128,PASS,repository SP800-22 implementation
+tag,Non-overlapping template,148,1,0.01910545576853519,0.9609375,123,128,non-overlapping[085],128,128,HAS FAILED SUBTESTS,repository SP800-22 implementation
+tag,Overlapping template,1,0,0.6857937542769792,0.9921875,127,128,overlapping,128,128,PASS,repository SP800-22 implementation
+tag,Universal,1,0,0.5404568187577321,0.9921875,127,128,universal,128,128,PASS,repository SP800-22 implementation
+tag,Linear complexity,1,0,0.9459927581327436,0.984375,126,128,linear-complexity,128,128,PASS,repository SP800-22 implementation
+tag,Serial,2,0,0.2410427626826214,0.984375,126,128,serial-1,128,128,PASS,repository SP800-22 implementation
+tag,Approximate entropy,1,0,0.044041311012245246,0.984375,126,128,approximate-entropy,128,128,PASS,repository SP800-22 implementation
+tag,Cumulative sums,2,0,0.26101231721524637,1.0,128,128,cusum-backward,128,128,PASS,repository SP800-22 implementation
+tag,Random excursions,8,0,0.15043465528796476,0.9722222222222222,70,72,random-excursions[+2],72,72,PASS,repository SP800-22 implementation
+tag,Random excursions variant,18,0,0.01658943633771754,0.9722222222222222,70,72,random-excursions-variant[+6],72,72,PASS,repository SP800-22 implementation
+perm_r10,Frequency (monobit),1,0,0.32820000479590755,1.0,128,128,frequency,128,128,PASS,repository SP800-22 implementation
+perm_r10,Block frequency,1,0,0.07586528373355837,0.984375,126,128,block-frequency,128,128,PASS,repository SP800-22 implementation
+perm_r10,Runs,1,0,0.5723331919692177,1.0,128,128,runs,128,128,PASS,repository SP800-22 implementation
+perm_r10,Longest run of ones,1,0,0.32820000479590766,0.96875,124,128,longest-run,128,128,PASS,repository SP800-22 implementation
+perm_r10,Binary matrix rank,1,0,0.3530210075117016,0.984375,126,128,matrix-rank,128,128,PASS,repository SP800-22 implementation
+perm_r10,DFT (spectral),1,0,0.7018787680597235,0.984375,126,128,dft-spectral,128,128,PASS,repository SP800-22 implementation
+perm_r10,Non-overlapping template,148,0,0.013807920374432164,0.96875,124,128,non-overlapping[015],128,128,PASS,repository SP800-22 implementation
+perm_r10,Overlapping template,1,0,0.6371194071693985,1.0,128,128,overlapping,128,128,PASS,repository SP800-22 implementation
+perm_r10,Universal,1,0,0.8755390252983379,0.9921875,127,128,universal,128,128,PASS,repository SP800-22 implementation
+perm_r10,Linear complexity,1,0,0.6696181835369477,0.9921875,127,128,linear-complexity,128,128,PASS,repository SP800-22 implementation
+perm_r10,Serial,2,0,0.21330930508341656,0.9765625,125,128,serial-1,128,128,PASS,repository SP800-22 implementation
+perm_r10,Approximate entropy,1,0,0.13876115905219866,0.9921875,127,128,approximate-entropy,128,128,PASS,repository SP800-22 implementation
+perm_r10,Cumulative sums,2,0,0.048715976147641296,1.0,128,128,cusum-backward,128,128,PASS,repository SP800-22 implementation
+perm_r10,Random excursions,8,0,0.14712998136525016,0.9900990099009901,100,101,random-excursions[+3],101,101,PASS,repository SP800-22 implementation
+perm_r10,Random excursions variant,18,0,0.021297590053421564,0.9702970297029703,98,101,random-excursions-variant[-4],101,101,PASS,repository SP800-22 implementation
+perm_r6,Frequency (monobit),1,0,0.7336470899605735,0.96875,124,128,frequency,128,128,PASS,repository SP800-22 implementation
+perm_r6,Block frequency,1,0,0.40616701489261636,1.0,128,128,block-frequency,128,128,PASS,repository SP800-22 implementation
+perm_r6,Runs,1,0,0.4343945529343132,0.9921875,127,128,runs,128,128,PASS,repository SP800-22 implementation
+perm_r6,Longest run of ones,1,0,0.7018787680597235,0.984375,126,128,longest-run,128,128,PASS,repository SP800-22 implementation
+perm_r6,Binary matrix rank,1,0,0.7646551179758228,1.0,128,128,matrix-rank,128,128,PASS,repository SP800-22 implementation
+perm_r6,DFT (spectral),1,0,0.46363065515100965,0.9921875,127,128,dft-spectral,128,128,PASS,repository SP800-22 implementation
+perm_r6,Non-overlapping template,148,1,0.004768822476751347,0.9609375,123,128,non-overlapping[440],128,128,HAS FAILED SUBTESTS,repository SP800-22 implementation
+perm_r6,Overlapping template,1,0,0.1268417134201351,0.9921875,127,128,overlapping,128,128,PASS,repository SP800-22 implementation
+perm_r6,Universal,1,0,0.7646551179758229,1.0,128,128,universal,128,128,PASS,repository SP800-22 implementation
+perm_r6,Linear complexity,1,0,0.1584098594716396,1.0,128,128,linear-complexity,128,128,PASS,repository SP800-22 implementation
+perm_r6,Serial,2,0,0.10082136631732418,0.9921875,127,128,serial-2,128,128,PASS,repository SP800-22 implementation
+perm_r6,Approximate entropy,1,0,0.5091619454125058,0.984375,126,128,approximate-entropy,128,128,PASS,repository SP800-22 implementation
+perm_r6,Cumulative sums,2,0,0.13876115905219902,0.96875,124,128,cusum-backward,128,128,PASS,repository SP800-22 implementation
+perm_r6,Random excursions,8,0,0.21886538532837413,0.9634146341463414,79,82,random-excursions[-1],82,82,PASS,repository SP800-22 implementation
+perm_r6,Random excursions variant,18,1,0.056487285611425006,0.9512195121951219,78,82,random-excursions-variant[+7],82,82,HAS FAILED SUBTESTS,repository SP800-22 implementation
+permrate_r6,Frequency (monobit),1,0,0.28218982994263464,0.9921875,127,128,frequency,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Block frequency,1,0,0.9093437029245452,0.9921875,127,128,block-frequency,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Runs,1,0,0.887367368615323,1.0,128,128,runs,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Longest run of ones,1,0,0.11581006686665934,0.984375,126,128,longest-run,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Binary matrix rank,1,0,0.06245167219602517,0.9921875,127,128,matrix-rank,128,128,PASS,repository SP800-22 implementation
+permrate_r6,DFT (spectral),1,0,0.06558784011493973,0.9921875,127,128,dft-spectral,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Non-overlapping template,148,3,0.0008662936616625734,0.953125,122,128,non-overlapping[023],128,128,HAS FAILED SUBTESTS,repository SP800-22 implementation
+permrate_r6,Overlapping template,1,0,0.3045856926325375,0.9921875,127,128,overlapping,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Universal,1,0,0.12121793919758132,0.9765625,125,128,universal,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Linear complexity,1,0,0.06886533114728932,0.9921875,127,128,linear-complexity,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Serial,2,0,0.6696181835369477,0.984375,126,128,serial-2,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Approximate entropy,1,0,0.7336470899605734,0.9921875,127,128,approximate-entropy,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Cumulative sums,2,0,0.3530210075117021,1.0,128,128,cusum-backward,128,128,PASS,repository SP800-22 implementation
+permrate_r6,Random excursions,8,0,0.16792308027164166,0.9855072463768116,68,69,random-excursions[+1],69,69,PASS,repository SP800-22 implementation
+permrate_r6,Random excursions variant,18,0,0.025440483450956026,0.9710144927536232,67,69,random-excursions-variant[+2],69,69,PASS,repository SP800-22 implementation

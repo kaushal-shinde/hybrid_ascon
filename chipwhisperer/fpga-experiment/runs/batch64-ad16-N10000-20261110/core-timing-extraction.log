@@ -1,0 +1,439 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 07-aug-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Nov 11 11:18:19 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source /tmp/extract-core-timing.tcl
+# set output_root [lindex $argv 0]
+# set fh [open [file join $output_root core-timing.csv] w]
+# puts $fh "algorithm,core_register_path_ns,startpoint,endpoint"
+# foreach algorithm {ascon sipcon64 tinyjambu xoodyak giftcofb grain sparkle elephant isap photonbeetle romulus} {
+#  open_checkpoint [file join /tmp/nexys-batch-build $algorithm routed.dcp]
+#  set regs [filter [all_registers -cells] {NAME =~ core/*}]
+#  if {[llength $regs] == 0} {error "No core registers for $algorithm"}
+#  set outputs [get_pins -of_objects $regs -filter {REF_PIN_NAME == Q || REF_PIN_NAME == QN}]
+#  set inputs [get_pins -of_objects $regs -filter {REF_PIN_NAME == D}]
+#  if {[llength $outputs] == 0 || [llength $inputs] == 0} {error "No register data pins for $algorithm"}
+#  set paths [get_timing_paths -from $outputs -to $inputs -delay_type max -max_paths 1 -nworst 1]
+#  if {[llength $paths] != 1} {error "No core register path for $algorithm"}
+#  set path [lindex $paths 0]
+#  report_timing -from $outputs -to $inputs -delay_type max -max_paths 1 -file [file join $output_root ${algorithm}-core-timing.rpt]
+#  puts $fh "$algorithm,[get_property DATAPATH_DELAY $path],[get_property STARTPOINT_PIN $path],[get_property ENDPOINT_PIN $path]"
+#  flush $fh
+#  close_design
+# }
+Command: open_checkpoint /tmp/nexys-batch-build/ascon/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.03 . Memory (MB): peak = 1444.672 ; gain = 7.938 ; free physical = 6191 ; free virtual = 13932
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 1878.730 ; gain = 0.000 ; free physical = 5775 ; free virtual = 13544
+INFO: [Netlist 29-17] Analyzing 2322 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1967.449 ; gain = 4.000 ; free physical = 5664 ; free virtual = 13439
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2563.301 ; gain = 0.000 ; free physical = 5119 ; free virtual = 12887
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2563.301 ; gain = 0.000 ; free physical = 5119 ; free virtual = 12887
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2563.301 ; gain = 0.000 ; free physical = 5119 ; free virtual = 12887
+Read placeStorage: Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.44 . Memory (MB): peak = 2584.379 ; gain = 21.078 ; free physical = 5088 ; free virtual = 12880
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2584.379 ; gain = 0.000 ; free physical = 5088 ; free virtual = 12880
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.43 ; elapsed = 00:00:00.11 . Memory (MB): peak = 2584.379 ; gain = 0.000 ; free physical = 5073 ; free virtual = 12868
+Read Physdb Files: Time (s): cpu = 00:00:00.89 ; elapsed = 00:00:00.58 . Memory (MB): peak = 2584.379 ; gain = 21.078 ; free physical = 5073 ; free virtual = 12868
+Restored from archive | CPU: 0.940000 secs | Memory: 17.084717 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.93 ; elapsed = 00:00:00.62 . Memory (MB): peak = 2584.379 ; gain = 30.984 ; free physical = 5073 ; free virtual = 12868
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2584.379 ; gain = 0.000 ; free physical = 5064 ; free virtual = 12860
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:28 ; elapsed = 00:00:14 . Memory (MB): peak = 2584.414 ; gain = 1151.648 ; free physical = 5064 ; free virtual = 12860
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/sipcon64/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4978 ; free virtual = 12747
+Netlist sorting complete. Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4958 ; free virtual = 12736
+INFO: [Netlist 29-17] Analyzing 2487 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4979 ; free virtual = 12749
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4973 ; free virtual = 12728
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4973 ; free virtual = 12728
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4973 ; free virtual = 12728
+Read placeStorage: Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.44 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4977 ; free virtual = 12736
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4977 ; free virtual = 12736
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.41 ; elapsed = 00:00:00.11 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4981 ; free virtual = 12742
+Read Physdb Files: Time (s): cpu = 00:00:00.88 ; elapsed = 00:00:00.58 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4981 ; free virtual = 12742
+Restored from archive | CPU: 0.890000 secs | Memory: 15.781281 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00.88 ; elapsed = 00:00:00.59 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4981 ; free virtual = 12742
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2627.035 ; gain = 0.000 ; free physical = 4981 ; free virtual = 12742
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2627.070 ; gain = 0.035 ; free physical = 4985 ; free virtual = 12739
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/tinyjambu/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2635.035 ; gain = 0.000 ; free physical = 5003 ; free virtual = 12740
+Netlist sorting complete. Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.07 . Memory (MB): peak = 2635.035 ; gain = 0.000 ; free physical = 5012 ; free virtual = 12760
+INFO: [Netlist 29-17] Analyzing 4148 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2635.035 ; gain = 0.000 ; free physical = 5009 ; free virtual = 12764
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2635.035 ; gain = 0.000 ; free physical = 5058 ; free virtual = 12797
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2635.035 ; gain = 0.000 ; free physical = 5058 ; free virtual = 12797
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2635.035 ; gain = 0.000 ; free physical = 5058 ; free virtual = 12797
+Read placeStorage: Time (s): cpu = 00:00:00.7 ; elapsed = 00:00:00.7 . Memory (MB): peak = 2636.035 ; gain = 1.000 ; free physical = 5038 ; free virtual = 12795
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2636.035 ; gain = 0.000 ; free physical = 5038 ; free virtual = 12795
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.69 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2636.035 ; gain = 0.000 ; free physical = 5035 ; free virtual = 12793
+Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.92 . Memory (MB): peak = 2636.035 ; gain = 1.000 ; free physical = 5034 ; free virtual = 12791
+Restored from archive | CPU: 1.450000 secs | Memory: 25.061157 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.92 . Memory (MB): peak = 2636.035 ; gain = 1.000 ; free physical = 5037 ; free virtual = 12795
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2636.035 ; gain = 0.000 ; free physical = 5030 ; free virtual = 12790
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2636.070 ; gain = 1.035 ; free physical = 5037 ; free virtual = 12785
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/xoodyak/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4956 ; free virtual = 12715
+Netlist sorting complete. Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4959 ; free virtual = 12721
+INFO: [Netlist 29-17] Analyzing 4247 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4967 ; free virtual = 12734
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4916 ; free virtual = 12702
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4916 ; free virtual = 12702
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4916 ; free virtual = 12702
+Read placeStorage: Time (s): cpu = 00:00:00.75 ; elapsed = 00:00:00.76 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4881 ; free virtual = 12705
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4881 ; free virtual = 12705
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.76 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4874 ; free virtual = 12708
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.98 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4874 ; free virtual = 12708
+Restored from archive | CPU: 1.560000 secs | Memory: 25.030258 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.98 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4874 ; free virtual = 12708
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2707.848 ; gain = 0.000 ; free physical = 4870 ; free virtual = 12705
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:10 . Memory (MB): peak = 2707.883 ; gain = 0.035 ; free physical = 4877 ; free virtual = 12713
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/giftcofb/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 4894 ; free virtual = 12681
+Netlist sorting complete. Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.1 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 4889 ; free virtual = 12710
+INFO: [Netlist 29-17] Analyzing 4192 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 4879 ; free virtual = 12693
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5137 ; free virtual = 12899
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5137 ; free virtual = 12899
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5137 ; free virtual = 12899
+Read placeStorage: Time (s): cpu = 00:00:00.84 ; elapsed = 00:00:00.84 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5150 ; free virtual = 12910
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5150 ; free virtual = 12910
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.73 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5150 ; free virtual = 12911
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5149 ; free virtual = 12910
+Restored from archive | CPU: 1.630000 secs | Memory: 27.457275 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5149 ; free virtual = 12910
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2716.848 ; gain = 0.000 ; free physical = 5167 ; free virtual = 12906
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2716.883 ; gain = 0.035 ; free physical = 5167 ; free virtual = 12907
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/grain/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 5125 ; free virtual = 12874
+Netlist sorting complete. Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 5145 ; free virtual = 12882
+INFO: [Netlist 29-17] Analyzing 4194 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 5057 ; free virtual = 12815
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4967 ; free virtual = 12719
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4967 ; free virtual = 12719
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4967 ; free virtual = 12719
+Read placeStorage: Time (s): cpu = 00:00:00.65 ; elapsed = 00:00:00.66 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4973 ; free virtual = 12715
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4973 ; free virtual = 12715
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.68 ; elapsed = 00:00:00.16 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4974 ; free virtual = 12716
+Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.86 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4974 ; free virtual = 12716
+Restored from archive | CPU: 1.390000 secs | Memory: 24.388687 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.86 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4974 ; free virtual = 12716
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2741.848 ; gain = 0.000 ; free physical = 4978 ; free virtual = 12720
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:10 . Memory (MB): peak = 2741.883 ; gain = 0.035 ; free physical = 4978 ; free virtual = 12720
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/sparkle/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2741.883 ; gain = 0.000 ; free physical = 5005 ; free virtual = 12760
+Netlist sorting complete. Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2741.883 ; gain = 0.000 ; free physical = 5013 ; free virtual = 12769
+INFO: [Netlist 29-17] Analyzing 4173 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2741.883 ; gain = 0.000 ; free physical = 5001 ; free virtual = 12771
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5057 ; free virtual = 12835
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5053 ; free virtual = 12831
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5053 ; free virtual = 12831
+Read placeStorage: Time (s): cpu = 00:00:00.81 ; elapsed = 00:00:00.82 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5035 ; free virtual = 12811
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5035 ; free virtual = 12811
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.79 ; elapsed = 00:00:00.18 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5024 ; free virtual = 12799
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5024 ; free virtual = 12799
+Restored from archive | CPU: 1.660000 secs | Memory: 28.998825 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5024 ; free virtual = 12799
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2773.848 ; gain = 0.000 ; free physical = 5023 ; free virtual = 12800
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2773.883 ; gain = 32.000 ; free physical = 5023 ; free virtual = 12800
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/elephant/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2773.883 ; gain = 0.000 ; free physical = 4986 ; free virtual = 12769
+Netlist sorting complete. Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2773.883 ; gain = 0.000 ; free physical = 4993 ; free virtual = 12769
+INFO: [Netlist 29-17] Analyzing 4729 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2773.883 ; gain = 0.000 ; free physical = 5028 ; free virtual = 12782
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4971 ; free virtual = 12721
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4971 ; free virtual = 12721
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4971 ; free virtual = 12721
+Read placeStorage: Time (s): cpu = 00:00:00.92 ; elapsed = 00:00:00.92 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4926 ; free virtual = 12717
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4926 ; free virtual = 12717
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.88 ; elapsed = 00:00:00.22 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4920 ; free virtual = 12715
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4920 ; free virtual = 12715
+Restored from archive | CPU: 1.870000 secs | Memory: 32.520920 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4920 ; free virtual = 12715
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2813.848 ; gain = 0.000 ; free physical = 4920 ; free virtual = 12716
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:12 ; elapsed = 00:00:11 . Memory (MB): peak = 2813.883 ; gain = 40.000 ; free physical = 4920 ; free virtual = 12715
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/isap/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2813.883 ; gain = 0.000 ; free physical = 4928 ; free virtual = 12738
+Netlist sorting complete. Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2813.883 ; gain = 0.000 ; free physical = 4965 ; free virtual = 12734
+INFO: [Netlist 29-17] Analyzing 3930 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2813.883 ; gain = 0.000 ; free physical = 4964 ; free virtual = 12736
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 4981 ; free virtual = 12722
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 4981 ; free virtual = 12722
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 4981 ; free virtual = 12722
+Read placeStorage: Time (s): cpu = 00:00:00.8 ; elapsed = 00:00:00.8 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 5063 ; free virtual = 12816
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 5063 ; free virtual = 12816
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.83 ; elapsed = 00:00:00.23 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 5066 ; free virtual = 12825
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 5066 ; free virtual = 12825
+Restored from archive | CPU: 1.690000 secs | Memory: 26.909134 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 5066 ; free virtual = 12825
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2845.848 ; gain = 0.000 ; free physical = 5069 ; free virtual = 12827
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2845.883 ; gain = 32.000 ; free physical = 5068 ; free virtual = 12827
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/photonbeetle/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5066 ; free virtual = 12818
+Netlist sorting complete. Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5078 ; free virtual = 12830
+INFO: [Netlist 29-17] Analyzing 3912 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5049 ; free virtual = 12816
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5073 ; free virtual = 12799
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5069 ; free virtual = 12797
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5069 ; free virtual = 12797
+Read placeStorage: Time (s): cpu = 00:00:00.76 ; elapsed = 00:00:00.76 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5050 ; free virtual = 12795
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5050 ; free virtual = 12795
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.76 ; elapsed = 00:00:00.19 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5051 ; free virtual = 12796
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.99 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5051 ; free virtual = 12796
+Restored from archive | CPU: 1.580000 secs | Memory: 27.054184 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.99 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5051 ; free virtual = 12796
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5050 ; free virtual = 12797
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5050 ; free virtual = 12797
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+Command: open_checkpoint /tmp/nexys-batch-build/romulus/routed.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5041 ; free virtual = 12804
+Netlist sorting complete. Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5058 ; free virtual = 12822
+INFO: [Netlist 29-17] Analyzing 3913 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5065 ; free virtual = 12806
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5069 ; free virtual = 12796
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5069 ; free virtual = 12796
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5069 ; free virtual = 12796
+Read placeStorage: Time (s): cpu = 00:00:00.76 ; elapsed = 00:00:00.76 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5075 ; free virtual = 12802
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5075 ; free virtual = 12802
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.76 ; elapsed = 00:00:00.19 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5065 ; free virtual = 12800
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5065 ; free virtual = 12800
+Restored from archive | CPU: 1.600000 secs | Memory: 27.819641 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5065 ; free virtual = 12800
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5055 ; free virtual = 12800
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2845.883 ; gain = 0.000 ; free physical = 5050 ; free virtual = 12798
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+# close $fh
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 11 11:20:59 2026...

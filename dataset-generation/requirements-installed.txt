@@ -1,0 +1,14 @@
+chipwhisperer==6.0.0
+configobj==5.0.9
+Cython==3.3.1
+ECPy==1.2.5
+fastdtw==0.3.4
+h5py==3.16.0
+libusb1==3.4.0
+numpy==1.26.4
+pyserial==3.5
+pyusb==1.3.1
+PyVISA==1.16.2
+PyVISA-py==0.8.1
+tqdm==4.70.1
+typing_extensions==4.16.0

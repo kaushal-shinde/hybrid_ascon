@@ -1,0 +1,55 @@
+ascon C reference and full-operation correctness regression
+ascon building autonomous batch bitstream
+ascon programming FPGA
+ascon running 10000 encryption and 10000 decryption operations
+ascon complete
+sipcon64 C reference and full-operation correctness regression
+sipcon64 building autonomous batch bitstream
+sipcon64 programming FPGA
+sipcon64 running 10000 encryption and 10000 decryption operations
+sipcon64 complete
+tinyjambu C reference and full-operation correctness regression
+tinyjambu building autonomous batch bitstream
+tinyjambu programming FPGA
+tinyjambu running 10000 encryption and 10000 decryption operations
+tinyjambu complete
+xoodyak C reference and full-operation correctness regression
+xoodyak building autonomous batch bitstream
+xoodyak programming FPGA
+xoodyak running 10000 encryption and 10000 decryption operations
+xoodyak complete
+giftcofb C reference and full-operation correctness regression
+giftcofb building autonomous batch bitstream
+giftcofb programming FPGA
+giftcofb running 10000 encryption and 10000 decryption operations
+giftcofb complete
+grain C reference and full-operation correctness regression
+grain building autonomous batch bitstream
+grain programming FPGA
+grain running 10000 encryption and 10000 decryption operations
+grain complete
+sparkle C reference and full-operation correctness regression
+sparkle building autonomous batch bitstream
+sparkle programming FPGA
+sparkle running 10000 encryption and 10000 decryption operations
+sparkle complete
+elephant C reference and full-operation correctness regression
+elephant building autonomous batch bitstream
+elephant programming FPGA
+elephant running 10000 encryption and 10000 decryption operations
+elephant complete
+isap C reference and full-operation correctness regression
+isap building autonomous batch bitstream
+isap programming FPGA
+isap running 10000 encryption and 10000 decryption operations
+isap complete
+photonbeetle C reference and full-operation correctness regression
+photonbeetle building autonomous batch bitstream
+photonbeetle programming FPGA
+photonbeetle running 10000 encryption and 10000 decryption operations
+photonbeetle complete
+romulus C reference and full-operation correctness regression
+romulus building autonomous batch bitstream
+romulus programming FPGA
+romulus running 10000 encryption and 10000 decryption operations
+romulus complete

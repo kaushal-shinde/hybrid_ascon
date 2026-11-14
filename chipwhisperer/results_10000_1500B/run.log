@@ -1,0 +1,35 @@
+scope.gain.mode                          changed from low                       to high                     
+scope.gain.gain                          changed from 0                         to 30                       
+scope.gain.db                            changed from 5.5                       to 24.8359375               
+scope.adc.basic_mode                     changed from low                       to rising_edge              
+scope.adc.samples                        changed from 24400                     to 5000                     
+scope.adc.trig_count                     changed from 28710854                  to 39342755                 
+scope.clock.adc_src                      changed from clkgen_x1                 to clkgen_x4                
+scope.clock.clkgen_div                   changed from 1                         to 26                       
+scope.clock.clkgen_freq                  changed from 192000000.0               to 7384615.384615385        
+scope.io.tio1                            changed from serial_tx                 to serial_rx                
+scope.io.tio2                            changed from serial_rx                 to serial_tx                
+scope.io.hs2                             changed from None                      to clkgen                   
+scope.io.tio_states                      changed from (1, 0, 0, 0)              to (0, 1, 0, 0)             
+{'algo': 'ascon', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.0025853742845356464, 'std': 0.0015665525570511818, 'p2p': 0.1823851615190506}
+{'algo': 'ascon', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.0025864187628030777, 'std': 0.00158358842600137, 'p2p': 0.18245331943035126}
+{'algo': 'sipcon64', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.00258853891864419, 'std': 0.0021044770255684853, 'p2p': 0.3034098744392395}
+{'algo': 'sipcon64', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.002575256861746311, 'std': 0.002107365056872368, 'p2p': 0.3192841708660126}
+{'algo': 'tinyjambu', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.002578173065558076, 'std': 0.0016342065064236522, 'p2p': 0.19085907936096191}
+{'algo': 'tinyjambu', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.002578272484242916, 'std': 0.0016385269118472934, 'p2p': 0.19121690094470978}
+{'algo': 'xoodyak', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.0025781209114938974, 'std': 0.0016427398659288883, 'p2p': 0.1907418966293335}
+{'algo': 'xoodyak', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.0025969299022108316, 'std': 0.0016404393827542663, 'p2p': 0.19013330340385437}
+{'algo': 'giftcofb', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.002588762203231454, 'std': 0.0016641946276649833, 'p2p': 0.19201239943504333}
+{'algo': 'giftcofb', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.00259336456656456, 'std': 0.00165553018450737, 'p2p': 0.1906374990940094}
+{'algo': 'grain', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.0025883640628308058, 'std': 0.0016718559199944139, 'p2p': 0.19201602041721344}
+{'algo': 'grain', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.0025879249442368746, 'std': 0.0016671332996338606, 'p2p': 0.19057324528694153}
+{'algo': 'sparkle', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.002596956677734852, 'std': 0.0016379514709115028, 'p2p': 0.19182489812374115}
+{'algo': 'sparkle', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.002603615168482065, 'std': 0.0016399085288867354, 'p2p': 0.19232666492462158}
+{'algo': 'elephant', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.002586257876828313, 'std': 0.001667883712798357, 'p2p': 0.19033817946910858}
+{'algo': 'elephant', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.002566632581874728, 'std': 0.0016711284406483173, 'p2p': 0.19250771403312683}
+{'algo': 'isap', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.002551988698542118, 'std': 0.001658442779444158, 'p2p': 0.1976676732301712}
+{'algo': 'isap', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.002554103033617139, 'std': 0.001659872941672802, 'p2p': 0.19854941964149475}
+{'algo': 'photonbeetle', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.0025554124731570482, 'std': 0.0016815224662423134, 'p2p': 0.19798056781291962}
+{'algo': 'photonbeetle', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.0025641757529228926, 'std': 0.0016317550325766206, 'p2p': 0.19492021203041077}
+{'algo': 'romulus', 'mode': 'enc', 'size': 1500, 'n': 10000, 'mean': 0.0025435886345803738, 'std': 0.0015737565699964762, 'p2p': 0.1914435476064682}
+{'algo': 'romulus', 'mode': 'dec', 'size': 1500, 'n': 10000, 'mean': 0.002537935506552458, 'std': 0.0015769102610647678, 'p2p': 0.19224180281162262}

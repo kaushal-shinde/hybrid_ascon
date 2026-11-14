@@ -24,7 +24,7 @@ reduced-round cipher can show perfect 50% avalanche and pass all fifteen tests
 while still falling to differential, linear, cube or algebraic attacks, none of
 which these tests look for. What this directory establishes is the absence of
 gross statistical defects and the round count at which diffusion saturates. The
-claim in [`../sipcon64/README.md`](../sipcon64/README.md) — that the
+claim in [`../algorithms/sipcon64/README.md`](../algorithms/sipcon64/README.md) — that the
 construction has had **no dedicated cryptanalysis** — is unchanged by
 everything here.
 
@@ -32,7 +32,7 @@ everything here.
 
 ```
 src/
-  sipcon64_harness.h   thin adapter onto ../../sipcon64/ (nothing re-implemented)
+  sipcon64_harness.h   thin adapter onto ../../algorithms/sipcon64/ (nothing re-implemented)
   prng.h               seeded xoshiro256** -- draws test inputs, never test output
   avalanche.c          round-wise avalanche, SAC, word diffusion, AEAD avalanche
   gen_streams.c        SipCon64 bitstreams for the randomness tests, four modes
@@ -62,7 +62,7 @@ Two gates run first and the pipeline aborts if either fails.
 **1. `build/selftest`** checks the harness and the reference it links against,
 not the cipher's security. It pins `p^12` of the zero state and a full AEAD
 encryption to **frozen vectors generated from
-[`../sipcon64/sipcon64.c`](../sipcon64/sipcon64.c) on 2026-10-01**, so if that
+[`../algorithms/sipcon64/sipcon64.c`](../algorithms/sipcon64/sipcon64.c) on 2026-10-01**, so if that
 file is ever edited the run fails loudly instead of quietly describing a
 different function. It also checks that the construction is still p^10/p^6 with
 a 256-bit state and 64-bit rate, that reduced-round `p^r` really uses the tail
@@ -85,9 +85,9 @@ the assumption the two-level NIST assessment rests on.
 
 `src/sipcon64_harness.h` calls `sipcon64_permutation()` and
 `sipcon64_aead_encrypt()` from
-[`../sipcon64/sipcon64.c`](../sipcon64/sipcon64.c) directly; the file is linked
-in rather than copied. The same C is what `../SOFTWARE-RESULTS.md` profiles and
-what the Verilog in `../verilog/` was transliterated from, so a result here
+[`../algorithms/sipcon64/sipcon64.c`](../algorithms/sipcon64/sipcon64.c) directly; the file is linked
+in rather than copied. The same C is what `../reports/software-results.md` profiles and
+what the Verilog in `../hardware/rtl/` was transliterated from, so a result here
 applies to the artefact the rest of the project measures and cannot drift away
 from a second private copy.
 

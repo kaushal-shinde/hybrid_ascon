@@ -1,5 +1,5 @@
 set(ALG_NAME photonbeetle)
-set(ALG_DIR lwc-finalists/photon-beetle)
+set(ALG_DIR algorithms/lwc-finalists/photon-beetle)
 set(ALG_SRCS encrypt.c;photon.c)
 set(ALG_API ON)
 set(ALG_DEFS AddKey=pb_AddKey;MixColumn=pb_MixColumn;RC=pb_RC;PrintState=pb_PrintState)

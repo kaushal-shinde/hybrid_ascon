@@ -4,7 +4,7 @@
 # profiling: latency, throughput, stack high-water-mark, ROM/RAM proxy.
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
-ROOT="/home/nesec/Desktop/projects/ascon hybrid"
+ROOT="$(cd "$HERE/../.." && pwd)"
 OUT="$HERE/build"
 mkdir -p "$OUT"
 CC=gcc
@@ -37,10 +37,10 @@ build() {
   echo "built $label -> $(basename "$OUT/${label}.so")"
 }
 
-FIN="$ROOT/lwc-finalists"
+FIN="$ROOT/algorithms/lwc-finalists"
 
-build ascon "$ROOT/ascon-aead128" "-include api.h" aead.c
-build sipcon64 "$ROOT/sipcon64" "-DKEYBYTES=16 -DNPUBBYTES=16 -DABYTES=16 -DENCRYPT_FN=sipcon64_aead_encrypt -DDECRYPT_FN=sipcon64_aead_decrypt" sipcon64.c
+build ascon "$ROOT/algorithms/ascon-aead128" "-include api.h" aead.c
+build sipcon64 "$ROOT/algorithms/sipcon64" "-DKEYBYTES=16 -DNPUBBYTES=16 -DABYTES=16 -DENCRYPT_FN=sipcon64_aead_encrypt -DDECRYPT_FN=sipcon64_aead_decrypt" sipcon64.c
 build tinyjambu "$FIN/tinyjambu" "-include api.h" encrypt.c
 build xoodyak "$FIN/xoodyak" "-include api.h" encrypt.c Xoodyak.c Xoodoo-reference.c
 build giftcofb "$FIN/gift-cofb" "-include api.h" encrypt.c gift128.c

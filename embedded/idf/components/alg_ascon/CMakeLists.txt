@@ -1,5 +1,5 @@
 set(ALG_NAME ascon)
-set(ALG_DIR ascon-aead128)
+set(ALG_DIR algorithms/ascon-aead128)
 set(ALG_SRCS aead.c)
 set(ALG_API ON)
 include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

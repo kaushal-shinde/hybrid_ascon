@@ -1,0 +1,204 @@
+% Sources: embedded/results/cycles_esp32c6.csv;
+% chipwhisperer/results/memory_esp32c6.csv;
+% chipwhisperer/results_10000_1500B/summary.csv and raw NPZ files.
+% Figures: chipwhisperer/graphs_10000_1500B/1_*.png through 6_*.png.
+% Model results: chipwhisperer/results_10000_1500B/energy_estimate.csv.
+% Keep the two workload sizes and definition of summed stack frames explicit.
+\chapter{Software Analysis}
+\chaptermark{Software Analysis}
+\HRule\par\vspace{2cm}
+\label{sec:software}
+
+\section{Experimental Method}
+We evaluated the reference C implementations of all eleven algorithms on an
+ESP32-C6 at a fixed CPU frequency of 160~MHz, using the ESP-IDF build with
+\texttt{-O2} optimization. Encryption and decryption were evaluated separately.
+The firmware checks encryption/decryption consistency before executing the
+workload. These results characterize the selected reference implementations
+and compiler configuration rather than the best achievable optimized
+implementation of each algorithm.
+
+Two experiments serve different purposes. The timing experiment uses
+4,096-byte messages and empty associated data. The on-chip cycle counter
+measures each AEAD call, with two warm-up calls followed by eight measured
+calls; the minimum cycle count is retained. This is a best-of-eight result,
+not an average over the leakage captures. The separate leakage experiment
+uses 1,500-byte messages and empty associated data, with 10,000 triggered
+captures for each algorithm and direction. Its 22 stored trace sets contain
+220,000 traces in total, each with 24,400 normalized ADC samples.
+
+\section{Execution Cost and Memory Footprint}
+For a message of $L$ bytes and measured cycle count $C$, the execution cost is
+$q=C/L$ cycles per byte. At nominal CPU frequency $f$, the corresponding
+payload throughput is
+\begin{equation}
+\mathcal{T}_{\mathrm{SW}}=\frac{8f}{q}\quad\text{bits/s}.
+\label{eq:sw-throughput}
+\end{equation}
+Table~\ref{tab:esp32-cost} reports the measured cycle costs and the build-derived
+memory figures. ROM is the retained \texttt{.text} plus \texttt{.rodata}
+size attributed to each algorithm library, including its wrapper. The
+\emph{static data + summed stack frames} column adds \texttt{.data},
+\texttt{.bss} and the compiler-reported per-function stack frames.
+
+\begin{table}[H]
+\centering
+\caption[ESP32-C6 execution and memory costs]{ESP32-C6 reference-C costs. Cycle measurements use 4,096-byte messages,
+empty AD and best-of-eight timing. ROM and static data plus summed
+stack frames (Data + frames) are in bytes.}
+\label{tab:esp32-cost}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+Algorithm & Enc. cyc/B & Dec. cyc/B & ROM & Data + frames\\
+\hline
+Ascon-AEAD128 & 91.54 & 92.90 & 28,166 & 480 \\
+SipCon64 & 70.49 & 72.04 & 4,342 & 416 \\
+TinyJAMBU & 273.49 & 273.26 & 1,336 & 368 \\
+Xoodyak & 424.19 & 421.22 & 2,298 & 896 \\
+GIFT-COFB & 2,416.59 & 2,416.82 & 2,542 & 432 \\
+Grain-128AEAD & 11,278.98 & 11,165.61 & 3,674 & 1,569 \\
+SPARKLE & 114.70 & 118.36 & 2,638 & 1,152 \\
+Elephant & 35,192.37 & 35,192.54 & 2,686 & 1,664 \\
+ISAP & 781.51 & 781.21 & 2,736 & 608 \\
+PHOTON-Beetle & 26,210.65 & 26,211.84 & 2,440 & 644 \\
+Romulus & 4,030.15 & 4,039.74 & 3,548 & 988 \\
+\hline
+\end{tabular}
+\end{table}
+
+SipCon64 has the lowest cycle cost in both directions: 70.49 cycles/byte for
+encryption and 72.04 for decryption, compared with Ascon's 91.54 and 92.90.
+The corresponding speedups are $1.30\times$ and $1.29\times$. Its encryption
+cycle cost is approximately 23.0\% lower. At 160~MHz, the encryption costs
+correspond to approximately 18.16~Mbit/s for SipCon64 and 13.98~Mbit/s for
+Ascon. These throughputs are derived from the 4,096-byte cycle measurements.
+
+SipCon64's retained ROM size is 4,342 bytes, compared with Ascon's 28,166 bytes:
+a reduction of approximately 84.6\%, or a $6.49\times$ smaller footprint.
+TinyJAMBU is the smallest implementation at 1,336 bytes, but its encryption
+cost is 273.49 cycles/byte. SPARKLE is the next-fastest implementation after
+SipCon64 and Ascon, at 114.70 encryption cycles/byte. PHOTON-Beetle and
+Elephant have the largest cycle costs in this implementation set. These results describe the speed and code-size trade-offs on the ESP32-C6; the ranking may differ on other processors or with optimized implementations.
+
+Fig.~\ref{fig:esp-memory} plots the same build-derived memory figures.
+The plotted RAM series denotes static data plus summed per-function stack
+frames, as defined above; it is not runtime peak RAM.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\columnwidth]{Images/ESP32/4_rom_ram.png}
+\caption[ESP32-C6 memory footprint]{ESP32-C6 build-derived memory footprint. ROM is code plus read-only data. The plot labelled RAM adds static writable data and compiler-reported function stack frames; it does not measure peak runtime usage.}
+\label{fig:esp-memory}
+\end{figure}
+
+\section{ChipWhisperer Leakage Measurements}
+The ESP32-C6 is powered through its own USB connection. A nominal 1-ohm shunt
+bridges the opened J5 supply connection, and the module-side terminal feeds
+the ChipWhisperer-Lite MEASURE input relative to board ground. GPIO2 drives
+TIO4 and is asserted around each encryption or decryption call. Consequently,
+this connection senses module-side supply fluctuations; it is not a calibrated
+differential measurement of the voltage across the shunt.
+
+We computed the standard deviation over the stored samples for each
+algorithm and direction. SipCon64 has a larger spread than
+Ascon: approximately $2.10\times10^{-3}$ versus $1.57\times10^{-3}$ in
+relative ADC units. Its mean per-trace peak-to-peak amplitude is also larger:
+0.3034 versus 0.1824 for encryption, and 0.3193 versus 0.1825 for decryption.
+These statistics describe signal variation in the acquisition window.
+
+
+\section{Trace-Based Energy Model and E-RANK}
+We also report the calculations underlying the selected energy and E-RANK
+plots. Following the RMS-based method of Khan \emph{et al.}
+\cite{khan-secrypt2025}, the analysis scales a normalized trace $x_i$ with
+an assumed ADC scale $a$ and linear gain $G$, then applies nominal shunt and
+supply values:
+\begin{align}
+\widetilde{P}_i &= \frac{a\,x_i}{G R}\,V_s,\nonumber\\
+\widetilde{P}_{\mathrm{RMS}}&=
+\sqrt{\frac{1}{n}\sum_{i=1}^{n}\widetilde{P}_i^2},\nonumber\\
+\widetilde{E}&=\widetilde{P}_{\mathrm{RMS}}\,
+\frac{q\,1500}{160\times10^6}.
+\label{eq:esp-energy-model}
+\end{align}
+Here $q$ is the 4,096-byte best-of-eight cycle cost scaled to a 1,500-byte
+message. The stored analysis uses $a=1$~V per normalized unit,
+$G=10^{15.168/20}$, $R=1~\Omega$ and $V_s=3.3$~V, and omits the first
+50 samples when calculating the RMS. These are the ESP32 settings; the
+separate Nexys FPGA experiment uses a different circuit and workload.
+
+Table~\ref{tab:esp-model} gives the numerical results plotted in
+Figs.~\ref{fig:esp-energy} and~\ref{fig:esp-erank}. Within this model,
+SipCon64 has the smallest derived energy value in both directions, followed
+by Ascon and SPARKLE. For encryption the values are 1.173, 1.360 and
+1.732~$\mu$J, respectively. These quantities are model outputs, not calibrated
+measurements of physical consumption.
+
+\begin{table}[H]
+\centering
+\caption[ESP32-C6 energy model and E-RANK]{Values underlying the ESP32-C6 energy and E-RANK plots. Energy
+columns are RMS-model outputs in $\mu$J, not measured operation energy.}
+\label{tab:esp-model}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+& \multicolumn{2}{c}{Model energy ($\mu$J)} & \multicolumn{2}{c}{E-RANK}\\
+Algorithm & Enc. & Dec. & Enc. & Dec.\\
+\hline
+Ascon-AEAD128 & 1.360 & 1.388 & 0.276 & 0.266 \\
+SipCon64 & 1.173 & 1.197 & 2.337 & 2.241 \\
+TinyJAMBU & 4.105 & 4.104 & 0.430 & 0.430 \\
+Xoodyak & 6.381 & 6.376 & 0.090 & 0.091 \\
+GIFT-COFB & 36.593 & 36.645 & $3.32\!\times\!10^{-3}$ & $3.32\!\times\!10^{-3}$ \\
+Grain-128AEAD & 170.971 & 169.387 & $7.61\!\times\!10^{-5}$ & $7.76\!\times\!10^{-5}$ \\
+SPARKLE & 1.732 & 1.792 & 1.019 & 0.954 \\
+Elephant & 533.013 & 527.335 & $8.86\!\times\!10^{-6}$ & $8.96\!\times\!10^{-6}$ \\
+ISAP & 11.526 & 11.530 & 0.028 & 0.028 \\
+PHOTON-Beetle & 388.962 & 387.045 & $2.63\!\times\!10^{-5}$ & $2.64\!\times\!10^{-5}$ \\
+Romulus & 58.469 & 58.480 & $7.68\!\times\!10^{-4}$ & $7.66\!\times\!10^{-4}$ \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\columnwidth]{Images/ESP32/5_energy_estimate.png}
+\caption[ESP32-C6 RMS-model energy estimates]{RMS-model energy estimates for 1,500-byte messages, derived from ESP32-C6 traces and scaled cycle costs. The logarithmic horizontal axis shows model values, not calibrated energy measurements.}
+\label{fig:esp-energy}
+\end{figure}
+
+For the composite comparison, the archived script computes
+\begin{equation}
+\mathrm{E\mbox{-}RANK}=
+\frac{10^9/q}{(\mathrm{ROM}+2D)\,\widetilde{E}_{\mathrm{nJ}}},
+\label{eq:esp-erank}
+\end{equation}
+where $D$ is static data plus summed function stack frames and
+$\widetilde{E}_{\mathrm{nJ}}$ is the model energy in nJ. Using those exact
+inputs reproduces the selected E-RANK graph. SipCon64 scores 2.337 for
+encryption and 2.241 for decryption, followed by SPARKLE at 1.019 and 0.954.
+TinyJAMBU scores 0.430 in both directions, compared with Ascon's 0.276 and
+0.266. Thus the composite ordering differs from the cycle-cost ordering
+because it also weights the retained code, static data, stack-frame sum and
+model energy.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\columnwidth]{Images/ESP32/6_e_rank.png}
+\caption[ESP32-C6 E-RANK comparison]{E-RANK calculated from the archived cycle costs, memory accounting and RMS-model energy. Higher values indicate a higher score under this composite formula; they do not establish physical energy efficiency.}
+\label{fig:esp-erank}
+\end{figure}
+
+The interpretation is limited by the acquisition and model. CW-Lite removes
+the DC component, the ADC-to-voltage scale is assumed rather than calibrated,
+and the ESP32 measurement node is the module-side supply rather than the
+differential shunt voltage. The RMS calculation does not restore the missing
+DC current. Furthermore, scaling a 4,096-byte timing result to 1,500 bytes
+assumes unchanged per-byte cost, and a fixed trace window can contain only
+part of a slow operation. Consequently, the energy and E-RANK plots support
+an explicitly model-dependent comparison; they do not supply measured watts,
+joules or energy per bit. The direct observations remain the cycle counts,
+build-derived memory quantities and relative ADC statistics.

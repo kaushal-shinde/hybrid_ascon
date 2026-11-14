@@ -1,5 +1,5 @@
 set(ALG_NAME giftcofb)
-set(ALG_DIR lwc-finalists/gift-cofb)
+set(ALG_DIR algorithms/lwc-finalists/gift-cofb)
 set(ALG_SRCS encrypt.c;gift128.c)
 set(ALG_API ON)
 include(${CMAKE_CURRENT_LIST_DIR}/../../cmake/alg.cmake)

@@ -1,0 +1,442 @@
+% IEEE-style bibliography for the SipCon64 manuscript.
+% These entries bind the placeholder \cite keys used in introduction.tex.
+% Verify volume/page/date fields against the publisher record before submission.
+
+@article{iot-survey,
+  author  = {Al-Fuqaha, A. and Guizani, M. and Mohammadi, M. and Aledhari, M.
+             and Ayyash, M.},
+  title   = {Internet of {Things}: A survey on enabling technologies,
+             protocols, and applications},
+  journal = {IEEE Commun. Surveys Tuts.},
+  volume  = {17},
+  number  = {4},
+  pages   = {2347--2376},
+  month   = nov,
+  year    = {2015}
+}
+
+@techreport{aes-cache,
+  author      = {Bernstein, D. J.},
+  title       = {Cache-timing attacks on {AES}},
+  institution = {Dept. Math., Statist., Comput. Sci., Univ. Illinois at Chicago},
+  address     = {Chicago, IL, USA},
+  month       = apr,
+  year        = {2005}
+}
+
+@techreport{nist-lwc-report,
+  author      = {Turan, M. S. and McKay, K. and Chang, D. and Calik, C. and
+                 Bassham, L. and Kang, J. and Kelsey, J.},
+  title       = {Status report on the second round of the {NIST} lightweight
+                 cryptography standardization process},
+  institution = {Nat. Inst. Standards Technol.},
+  address     = {Gaithersburg, MD, USA},
+  type        = {NISTIR},
+  number      = {8369},
+  month       = jul,
+  year        = {2021}
+}
+
+@techreport{nist-sp800-232,
+  author      = {Turan, M. S. and McKay, K. and Chang, D. and Kang, J. and
+                 Waller, N. and Kelsey, J. and Bassham, L. and Hong, D.},
+  title       = {{Ascon}-based lightweight cryptography standards for
+                 constrained devices: Authenticated encryption, hash, and
+                 extendable output functions},
+  institution = {Nat. Inst. Standards Technol.},
+  address     = {Gaithersburg, MD, USA},
+  type        = {NIST Special Publication},
+  number      = {800-232},
+  month       = aug,
+  year        = {2025}
+}
+
+@article{caesar,
+  author  = {Dobraunig, C. and Eichlseder, M. and Mendel, F. and
+             Schl{\"a}ffer, M.},
+  title   = {{Ascon} v1.2: Lightweight authenticated encryption and hashing},
+  journal = {J. Cryptol.},
+  volume  = {34},
+  number  = {3},
+  pages   = {1--42},
+  month   = jul,
+  year    = {2021}
+}
+
+@misc{chacha,
+  author = {Nir, Y. and Langley, A.},
+  title  = {{ChaCha20} and {Poly1305} for {IETF} protocols},
+  howpublished = {Internet Requests for Comments, RFC 8439},
+  month  = jun,
+  year   = {2018}
+}
+
+@inproceedings{siphash,
+  author    = {Aumasson, J.-P. and Bernstein, D. J.},
+  title     = {{SipHash}: A fast short-input {PRF}},
+  booktitle = {Progress in Cryptology---INDOCRYPT 2012},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {7668},
+  pages     = {489--508},
+  address   = {Berlin, Germany},
+  publisher = {Springer},
+  month     = dec,
+  year      = {2012}
+}
+
+%%% ------------------------------------------------------------------
+%%% Entries added for the Related Work section. As with the entries
+%%% above, every volume/page/date field here must be checked against the
+%%% publisher record before submission -- they are written from memory of
+%%% the literature, not copied from a verified source.
+%%% ------------------------------------------------------------------
+
+@inproceedings{sponge,
+  author    = {Bertoni, G. and Daemen, J. and Peeters, M. and Van Assche, G.},
+  title     = {On the indifferentiability of the sponge construction},
+  booktitle = {Advances in Cryptology---EUROCRYPT 2008},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4965},
+  pages     = {181--197},
+  address   = {Berlin, Germany},
+  publisher = {Springer},
+  year      = {2008}
+}
+
+@inproceedings{duplex,
+  author    = {Bertoni, G. and Daemen, J. and Peeters, M. and Van Assche, G.},
+  title     = {Duplexing the sponge: Single-pass authenticated encryption and
+               other applications},
+  booktitle = {Selected Areas in Cryptography---SAC 2011},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {7118},
+  pages     = {320--337},
+  address   = {Berlin, Germany},
+  publisher = {Springer},
+  year      = {2012}
+}
+
+@inproceedings{jlm,
+  author    = {Jovanovic, P. and Luykx, A. and Mennink, B.},
+  title     = {Beyond $2^{c/2}$ security in sponge-based authenticated
+               encryption},
+  booktitle = {Advances in Cryptology---ASIACRYPT 2014},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {8873},
+  pages     = {85--104},
+  address   = {Berlin, Germany},
+  publisher = {Springer},
+  year      = {2014}
+}
+
+@article{xoodyak,
+  author  = {Daemen, J. and Hoffert, S. and Peeters, M. and Van Assche, G. and
+             Van Keer, R.},
+  title   = {{Xoodyak}, a lightweight cryptographic scheme},
+  journal = {IACR Trans. Symmetric Cryptol.},
+  volume  = {2020},
+  number  = {S1},
+  pages   = {60--87},
+  year    = {2020}
+}
+
+@article{isap,
+  author  = {Dobraunig, C. and Eichlseder, M. and Mangard, S. and Mendel, F.
+             and Mennink, B. and Primas, R. and Unterluggauer, T.},
+  title   = {{ISAP} v2.0},
+  journal = {IACR Trans. Symmetric Cryptol.},
+  volume  = {2020},
+  number  = {S1},
+  pages   = {390--416},
+  year    = {2020}
+}
+
+@incollection{salsa,
+  author    = {Bernstein, D. J.},
+  title     = {The {Salsa20} family of stream ciphers},
+  booktitle = {New Stream Cipher Designs},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {4986},
+  pages     = {84--97},
+  address   = {Berlin, Germany},
+  publisher = {Springer},
+  year      = {2008}
+}
+
+@inproceedings{blake2,
+  author    = {Aumasson, J.-P. and Neves, S. and Wilcox-O'Hearn, Z. and
+               Winnerlein, C.},
+  title     = {{BLAKE2}: Simpler, smaller, fast as {MD5}},
+  booktitle = {Applied Cryptography and Network Security---ACNS 2013},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {7954},
+  pages     = {119--135},
+  address   = {Berlin, Germany},
+  publisher = {Springer},
+  year      = {2013}
+}
+
+@misc{simonspeck,
+  author       = {Beaulieu, R. and Shors, D. and Smith, J. and
+                  Treatman-Clark, S. and Weeks, B. and Wingers, L.},
+  title        = {The {SIMON} and {SPECK} families of lightweight block
+                  ciphers},
+  howpublished = {Cryptology ePrint Archive, Report 2013/404},
+  year         = {2013}
+}
+
+@inproceedings{alzette,
+  author    = {Beierle, C. and Biryukov, A. and Cardoso dos Santos, L. and
+               Gro{\ss}sch{\"a}dl, J. and Perrin, L. and Udovenko, A. and
+               Velichkov, V. and Wang, Q.},
+  title     = {{Alzette}: A 64-bit {ARX}-box},
+  booktitle = {Advances in Cryptology---CRYPTO 2020},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {12172},
+  pages     = {419--448},
+  address   = {Cham, Switzerland},
+  publisher = {Springer},
+  year      = {2020}
+}
+
+@article{sparkle,
+  author  = {Beierle, C. and Biryukov, A. and Cardoso dos Santos, L. and
+             Gro{\ss}sch{\"a}dl, J. and Perrin, L. and Udovenko, A. and
+             Velichkov, V. and Wang, Q.},
+  title   = {Lightweight {AEAD} and hashing using the {Sparkle} permutation
+             family},
+  journal = {IACR Trans. Symmetric Cryptol.},
+  volume  = {2020},
+  number  = {S1},
+  pages   = {208--261},
+  year    = {2020}
+}
+
+@techreport{lwc-api,
+  author      = {Kaps, J.-P. and Diehl, W. and Tempelmeier, M. and
+                 Homsirikamol, E. and Gaj, K.},
+  title       = {Hardware {API} for lightweight cryptography},
+  institution = {Cryptographic Engineering Research Group, George Mason Univ.},
+  address     = {Fairfax, VA, USA},
+  year        = {2019}
+}
+
+@inproceedings{mohajerani,
+  author    = {Mohajerani, K. and Haeussler, R. and Nagpal, R. and
+               Farahmand, F. and Abdulgadir, A. and Kaps, J.-P. and Gaj, K.},
+  title     = {{FPGA} benchmarking of round 2 candidates in the {NIST}
+               lightweight cryptography standardization process: Methodology,
+               metrics, tools, and results},
+  booktitle = {Proc. Des., Autom. Test Eur. Conf. (DATE)},
+  address   = {Grenoble, France},
+  year      = {2021}
+}
+
+@misc{aagaard,
+  author       = {Aagaard, M. D. and Zidaric, N.},
+  title        = {{ASIC} benchmarking of round 2 candidates in the {NIST}
+                  lightweight cryptography standardization process},
+  howpublished = {Cryptology ePrint Archive, Report 2021/049},
+  year         = {2021}
+}
+
+@techreport{nist-lwc-final,
+  author      = {Turan, M. S. and McKay, K. and Chang, D. and Kang, J. and
+                 Kelsey, J.},
+  title       = {Status report on the final round of the {NIST} lightweight
+                 cryptography standardization process},
+  institution = {Nat. Inst. Standards Technol.},
+  address     = {Gaithersburg, MD, USA},
+  type        = {NIST IR},
+  number      = {8454},
+  month       = jun,
+  year        = {2023}
+}
+
+@inproceedings{renner,
+  author    = {Renner, S. and Pozzobon, E. and Mottok, J.},
+  title     = {A hardware in the loop benchmark suite to evaluate {NIST} {LWC}
+               ciphers on microcontrollers},
+  booktitle = {Information and Communications Security---ICICS 2020},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {12282},
+  pages     = {495--509},
+  address   = {Cham, Switzerland},
+  publisher = {Springer},
+  year      = {2020}
+}
+
+@misc{weatherley,
+  author       = {Weatherley, R.},
+  title        = {Lightweight cryptography primitives},
+  howpublished = {[Online]. Available:
+                  https://rweather.github.io/lightweight-crypto/},
+  year         = {2021}
+}
+
+@article{gross,
+  author  = {Gro{\ss}, H. and Wenger, E. and Dobraunig, C. and
+             Ehrenh{\"o}fer, C.},
+  title   = {{Ascon} hardware implementations and side-channel evaluation},
+  journal = {Microprocess. Microsyst.},
+  volume  = {52},
+  pages   = {470--479},
+  month   = jul,
+  year    = {2017}
+}
+
+@techreport{fips197,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {Advanced Encryption Standard ({AES})},
+  institution = {Nat. Inst. Standards Technol.},
+  address     = {Gaithersburg, MD, USA},
+  type        = {Federal Information Processing Standards Publication},
+  number      = {197},
+  month       = nov,
+  year        = {2001}
+}
+
+% NOTE: metadata below assembled from search results, NOT the publisher record.
+% Verify authors, volume and page range on IEEE Xplore before submission.
+@article{haxsh,
+  author  = {Vivekananda, G. and Thejaswini, P. and Jose, J. and Nandi, S.},
+  title   = {{HAxSH}: A derivative of {SipHash} using approximation},
+  journal = {IEEE Access},
+  volume  = {14},
+  pages   = {41155--41167},
+  year    = {2026}
+}
+
+@techreport{sp800-22,
+  author      = {Bassham, L. E. and Rukhin, A. L. and Soto, J. and
+                 Nechvatal, J. R. and Smid, M. E. and Barker, E. B. and
+                 Leigh, S. D. and Levenson, M. and Vangel, M. and
+                 Banks, D. L. and Heckert, N. A. and Dray, J. F. and Vo, S.},
+  title       = {A statistical test suite for random and pseudorandom number
+                 generators for cryptographic applications},
+  institution = {Nat. Inst. Standards Technol.},
+  address     = {Gaithersburg, MD, USA},
+  type        = {NIST Special Publication},
+  number      = {800-22 Rev. 1a},
+  month       = apr,
+  year        = {2010}
+}
+
+@inproceedings{sac,
+  author    = {Webster, A. F. and Tavares, S. E.},
+  title     = {On the design of {S}-boxes},
+  booktitle = {Advances in Cryptology---CRYPTO '85},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {218},
+  pages     = {523--534},
+  address   = {Berlin, Germany},
+  publisher = {Springer},
+  year      = {1986}
+}
+
+@article{feistel,
+  author  = {Feistel, H.},
+  title   = {Cryptography and computer privacy},
+  journal = {Scientific American},
+  volume  = {228},
+  number  = {5},
+  pages   = {15--23},
+  year    = {1973}
+}
+
+@article{berlekamp-massey,
+  author  = {Massey, J. L.},
+  title   = {Shift-register synthesis and {BCH} decoding},
+  journal = {IEEE Trans. Inf. Theory},
+  volume  = {15},
+  number  = {1},
+  pages   = {122--127},
+  year    = {1969}
+}
+
+% Verified publication records for the SipHash security discussion.
+@inproceedings{siphash-differential,
+  author = {Dobraunig, Christoph and Mendel, Florian and Schl{\"a}ffer, Martin},
+  title = {Differential Cryptanalysis of {SipHash}},
+  booktitle = {Selected Areas in Cryptography---SAC 2014},
+  series = {Lecture Notes in Computer Science},
+  volume = {8781}, pages = {165--182}, publisher = {Springer}, year = {2014},
+  doi = {10.1007/978-3-319-13051-4_10},
+  url = {https://eprint.iacr.org/2014/722}
+}
+@inproceedings{siphash-dl,
+  author = {Niu, Zhongfeng and Sun, Siwei and Liu, Yunwen and Li, Chao},
+  title = {Rotational Differential-Linear Distinguishers of {ARX} Ciphers with Arbitrary Output Linear Masks},
+  booktitle = {Advances in Cryptology---CRYPTO 2022},
+  series = {Lecture Notes in Computer Science},
+  volume = {13507}, pages = {3--32}, publisher = {Springer}, year = {2022},
+  doi = {10.1007/978-3-031-15802-5_1}
+}
+@article{siphash-reduced,
+  author = {He, Le and Yu, Hongbo},
+  title = {Cryptanalysis of Reduced-Round {SipHash}},
+  journal = {The Computer Journal},
+  volume = {67}, number = {3}, pages = {875--883}, year = {2024},
+  doi = {10.1093/comjnl/bxad026}
+}
+@misc{siphash-walsh,
+  author = {He, Jiahui and Hu, Kai and Niu, Zhongfeng and Preneel, Bart and Wang, Meiqin},
+  title = {Revisiting Differential-Linear Cryptanalysis via a {Walsh}-Transform Perspective},
+  howpublished = {Cryptology ePrint Archive, Paper 2026/2013},
+  year = {2026}, url = {https://eprint.iacr.org/2026/2013}
+}
+@article{siphash-forgery,
+  author = {Sasaki, Kosuke and Kurahara, Rikuto and Sakamoto, Kosei and Isobe, Takanori},
+  title = {Differential Cryptanalysis of {SipHash}},
+  journal = {Journal of Information Processing},
+  volume = {34}, pages = {402--412}, year = {2026},
+  doi = {10.2197/ipsjjip.34.402}
+}
+
+
+@inproceedings{khan-secrypt2025,
+ author = {Khan, Mohsin and Dagenborg, H{\aa}vard and Johansen, Dag},
+ title = {Software Benchmarking of {NIST} Lightweight Hash Function Finalists
+          on Resource-Constrained {AVR} Platform via {ChipWhisperer}},
+ booktitle = {Proceedings of the 22nd International Conference on Security and Cryptography (SECRYPT)},
+ pages = {690--695},
+ publisher = {SciTePress},
+ year = {2025},
+ doi = {10.5220/0013560700003979}
+}
+
+% Sources checked for the rewritten Related Work chapter, November 2026.
+@misc{nist-lwc-software,
+ author = {{National Institute of Standards and Technology}},
+ title = {Benchmarking of {NIST LWC} Finalists on Microcontrollers},
+ howpublished = {Software benchmarking repository},
+ url = {https://github.com/usnistgov/Lightweight-Cryptography-Benchmarking},
+ note = {Accessed November 12, 2026}
+}
+
+@article{lwc-hardware-review2025,
+ author = {Konstantopoulou, Evangelia and Athanasiou, George and Sklavos, Nicolas},
+ title = {Review and Analysis of {FPGA} and {ASIC} Implementations of {NIST} Lightweight Cryptography Finalists},
+ journal = {ACM Computing Surveys},
+ volume = {57}, number = {10}, pages = {1--35},
+ year = {2025},
+ doi = {10.1145/3721122}
+}
+
+@misc{khan-hash-comparison2025,
+ author = {Khan, Mohsin and Johansen, Dag and Dagenborg, H{\aa}vard},
+ title = {A Comparative Analysis of Lightweight Hash Functions Using {AVR ATXMega128} and {ChipWhisperer}},
+ howpublished = {arXiv preprint arXiv:2508.07840},
+ year = {2025},
+ doi = {10.48550/arXiv.2508.07840},
+ url = {https://arxiv.org/abs/2508.07840}
+}
+
+@article{ascon-serialized2026,
+ author = {Mohamed, Hasan Abdel Aziz and Taher, Mariam and Shousha, Hossam Moetaz and Mohsen, Ziad and Abdelrazik, Mostafa M. and Ismail, Yehea and Saeed, Ahmed},
+ title = {An Efficient Serialized Hardware Implementation of the {ASCON} Algorithm},
+ journal = {Scientific Reports},
+ volume = {16}, pages = {23197},
+ year = {2026},
+ doi = {10.1038/s41598-026-63223-6}
+}

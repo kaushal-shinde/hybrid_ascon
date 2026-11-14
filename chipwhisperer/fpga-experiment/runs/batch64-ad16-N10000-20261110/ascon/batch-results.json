@@ -1,0 +1,124 @@
+{
+  "manifest": {
+    "algorithm": "ascon",
+    "algorithm_id": 1,
+    "target_hz": 10000000,
+    "capture_phase": "full-operation-batch",
+    "initialization_definition": "State load, p12, and initial key injection; before any AD/message block",
+    "post_init_hold_cycles": 0,
+    "sources": {
+      "hardware/rtl/ascon_aead128.v": "1b6010a473669b313d9c7701832dfe9960a266fb544c9526f62665ecf5e4f7aa",
+      "chipwhisperer/fpga-experiment/batch/build/ascon/dataset_top.v": "74714f662644f78ae19d1c843e137792009d23701020bfa0e08c3c7ef02ff234",
+      "chipwhisperer/fpga-experiment/batch/build/ascon/cipher.v": "c20ee790caaa16db2eb256f7ca2ada5bc08dca7ba17d3f7c13d08bc41defca2f",
+      "dataset-generation/host/patches.py": "779b22c26492060386a4f8ea028b3bc099a357edb6d2ac1a050689ffc92b76a8",
+      "dataset-generation/host/prepare_fpga.py": "4a27e47ff9e2655cde64554c7b915856adf45538a5f441b0232e3a82bda36faa",
+      "dataset-generation/host/initialization.py": "92776ad977ded765cee1e79afdc8dad3b13566f89be3e09c28c5d0a20db811e8",
+      "dataset-generation/fpga/constraints/nexys-a7-100t.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+      "chipwhisperer/fpga-experiment/batch/build/ascon/rtl/lwc_adapter.v": "57fd10df113f2bc364c0bbafc1f924559209c127a14bac73ec34b6c9b99317d4",
+      "chipwhisperer/fpga-experiment/batch/build/ascon/rtl/block_adapter.v": "150497a49a1522a8479d5cadadcde1b206d681f17de803217459f38b4252b906",
+      "chipwhisperer/fpga-experiment/batch/build/ascon/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1",
+      "chipwhisperer/fpga-experiment/batch/build/ascon/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+      "chipwhisperer/fpga-experiment/batch/build/ascon/rtl/control.v": "2d1a85d98be8d389cf1edd7a2f8e7a802a3de1542af76ee15b0722424e6333e5",
+      "chipwhisperer/fpga-experiment/prepare.py": "dc3cf53ba9cd0f3cd2197477eb088e2a9110474a8f648966e15ebd45e2359fdd",
+      "chipwhisperer/fpga-experiment/prepare_batch.py": "7431c5fe27eca67771290de52239a8a9e70b8c728a9f3dbf710784bc22b76937"
+    },
+    "protocol": "BB-v1",
+    "message_bytes": 64,
+    "ad_bytes": 16
+  },
+  "bitstream_sha256": "6d6f21e93ba2d4f75fb166e22c97da738cb548c982ceff610c59a31ea64380df",
+  "measured_reference_hz": 10000431.0,
+  "input_policy": "same key/nonce/plaintext/AD each operation; performance-only benchmark",
+  "rows": [
+    {
+      "algorithm": "ascon",
+      "mode": "enc",
+      "operations_N": 10000,
+      "message_bytes": 64,
+      "ad_bytes": 16,
+      "time_taken_s": 0.0880064,
+      "time_per_operation_us": 8.80064,
+      "throughput_Mbps": 58.17758708457567,
+      "summed_operation_time_s": 0.085,
+      "mean_operation_cycles": 85,
+      "design_LUTs": 7024,
+      "critical_path_ns": "6.434",
+      "operating_clock_MHz": 10,
+      "measured_clock_MHz": 10.000431,
+      "maximum_clock_MHz": "",
+      "E_run_mWh": "",
+      "V_max_V": "",
+      "I_max_A": "",
+      "P_max_W": "",
+      "energy_per_operation_uJ": "",
+      "energy_per_byte_nJ": "",
+      "energy_per_bit_nJ": "",
+      "clock_forward_path_ns": "4.028",
+      "core_path_startpoint": "core/rc_reg[2]/C",
+      "core_path_endpoint": "core/st_reg[117]/D"
+    },
+    {
+      "algorithm": "ascon",
+      "mode": "dec",
+      "operations_N": 10000,
+      "message_bytes": 64,
+      "ad_bytes": 16,
+      "time_taken_s": 0.0880064,
+      "time_per_operation_us": 8.80064,
+      "throughput_Mbps": 58.17758708457567,
+      "summed_operation_time_s": 0.085,
+      "mean_operation_cycles": 85,
+      "design_LUTs": 7024,
+      "critical_path_ns": "6.434",
+      "operating_clock_MHz": 10,
+      "measured_clock_MHz": 10.000431,
+      "maximum_clock_MHz": "",
+      "E_run_mWh": "",
+      "V_max_V": "",
+      "I_max_A": "",
+      "P_max_W": "",
+      "energy_per_operation_uJ": "",
+      "energy_per_byte_nJ": "",
+      "energy_per_bit_nJ": "",
+      "clock_forward_path_ns": "4.028",
+      "core_path_startpoint": "core/rc_reg[2]/C",
+      "core_path_endpoint": "core/st_reg[117]/D"
+    }
+  ],
+  "batches": {
+    "enc": {
+      "pilot": {
+        "completed": 10,
+        "error_count": 0,
+        "operation_cycle_sum": 850,
+        "batch_elapsed_cycles": 944,
+        "host_control_wall_s": 0.11188302398659289
+      },
+      "measurement": {
+        "completed": 10000,
+        "error_count": 0,
+        "operation_cycle_sum": 850000,
+        "batch_elapsed_cycles": 880064,
+        "host_control_wall_s": 0.20818519697058946
+      },
+      "final_output_verified": true
+    },
+    "dec": {
+      "pilot": {
+        "completed": 10,
+        "error_count": 0,
+        "operation_cycle_sum": 850,
+        "batch_elapsed_cycles": 944,
+        "host_control_wall_s": 0.11199245502939448
+      },
+      "measurement": {
+        "completed": 10000,
+        "error_count": 0,
+        "operation_cycle_sum": 850000,
+        "batch_elapsed_cycles": 880064,
+        "host_control_wall_s": 0.2080718799843453
+      },
+      "final_output_verified": true
+    }
+  }
+}

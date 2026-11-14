@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-08",
+  "removed": [
+    "runs/ascon-lan-625msps-0p1ohm-pilot-03",
+    "runs/ascon-lan-625msps-0p1ohm-pilot-02",
+    "runs/ascon-lan-625msps-pilot-02",
+    "runs/ascon-lan-625msps-null-off-pilot-06",
+    "runs/ascon-lan-625msps-pilot-03",
+    "runs/ascon-lan-pilot-01",
+    "runs/ascon-lan-625msps-null-off-pilot-04",
+    "runs/all-algorithms-cwlite-single-01",
+    "runs/ascon-lan-625msps-0p1ohm-pilot-01",
+    "runs/ascon-lan-625msps-null-off-pilot-05",
+    "runs/ascon-cwlite-pilot-01",
+    "runs/ascon-lan-625msps-pilot-01",
+    "build/venv-with-system-packages",
+    "build/mso24-connection.json",
+    "build/first-pilot-clipping-diagnostic.json",
+    "build/0p1ohm-wide-range-diagnostic.npz",
+    "build/mso24-manual-settings-readback.json",
+    "build/0p1ohm-pilot-clipping.json",
+    "build/0p1ohm-wide-range-diagnostic.json",
+    "build/mso24-timebase-investigation.json",
+    "build/ascon-programming.json",
+    "build/pilot-measurement-audit.json",
+    "host/__pycache__",
+    "tests/__pycache__",
+    "build/fpga/ascon/routed.dcp",
+    "build/fpga/ascon/build.log",
+    "build/fpga/ascon/build-state.json"
+  ],
+  "preserved": [
+    "active .venv",
+    "all 11 bitstreams and provenance",
+    "reference binaries",
+    "source, tests, configuration and documentation"
+  ],
+  "note": "Pilot datasets deleted at user request. Cleanup does not certify large-run hardware readiness."
+}
