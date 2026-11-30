@@ -1,0 +1,60 @@
+{
+  "algorithm": "romulus",
+  "mode": "dec",
+  "first_index": 6298,
+  "operations": 67,
+  "sequence": 194,
+  "issued_utc": "2026-11-24T13:59:07.377219+00:00",
+  "state": "accepted",
+  "completed_utc": "2026-11-24T13:59:14.860264+00:00",
+  "wall_seconds": 7.482425112975761,
+  "counters": {
+    "completed": 67,
+    "errors": 0,
+    "operation_cycle_sum": 178957,
+    "batch_elapsed_cycles": 179222
+  },
+  "channels": {
+    "ch1": {
+      "xincr": 8e-09,
+      "xzero": 1.75e-09,
+      "pt_off": 249200.0,
+      "ymult": 0.008,
+      "yzero": 1.8,
+      "yoff": 0.0,
+      "points": 2492000.0,
+      "clipping_reported": false
+    },
+    "ch2": {
+      "xincr": 8e-09,
+      "xzero": 1.75e-09,
+      "pt_off": 249200.0,
+      "ymult": 0.02,
+      "yzero": 5.0,
+      "yoff": 0.0,
+      "points": 2492000.0,
+      "clipping_reported": false
+    },
+    "ch3": {
+      "xincr": 8e-09,
+      "xzero": 1.75e-09,
+      "pt_off": 249200.0,
+      "ymult": 0.08,
+      "yzero": 0.0,
+      "yoff": 0.0,
+      "points": 2492000.0,
+      "clipping_reported": false
+    },
+    "ch4": {
+      "xincr": 8e-09,
+      "xzero": 1.75e-09,
+      "pt_off": 249200.0,
+      "ymult": 0.08,
+      "yzero": 0.0,
+      "yoff": 0.0,
+      "points": 2492000.0,
+      "clipping_reported": false
+    }
+  },
+  "last_output_verified": true
+}

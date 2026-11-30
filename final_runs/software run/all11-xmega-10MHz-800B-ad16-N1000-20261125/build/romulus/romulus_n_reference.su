@@ -1,0 +1,16 @@
+romulus_n_reference.c:17:6:pad	9	static
+romulus_n_reference.c:35:6:g8A	3	static
+romulus_n_reference.c:45:6:rho_ad	27	static
+romulus_n_reference.c:61:6:rho	29	static
+romulus_n_reference.c:85:6:irho	29	static
+romulus_n_reference.c:114:6:reset_lfsr_gf56	3	static
+romulus_n_reference.c:126:6:lfsr_gf56	3	static
+romulus_n_reference.c:146:6:compose_tweakey	7	static
+romulus_n_reference.c:172:6:block_cipher	58	static
+romulus_n_reference.c:183:6:nonce_encryption	29	static
+romulus_n_reference.c:197:6:generate_tag	9	static
+romulus_n_reference.c:207:20:msg_encryption	42	static
+romulus_n_reference.c:238:20:ad_encryption	58	static
+romulus_n_reference.c:277:5:romulus_n	83	dynamic,bounded
+romulus_n_reference.c:379:5:romulus_n_encrypt	38	dynamic,bounded
+romulus_n_reference.c:391:5:romulus_n_decrypt	39	dynamic,bounded

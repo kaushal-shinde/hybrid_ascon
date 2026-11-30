@@ -1,0 +1,10 @@
+{
+  "algorithm": "photonbeetle",
+  "state": "ready",
+  "started_utc": "2026-11-23T19:28:31.257878+00:00",
+  "pid": 744142,
+  "source_sha256": "9c7fd37d7024e6c455dca55e3532d404c2c4c2018bcaca00a3d0390022bec78f",
+  "bitstream_sha256": "07f8eed0da016cd037a020b324fcad5aaecf3919432217f742957577c5289fee",
+  "build_seconds": 668.8130633789988,
+  "completed_utc": "2026-11-23T19:39:40.072019+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "accepted_before_budget_policy": 0,
+  "state": "complete",
+  "elapsed_active_seconds": 11847.568087008665,
+  "limit_seconds": 18000,
+  "accepted_operations": 1000,
+  "updated_utc": "2026-11-26T05:43:29.175317+00:00"
+}

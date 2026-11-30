@@ -1,0 +1,3 @@
+isap.c:15:6:isap_rk	80	static
+isap.c:50:6:isap_mac	131	dynamic,bounded
+isap.c:124:6:isap_enc	88	dynamic,bounded

@@ -1,0 +1,11 @@
+{
+  "accepted_before_budget_policy": 0,
+  "state": "complete",
+  "elapsed_active_seconds": 9547.667971454037,
+  "limit_seconds": 18000,
+  "accepted_operations": 4532,
+  "updated_utc": "2026-11-25T15:22:26.650485+00:00",
+  "previous_phase_state": "stopped",
+  "completion_reason": "Existing readings exceed reduced target of 1000",
+  "target_operations": 1000
+}

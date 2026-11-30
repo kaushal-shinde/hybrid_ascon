@@ -1,0 +1,765 @@
+Archive member included to satisfy reference by file (symbol)
+
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+                              /tmp/ccev6YCk.o (__mulsi3)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+                              /tmp/ccC2tKqG.o (__divmodhi4)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+                              /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o (exit)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+                              /tmp/ccC2tKqG.o (__do_copy_data)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+                              /tmp/ccev6YCk.o (__do_clear_bss)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+                              /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o) (__muluhisi3)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+                              /tmp/cc7sgJYM.o (__adddi3_s8)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+                              /tmp/cc7sgJYM.o (__subdi3)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+                              /tmp/cc7sgJYM.o (__cmpdi2)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+                              /tmp/cc7sgJYM.o (__cmpdi2_s8)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+                              /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o) (__udivmodhi4)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+                              /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o) (__umulhisi3)
+/tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+                              /tmp/ccev6YCk.o (__malloc_heap_end)
+
+Allocating common symbols
+Common symbol       size              file
+
+__brkval            0x2               /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+__flp               0x2               /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x0000000000000000 0x0000000000022000 xr
+data             0x0000000000802000 0x0000000000002000 rw !x
+eeprom           0x0000000000810000 0x0000000000000800 rw !x
+fuse             0x0000000000820000 0x0000000000000006 rw !x
+lock             0x0000000000830000 0x0000000000000400 rw !x
+signature        0x0000000000840000 0x0000000000000400 rw !x
+user_signatures  0x0000000000850000 0x0000000000000400 rw !x
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+LOAD /tmp/ccev6YCk.o
+LOAD /tmp/ccnN17aN.o
+LOAD /tmp/ccwFGlB4.o
+LOAD /tmp/cc7sgJYM.o
+LOAD /tmp/ccC2tKqG.o
+LOAD /tmp/ccgdIObF.o
+START GROUP
+LOAD /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a
+LOAD /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libm.a
+LOAD /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a
+LOAD /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libatxmega128d4.a
+END GROUP
+                [0x0000000000000000]                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x0000000000802000]                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x802000
+                [0x0000000000022000]                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x100000
+                [0x0000000000002000]                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x0000000000000800]                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x0000000000000006]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x0000000000000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x0000000000000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x0000000000000000     0x1c7a
+ *(.vectors)
+ .vectors       0x0000000000000000      0x16c /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+                0x0000000000000000                __vectors
+                0x0000000000000000                __vector_default
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x000000000000016c                . = ALIGN (0x2)
+                0x000000000000016c                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x000000000000016c        0x0 linker stubs
+ *(.trampolines*)
+                0x000000000000016c                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem*)
+                0x000000000000016c                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x000000000000016c                __ctors_start = .
+ *(.ctors)
+                0x000000000000016c                __ctors_end = .
+                0x000000000000016c                __dtors_start = .
+ *(.dtors)
+                0x000000000000016c                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x000000000000016c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+                0x000000000000016c                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x000000000000016c       0x10 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x000000000000017c       0x1a /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+                0x000000000000017c                __do_copy_data
+ .init4         0x0000000000000196       0x10 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+                0x0000000000000196                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x00000000000001a6        0x8 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+ *(.init9)
+ *(.text)
+ .text          0x00000000000001ae        0x4 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+                0x00000000000001ae                __vector_38
+                0x00000000000001ae                __vector_22
+                0x00000000000001ae                __vector_63
+                0x00000000000001ae                __vector_28
+                0x00000000000001ae                __vector_67
+                0x00000000000001ae                __vector_1
+                0x00000000000001ae                __vector_32
+                0x00000000000001ae                __vector_75
+                0x00000000000001ae                __vector_71
+                0x00000000000001ae                __vector_34
+                0x00000000000001ae                __vector_62
+                0x00000000000001ae                __vector_77
+                0x00000000000001ae                __vector_24
+                0x00000000000001ae                __vector_12
+                0x00000000000001ae                __vector_55
+                0x00000000000001ae                __vector_69
+                0x00000000000001ae                __vector_81
+                0x00000000000001ae                __vector_90
+                0x00000000000001ae                __vector_46
+                0x00000000000001ae                __bad_interrupt
+                0x00000000000001ae                __vector_72
+                0x00000000000001ae                __vector_6
+                0x00000000000001ae                __vector_31
+                0x00000000000001ae                __vector_35
+                0x00000000000001ae                __vector_78
+                0x00000000000001ae                __vector_74
+                0x00000000000001ae                __vector_39
+                0x00000000000001ae                __vector_3
+                0x00000000000001ae                __vector_23
+                0x00000000000001ae                __vector_68
+                0x00000000000001ae                __vector_30
+                0x00000000000001ae                __vector_73
+                0x00000000000001ae                __vector_45
+                0x00000000000001ae                __vector_25
+                0x00000000000001ae                __vector_61
+                0x00000000000001ae                __vector_11
+                0x00000000000001ae                __vector_54
+                0x00000000000001ae                __vector_13
+                0x00000000000001ae                __vector_17
+                0x00000000000001ae                __vector_19
+                0x00000000000001ae                __vector_56
+                0x00000000000001ae                __vector_7
+                0x00000000000001ae                __vector_49
+                0x00000000000001ae                __vector_41
+                0x00000000000001ae                __vector_86
+                0x00000000000001ae                __vector_64
+                0x00000000000001ae                __vector_88
+                0x00000000000001ae                __vector_43
+                0x00000000000001ae                __vector_27
+                0x00000000000001ae                __vector_5
+                0x00000000000001ae                __vector_33
+                0x00000000000001ae                __vector_76
+                0x00000000000001ae                __vector_47
+                0x00000000000001ae                __vector_52
+                0x00000000000001ae                __vector_37
+                0x00000000000001ae                __vector_89
+                0x00000000000001ae                __vector_4
+                0x00000000000001ae                __vector_44
+                0x00000000000001ae                __vector_82
+                0x00000000000001ae                __vector_51
+                0x00000000000001ae                __vector_9
+                0x00000000000001ae                __vector_2
+                0x00000000000001ae                __vector_21
+                0x00000000000001ae                __vector_15
+                0x00000000000001ae                __vector_66
+                0x00000000000001ae                __vector_36
+                0x00000000000001ae                __vector_79
+                0x00000000000001ae                __vector_58
+                0x00000000000001ae                __vector_70
+                0x00000000000001ae                __vector_83
+                0x00000000000001ae                __vector_29
+                0x00000000000001ae                __vector_60
+                0x00000000000001ae                __vector_40
+                0x00000000000001ae                __vector_85
+                0x00000000000001ae                __vector_8
+                0x00000000000001ae                __vector_26
+                0x00000000000001ae                __vector_48
+                0x00000000000001ae                __vector_80
+                0x00000000000001ae                __vector_14
+                0x00000000000001ae                __vector_84
+                0x00000000000001ae                __vector_57
+                0x00000000000001ae                __vector_53
+                0x00000000000001ae                __vector_10
+                0x00000000000001ae                __vector_50
+                0x00000000000001ae                __vector_16
+                0x00000000000001ae                __vector_59
+                0x00000000000001ae                __vector_18
+                0x00000000000001ae                __vector_20
+                0x00000000000001ae                __vector_42
+                0x00000000000001ae                __vector_87
+                0x00000000000001ae                __vector_65
+ .text          0x00000000000001b2        0xe /tmp/ccev6YCk.o
+ .text          0x00000000000001c0       0x9e /tmp/ccnN17aN.o
+                0x00000000000001c0                crypto_aead_encrypt
+ .text          0x000000000000025e       0x96 /tmp/ccwFGlB4.o
+                0x000000000000025e                crypto_aead_decrypt
+ .text          0x00000000000002f4      0xd84 /tmp/cc7sgJYM.o
+                0x00000000000002f4                pad
+                0x000000000000034e                g8A
+                0x0000000000000378                rho_ad
+                0x00000000000003e4                rho
+                0x000000000000047c                irho
+                0x000000000000051a                reset_lfsr_gf56
+                0x000000000000052e                lfsr_gf56
+                0x00000000000005a2                compose_tweakey
+                0x000000000000060c                block_cipher
+                0x0000000000000650                nonce_encryption
+                0x00000000000006bc                generate_tag
+                0x00000000000006fc                msg_encryption
+                0x000000000000087a                ad_encryption
+                0x0000000000000a8a                romulus_n
+                0x0000000000000f1a                romulus_n_encrypt
+                0x0000000000000fba                romulus_n_decrypt
+ .text          0x0000000000001078      0x3f0 /tmp/ccC2tKqG.o
+                0x0000000000001078                AddKey
+                0x00000000000012c4                AddConstants
+                0x00000000000012ec                SubCell8
+                0x0000000000001318                ShiftRows
+                0x000000000000134c                MixColumn
+                0x0000000000001372                enc
+                0x0000000000001464                skinny_128_384_plus_enc
+ .text          0x0000000000001468      0x132 /tmp/ccgdIObF.o
+                0x0000000000001468                bench_key_bytes
+                0x000000000000146e                bench_npub_bytes
+                0x0000000000001474                bench_abytes
+                0x000000000000147a                bench_encrypt
+                0x0000000000001504                bench_decrypt
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .text          0x000000000000159a        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+                0x000000000000159a                . = ALIGN (0x2)
+ *(.text.*)
+ .text.startup  0x000000000000159a      0x39a /tmp/ccev6YCk.o
+                0x000000000000159a                main
+ .text.libgcc.mul
+                0x0000000000001934       0x20 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+                0x0000000000001934                __mulsi3
+ .text.libgcc.div
+                0x0000000000001954        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .text.libgcc   0x0000000000001954        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .text.libgcc.prologue
+                0x0000000000001954        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .text.libgcc.builtins
+                0x0000000000001954        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .text.libgcc.fmul
+                0x0000000000001954        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .text.libgcc.fixed
+                0x0000000000001954        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .text.libgcc.mul
+                0x0000000000001954        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .text.libgcc.div
+                0x0000000000001954       0x28 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+                0x0000000000001954                __divmodhi4
+                0x0000000000001954                _div
+ .text.libgcc   0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .text.libgcc.prologue
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .text.libgcc.builtins
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .text.libgcc.fmul
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .text.libgcc.fixed
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .text.libgcc.mul
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text.libgcc   0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text.libgcc   0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text.libgcc   0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x000000000000197c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x000000000000197c       0x16 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+                0x000000000000197c                __muluhisi3
+ .text.libgcc.div
+                0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .text.libgcc   0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .text.libgcc.prologue
+                0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .text.libgcc.builtins
+                0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .text.libgcc.fmul
+                0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .text.libgcc.fixed
+                0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .text.libgcc.mul
+                0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.div
+                0x0000000000001992        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .text.libgcc   0x0000000000001992       0x18 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+                0x0000000000001992                __adddi3_s8
+ .text.libgcc.prologue
+                0x00000000000019aa        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.builtins
+                0x00000000000019aa        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.fmul
+                0x00000000000019aa        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.fixed
+                0x00000000000019aa        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .text.libgcc.mul
+                0x00000000000019aa        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .text.libgcc.div
+                0x00000000000019aa        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .text.libgcc   0x00000000000019aa       0x12 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+                0x00000000000019aa                __subdi3
+ .text.libgcc.prologue
+                0x00000000000019bc        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .text.libgcc.builtins
+                0x00000000000019bc        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .text.libgcc.fmul
+                0x00000000000019bc        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .text.libgcc.fixed
+                0x00000000000019bc        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .text.libgcc.mul
+                0x00000000000019bc        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .text.libgcc.div
+                0x00000000000019bc        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .text.libgcc   0x00000000000019bc       0x12 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+                0x00000000000019bc                __cmpdi2
+ .text.libgcc.prologue
+                0x00000000000019ce        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .text.libgcc.builtins
+                0x00000000000019ce        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .text.libgcc.fmul
+                0x00000000000019ce        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .text.libgcc.fixed
+                0x00000000000019ce        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .text.libgcc.mul
+                0x00000000000019ce        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.div
+                0x00000000000019ce        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc   0x00000000000019ce       0x18 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+                0x00000000000019ce                __cmpdi2_s8
+ .text.libgcc.prologue
+                0x00000000000019e6        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.builtins
+                0x00000000000019e6        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.fmul
+                0x00000000000019e6        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.fixed
+                0x00000000000019e6        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .text.libgcc.mul
+                0x00000000000019e6        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.div
+                0x00000000000019e6       0x28 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+                0x00000000000019e6                __udivmodhi4
+ .text.libgcc   0x0000000000001a0e        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x0000000000001a0e        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x0000000000001a0e        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x0000000000001a0e        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x0000000000001a0e        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x0000000000001a0e       0x1e /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+                0x0000000000001a0e                __umulhisi3
+ .text.libgcc.div
+                0x0000000000001a2c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x0000000000001a2c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x0000000000001a2c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x0000000000001a2c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x0000000000001a2c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x0000000000001a2c        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .text.avr-libc
+                0x0000000000001a2c      0x24a /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+                0x0000000000001a2c                malloc
+                0x0000000000001b64                free
+                0x0000000000001c76                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x0000000000001c76        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+                0x0000000000001c76                exit
+                0x0000000000001c76                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x0000000000001c76        0x4 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ *(.fini0)
+                0x0000000000001c7a                _etext = .
+
+.data           0x0000000000802000      0x154 load address 0x0000000000001c7a
+                0x0000000000802000                PROVIDE (__data_start, .)
+ *(.data)
+ .data          0x0000000000802000        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+ .data          0x0000000000802000        0x0 /tmp/ccev6YCk.o
+ .data          0x0000000000802000        0x0 /tmp/ccnN17aN.o
+ .data          0x0000000000802000        0x0 /tmp/ccwFGlB4.o
+ .data          0x0000000000802000        0x0 /tmp/cc7sgJYM.o
+ .data          0x0000000000802000        0x6 /tmp/ccC2tKqG.o
+                0x0000000000802000                N_RNDS
+                0x0000000000802002                TWEAKEY_SIZE
+                0x0000000000802004                BLOCK_SIZE
+ .data          0x0000000000802006        0x0 /tmp/ccgdIObF.o
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .data          0x0000000000802006        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .data          0x0000000000802006        0x6 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+                0x0000000000802006                __malloc_heap_end
+                0x0000000000802008                __malloc_heap_start
+                0x000000000080200a                __malloc_margin
+ *(.data*)
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ .rodata        0x000000000080200c      0x148 /tmp/ccC2tKqG.o
+                0x000000000080200c                RC
+                0x0000000000802034                TWEAKEY_P
+                0x0000000000802044                P
+                0x0000000000802054                sbox_8
+ *(.rodata*)
+ *(.gnu.linkonce.r*)
+                0x0000000000802154                . = ALIGN (0x2)
+                0x0000000000802154                _edata = .
+                0x0000000000802154                PROVIDE (__data_end, .)
+
+.bss            0x0000000000802154      0x9c4
+                0x0000000000802154                PROVIDE (__bss_start, .)
+ *(.bss)
+ .bss           0x0000000000802154        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+ .bss           0x0000000000802154      0x9c0 /tmp/ccev6YCk.o
+ .bss           0x0000000000802b14        0x0 /tmp/ccnN17aN.o
+ .bss           0x0000000000802b14        0x0 /tmp/ccwFGlB4.o
+ .bss           0x0000000000802b14        0x0 /tmp/cc7sgJYM.o
+ .bss           0x0000000000802b14        0x0 /tmp/ccC2tKqG.o
+ .bss           0x0000000000802b14        0x0 /tmp/ccgdIObF.o
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_mulsi3.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_divmodhi4.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_exit.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_copy_data.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_clear_bss.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_muluhisi3.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_adddi3_s8.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_subdi3.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_cmpdi2_s8.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_udivmodhi4.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/avrxmega6/libgcc.a(_umulhisi3.o)
+ .bss           0x0000000000802b14        0x0 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+ *(.bss*)
+ *(COMMON)
+ COMMON         0x0000000000802b14        0x4 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+                0x0000000000802b14                __brkval
+                0x0000000000802b16                __flp
+                0x0000000000802b18                PROVIDE (__bss_end, .)
+                0x0000000000001c7a                __data_load_start = LOADADDR (.data)
+                0x0000000000001dce                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0000000000802b18        0x0
+                [!provide]                        PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                        PROVIDE (__noinit_end, .)
+                0x0000000000802b18                _end = .
+                0x0000000000802b18                PROVIDE (__heap_start, .)
+
+.eeprom         0x0000000000810000        0x0
+ *(.eeprom*)
+                0x0000000000810000                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x11
+ *(.comment)
+ .comment       0x0000000000000000       0x11 /tmp/ccev6YCk.o
+                                         0x12 (size before relaxing)
+ .comment       0x0000000000000011       0x12 /tmp/ccnN17aN.o
+ .comment       0x0000000000000011       0x12 /tmp/ccwFGlB4.o
+ .comment       0x0000000000000011       0x12 /tmp/cc7sgJYM.o
+ .comment       0x0000000000000011       0x12 /tmp/ccC2tKqG.o
+ .comment       0x0000000000000011       0x12 /tmp/ccgdIObF.o
+ .comment       0x0000000000000011       0x12 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/libc.a(malloc.o)
+
+.note.gnu.avr.deviceinfo
+                0x0000000000000000       0x40
+ .note.gnu.avr.deviceinfo
+                0x0000000000000000       0x40 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges
+ *(.debug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x2071
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000     0x2071 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+
+.debug_abbrev   0x0000000000000000     0x1eb8
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000     0x1eb8 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+
+.debug_line     0x0000000000000000       0x1a
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000       0x1a /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x0000000000000000     0x1561
+ *(.debug_str)
+ .debug_str     0x0000000000000000     0x1561 /tmp/xmega-toolchain/root/usr/bin/../lib/gcc/avr/7.3.0/../../../avr/lib/avrxmega6/crtatxmega128d4.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(firmware.elf elf32-avr)
+LOAD linker stubs

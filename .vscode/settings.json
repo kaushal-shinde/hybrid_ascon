@@ -1,24 +1,3 @@
 {
-  "latex-workshop.latex.tools": [
-    {
-      "name": "pdflatex",
-      "command": "pdflatex",
-      "args": [
-        "-synctex=1",
-        "-interaction=nonstopmode",
-        "-file-line-error",
-        "%DOC%"
-      ],
-      "env": {}
-    }
-  ],
-  "latex-workshop.latex.recipes": [
-    {
-      "name": "pdflatex x2",
-      "tools": ["pdflatex", "pdflatex"]
-    }
-  ],
-  "latex-workshop.latex.outDir": "%DIR%",
-  "latex-workshop.latex.autoBuild.run": "onSave",
-  "cmake.sourceDirectory": "${workspaceFolder}/embedded/idf"
+    "cmake.sourceDirectory": "/home/nesec/Desktop/projects/ascon hybrid/messy_version/embedded/idf"
 }

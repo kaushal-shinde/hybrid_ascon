@@ -1,0 +1,36 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Nov 23 23:52:33 2026
+| Host         : nesec-OptiPlex-7040 running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_utilization -hierarchical -file utilization-hierarchical.rpt
+| Design       : dataset_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|     Instance     |         Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| dataset_top      |                 (top) |      13352 |      13352 |       0 |    0 | 16309 |      0 |      0 |          0 |
+|   (dataset_top)  |                 (top) |          4 |          4 |       0 |    0 |     3 |      0 |      0 |          0 |
+|   adapter        |         block_adapter |       5923 |       5923 |       0 |    0 |  6820 |      0 |      0 |          0 |
+|   capture_window | initialization_window |         75 |         75 |       0 |    0 |    66 |      0 |      0 |          0 |
+|   controller     |               control |       5585 |       5585 |       0 |    0 |  8813 |      0 |      0 |          0 |
+|     (controller) |               control |       5417 |       5417 |       0 |    0 |  8744 |      0 |      0 |          0 |
+|     receiver     |               uart_rx |        126 |        126 |       0 |    0 |    39 |      0 |      0 |          0 |
+|   core           |         sipcon64_aead |       2259 |       2259 |       0 |    0 |   607 |      0 |      0 |          0 |
++------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

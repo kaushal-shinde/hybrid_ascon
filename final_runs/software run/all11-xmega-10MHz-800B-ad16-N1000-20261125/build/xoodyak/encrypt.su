@@ -1,0 +1,2 @@
+encrypt.c:26:5:crypto_aead_encrypt	90	static
+encrypt.c:56:5:crypto_aead_decrypt	106	static

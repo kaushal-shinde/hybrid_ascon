@@ -1,0 +1,29 @@
+{
+  "algorithm": "sparkle",
+  "state": "passed",
+  "source_sha256": "2c24b32bb2b01c64779e707044ec700a98adb229e19da19554a2f8f398665635",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 659,
+      "result_words": 207
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 659,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 659,
+      "result_words": 202
+    }
+  ]
+}

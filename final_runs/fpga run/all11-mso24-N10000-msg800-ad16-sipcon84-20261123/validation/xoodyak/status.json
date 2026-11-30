@@ -1,0 +1,29 @@
+{
+  "algorithm": "xoodyak",
+  "state": "passed",
+  "source_sha256": "e9be4d53150a7cb09a8c04b5e2fa4bbe8e9dd6f4f82cea1e1a777cd3fc403595",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 1170,
+      "result_words": 207
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 1175,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 1175,
+      "result_words": 202
+    }
+  ]
+}

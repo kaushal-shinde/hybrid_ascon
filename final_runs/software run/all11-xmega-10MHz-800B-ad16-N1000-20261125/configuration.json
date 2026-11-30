@@ -1,0 +1,49 @@
+{
+  "target": "CW308T-XMEGA ATxmega128D4-AU",
+  "target_clock_hz": 10000000,
+  "message_bytes": 800,
+  "ad_bytes": 16,
+  "operations_per_direction": 1000,
+  "algorithms": [
+    "ascon",
+    "sipcon64",
+    "tinyjambu",
+    "xoodyak",
+    "giftcofb",
+    "grain",
+    "sparkle",
+    "elephant",
+    "isap",
+    "photonbeetle",
+    "romulus"
+  ],
+  "total_accepted_target": 22000,
+  "sipcon64_outer_rounds": 8,
+  "sipcon64_inner_rounds": 4,
+  "nominal_shunt_ohm": 51,
+  "nominal_cw501_gain": 10,
+  "assumed_probe_offset_V": 0,
+  "scope_resource": "TCPIP0::192.168.0.100::4000::SOCKET",
+  "compiler": "avr-gcc 7.3.0 -Os",
+  "voltage_recording": "one midpoint sample per operation",
+  "output_verification": "full ciphertext/tag preflight; length/status/FNV-1a per counted operation",
+  "target_key": "000102030405060708090a0b0c0d0e0f",
+  "nonce": "bytes 0x10 upward to native nonce length",
+  "ad": "bytes 0x20 through 0x2f",
+  "plaintext": "byte i modulo 256 for i=0..799",
+  "phase_wall_time_limit_seconds": 18000,
+  "phase_time_policy": "Five hours active collection per algorithm per direction, or 10000 accepted operations, whichever comes first. Finish in-flight operation; save partial results and advance. Budget persists across reconnects; user-paused time excluded. Initial 45 Ascon enc readings predate this policy and are retained; their elapsed time is not charged to the new budget.",
+  "operation_target_changed_utc": "2026-11-25T15:23:19.573490+00:00",
+  "previous_operations_per_direction": 10000,
+  "existing_ascon_records_preserved": {
+    "enc": 8802,
+    "dec": 4532
+  },
+  "save_full_waveforms": true,
+  "waveform_format": "Lossless compressed NPZ: ch1_raw, ch2_raw, ch3_raw int8 arrays, metadata_json with channel calibration/time coefficients and operation gate indices",
+  "waveform_storage_enabled_after_saved_counts": {
+    "ascon_enc": 8802,
+    "ascon_dec": 4532,
+    "sipcon64_enc": 11
+  }
+}

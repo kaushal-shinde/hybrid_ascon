@@ -1,0 +1,9 @@
+encrypt.c:6:6:rotl3	3	static
+encrypt.c:11:5:constcmp	32	static
+encrypt.c:23:6:lfsr_step	5	static
+encrypt.c:31:6:xor_block	31	static
+encrypt.c:40:6:get_ad_block	48	static
+encrypt.c:72:6:get_c_block	33	static
+encrypt.c:95:6:crypto_aead_impl	223	dynamic,bounded
+encrypt.c:183:5:crypto_aead_encrypt	52	dynamic,bounded
+encrypt.c:199:5:crypto_aead_decrypt	53	dynamic,bounded

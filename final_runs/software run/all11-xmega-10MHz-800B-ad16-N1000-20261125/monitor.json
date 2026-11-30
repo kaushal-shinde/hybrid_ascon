@@ -1,0 +1,11 @@
+{
+  "pid": 1648198,
+  "interval_seconds": 1800,
+  "automatic_recovery": false,
+  "monitor_restarts": 0,
+  "last_check_utc": "2026-11-27T12:31:52.941346+00:00",
+  "acquisition_alive": false,
+  "acquisition_state": "complete_with_time_limits",
+  "accepted_total": 31994,
+  "state": "complete"
+}

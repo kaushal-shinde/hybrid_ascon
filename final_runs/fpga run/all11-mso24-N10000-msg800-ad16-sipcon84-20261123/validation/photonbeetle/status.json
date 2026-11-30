@@ -1,0 +1,29 @@
+{
+  "algorithm": "photonbeetle",
+  "state": "passed",
+  "source_sha256": "9c7fd37d7024e6c455dca55e3532d404c2c4c2018bcaca00a3d0390022bec78f",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 1155,
+      "result_words": 207
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 1155,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 1155,
+      "result_words": 202
+    }
+  ]
+}

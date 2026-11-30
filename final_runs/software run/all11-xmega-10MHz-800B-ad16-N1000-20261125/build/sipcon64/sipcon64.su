@@ -1,0 +1,5 @@
+sipcon64.c:18:17:LOADBYTES	14	static
+sipcon64.c:70:6:sipcon64_permutation	51	static
+sipcon64.c:103:13:sipcon64_absorb_ad	41	static
+sipcon64.c:119:5:sipcon64_aead_encrypt	96	static
+sipcon64.c:161:5:sipcon64_aead_decrypt	114	static

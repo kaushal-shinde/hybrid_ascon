@@ -1,0 +1,55 @@
+{
+  "completed": 10,
+  "cycle_count": 659,
+  "init_cycles": 12,
+  "counters": {
+    "completed": 10,
+    "errors": 0,
+    "operation_cycle_sum": 6590,
+    "batch_elapsed_cycles": 6684
+  },
+  "channels": {
+    "ch1": {
+      "xincr": 8e-09,
+      "xzero": 7.5e-09,
+      "pt_off": 9500.0,
+      "ymult": 0.008,
+      "yzero": 1.78,
+      "yoff": 0.0,
+      "points": 95000.0,
+      "clipping_reported": false
+    },
+    "ch2": {
+      "xincr": 8e-09,
+      "xzero": 7.5e-09,
+      "pt_off": 9500.0,
+      "ymult": 0.02,
+      "yzero": 5.0,
+      "yoff": 0.0,
+      "points": 95000.0,
+      "clipping_reported": false
+    },
+    "ch3": {
+      "xincr": 8e-09,
+      "xzero": 7.5e-09,
+      "pt_off": 9500.0,
+      "ymult": 0.08,
+      "yzero": 0.0,
+      "yoff": 0.0,
+      "points": 95000.0,
+      "clipping_reported": false
+    },
+    "ch4": {
+      "xincr": 8e-09,
+      "xzero": 7.5e-09,
+      "pt_off": 9500.0,
+      "ymult": 0.08,
+      "yzero": 0.0,
+      "yoff": 0.0,
+      "points": 95000.0,
+      "clipping_reported": false
+    }
+  },
+  "output_verified": true,
+  "excluded_from_N": true
+}

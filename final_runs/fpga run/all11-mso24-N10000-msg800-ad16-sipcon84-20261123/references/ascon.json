@@ -1,0 +1,34 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/aead.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon.so"
+  ],
+  "library_sha256": "d01ad28e350a9af3b23dab65c81421c7e71809003777743bcaf6ff967be2bca9",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/README.md": "753220cfdd7217728d1bf33a0ff77db2aa0b915ab935735651c354aae77b3cb8",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/aead.c": "44814f4f207cc22dcd335b4b07d46a8932e944d0f0cffd4cfb85b2309c9aa53c",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/round.h": "3ed06f5c6330b085952f6626e5df4a9ca598911f33b15b3ebc5d58dddb8fda11",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/word.h": "7418003e426a80197c74d9eca2fa7099c0ec6593bd4522c4a2f1edc4141e4e75",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/constants.h": "91cae918bdd5c365090afec02767916764e2c33e72a5d89348b96d20e0c7819e",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/api.h": "c86910483647b8323d7e1e9e1aa3e8053c9f78f909c9fd8e00a0c52a1ba0cdbd",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/crypto_aead.h": "5c715ebe73ac8117ef5164e3d1ae7bc00f07fee85ca248e54cb153ee25cf5c34",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/ascon.h": "c83217138b791c0e37ab1ab7bde216ed0392fc0c17bc2078f7454217bd4e1ea5",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/LICENSE": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/printstate.c": "628fc41e54f56917c8fdec2e31b80772eb5f673892f0fdcee5d18d934faf3121",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/printstate.h": "bf59de3eb2e71c72f47d64c2cdee393fd3a1ca8337f0bd5636d41cca196f19d0",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/ascon/permutations.h": "58ac28a23c4f310228e79dc18eb7608b62ba3abeedbc28e80d97eb7e3be5d8fb"
+  }
+}

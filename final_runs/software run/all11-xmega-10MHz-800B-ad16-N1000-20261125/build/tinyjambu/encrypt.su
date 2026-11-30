@@ -1,0 +1,5 @@
+encrypt.c:22:6:state_update	39	static
+encrypt.c:41:6:initialization	11	static
+encrypt.c:61:6:process_ad	25	static
+encrypt.c:84:5:crypto_aead_encrypt	59	static
+encrypt.c:141:5:crypto_aead_decrypt	72	static

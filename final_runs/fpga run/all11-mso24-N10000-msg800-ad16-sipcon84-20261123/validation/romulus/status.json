@@ -1,0 +1,29 @@
+{
+  "algorithm": "romulus",
+  "state": "passed",
+  "source_sha256": "1e2e9f239a6a31b116f659d0a31c8ca89bf2b40765ef044b5db8471ec4abf30b",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 2671,
+      "result_words": 207
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 2671,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 2671,
+      "result_words": 202
+    }
+  ]
+}

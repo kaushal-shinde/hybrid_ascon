@@ -1,0 +1,29 @@
+{
+  "algorithm": "ascon",
+  "state": "passed",
+  "source_sha256": "1d675be43c924df87e47d1cf006e70bd827c736313098e479de922b1b2ebbfd9",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 499,
+      "result_words": 204
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 499,
+      "result_words": 204
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 499,
+      "result_words": 204
+    }
+  ]
+}

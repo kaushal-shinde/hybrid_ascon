@@ -1,0 +1,29 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/encrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/sparkle_ref.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle.so"
+  ],
+  "library_sha256": "114ef95b7f7bb36a8f0e77552c33846a4159f1690bf1426a30cdc1ff8387d3fc",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/genkat_aead.c": "8e4e6b06c9738aac94553d8b28fa2dbbdf3e5f89409810689986c39688e70222",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/api.h": "61ed9eae59e115bd4adef531fa9c97f641a4390998cf1028c2dfaa47897165e4",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/sparkle_ref.c": "ab86f5d5c57300e7cc37c8325b9c8e344bb2011aa48bbadb92a91d7251440b6b",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/encrypt.c": "5accbb47f889dce03a8d80f972e15ac4c14df73c758b72fa4e7fcd581a124d9d",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/sparkle_ref.h": "4fbef7a71bc1b916009d9e4f97f54764bc12f96b7214a3add5eb84bcc9cfc55d",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sparkle/schwaemm_cfg.h": "45ea0be77cd0f3ad6e01638d6ead2e1e14fa22b4ab64db5a07fe478ad34c6318"
+  }
+}

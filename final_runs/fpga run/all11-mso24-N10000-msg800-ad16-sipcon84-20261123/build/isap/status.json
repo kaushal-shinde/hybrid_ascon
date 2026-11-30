@@ -1,0 +1,10 @@
+{
+  "algorithm": "isap",
+  "state": "ready",
+  "started_utc": "2026-11-23T19:19:32.038037+00:00",
+  "pid": 744142,
+  "source_sha256": "867b65aa57774977a9d39b0a307c0635867e381e07c6377b9a7e2484c9fac7fa",
+  "bitstream_sha256": "ddfd969b122cea687f076f924e507508f1f7fd89eb5e9528be6856941b39ed68",
+  "build_seconds": 539.218126918975,
+  "completed_utc": "2026-11-23T19:28:31.257554+00:00"
+}

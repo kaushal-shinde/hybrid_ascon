@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "pid": 1021091,
+  "started_utc": "2026-11-24T10:03:15.505289+00:00",
+  "accepted_total": 220000,
+  "target_total": 220000,
+  "algorithm": "romulus",
+  "mode": "dec",
+  "mode_accepted": 10000,
+  "current_batch_operations": 17,
+  "updated_utc": "2026-11-24T14:06:07.958491+00:00",
+  "completed_utc": "2026-11-24T14:06:10.218003+00:00"
+}

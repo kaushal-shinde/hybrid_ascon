@@ -1,0 +1,29 @@
+{
+  "algorithm": "giftcofb",
+  "state": "passed",
+  "source_sha256": "118312fea082611afe1f3b1e394b9a0b215960b222f0fe15abe583bf4d082ee7",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 2814,
+      "result_words": 207
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 2819,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 2819,
+      "result_words": 202
+    }
+  ]
+}

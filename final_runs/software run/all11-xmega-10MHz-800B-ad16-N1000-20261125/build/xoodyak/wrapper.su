@@ -1,0 +1,5 @@
+wrapper.c:35:5:bench_key_bytes	3	static
+wrapper.c:36:5:bench_npub_bytes	3	static
+wrapper.c:37:5:bench_abytes	3	static
+wrapper.c:39:5:bench_encrypt	35	dynamic,bounded
+wrapper.c:46:5:bench_decrypt	33	dynamic,bounded

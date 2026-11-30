@@ -1,0 +1,10 @@
+{
+  "algorithm": "giftcofb",
+  "state": "ready",
+  "started_utc": "2026-11-23T18:42:31.269448+00:00",
+  "pid": 744142,
+  "source_sha256": "118312fea082611afe1f3b1e394b9a0b215960b222f0fe15abe583bf4d082ee7",
+  "bitstream_sha256": "90437d5035be9ea2c35a3dc62c43913f788063593b2a5cb41eadbc3c5a4d5ce9",
+  "build_seconds": 634.278664270998,
+  "completed_utc": "2026-11-23T18:53:05.549908+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "algorithm": "sipcon64",
+  "state": "passed",
+  "source_sha256": "bf9cca869cfa98163e09a78b6d1b2f66ccb78bcc6b2f36ba0f116f1c6d87d44f",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 538,
+      "result_words": 204
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 538,
+      "result_words": 204
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 538,
+      "result_words": 204
+    }
+  ]
+}

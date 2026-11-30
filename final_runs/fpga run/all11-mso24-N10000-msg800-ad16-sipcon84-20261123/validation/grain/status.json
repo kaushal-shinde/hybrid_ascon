@@ -1,0 +1,29 @@
+{
+  "algorithm": "grain",
+  "state": "passed",
+  "source_sha256": "2ae38e6dc2c4852371fb76bde658ff5afaa7d96677bfbdba9c2897a6e9fb9415",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 14624,
+      "result_words": 205
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 14627,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 14627,
+      "result_words": 202
+    }
+  ]
+}

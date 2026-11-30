@@ -1,0 +1,110 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Nov 24 00:22:05 2026
+| Host         : nesec-OptiPlex-7040 running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_timing -from [get_pins -of_objects [filter [all_registers -cells] {NAME =~ core/*}] -filter {REF_PIN_NAME == Q || REF_PIN_NAME == QN}] -to [get_pins -of_objects [filter [all_registers -cells] {NAME =~ core/*}] -filter {REF_PIN_NAME == D}] -delay_type max -max_paths 1 -file core-register-timing.rpt
+| Design       : dataset_top
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             84.434ns  (required time - arrival time)
+  Source:                 core/chunk_len_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by clock_unbuf  {rise@0.000ns fall@50.000ns period=100.000ns})
+  Destination:            core/gs_reg[0][0]/D
+                            (rising edge-triggered cell FDRE clocked by clock_unbuf  {rise@0.000ns fall@50.000ns period=100.000ns})
+  Path Group:             clock_unbuf
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            100.000ns  (clock_unbuf rise@100.000ns - clock_unbuf rise@0.000ns)
+  Data Path Delay:        15.443ns  (logic 2.914ns (18.870%)  route 12.529ns (81.130%))
+  Logic Levels:           13  (CARRY4=7 LUT5=2 LUT6=4)
+  Clock Path Skew:        -0.046ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.514ns = ( 98.486 - 100.000 ) 
+    Source Clock Delay      (SCD):    -0.909ns
+    Clock Pessimism Removal (CPR):    0.559ns
+  Clock Uncertainty:      0.106ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.200ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clock_unbuf rise edge)
+                                                      0.000     0.000 r  <hidden>
+    E3                                                0.000     0.000 r  clk100mhz
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.233     2.715    clk100mhz_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.070    -4.355 r  clock_manager/CLKOUT0
+                         net (fo=1, routed)           1.719    -2.636    clock_unbuf
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096    -2.540 r  clock_buffer/O
+                         net (fo=18280, routed)       1.631    -0.909    core/clk
+    SLICE_X51Y91         FDRE                                         r  core/chunk_len_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y91         FDRE (Prop_fdre_C_Q)         0.456    -0.453 r  core/chunk_len_reg[4]/Q
+                         net (fo=175, routed)         5.039     4.586    core/p_0_in[2]
+    SLICE_X15Y78         LUT5 (Prop_lut5_I0_O)        0.124     4.710 r  core/gs[3][31]_i_28/O
+                         net (fo=1, routed)           0.000     4.710    core/gs[3][31]_i_28_n_0
+    SLICE_X15Y78         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.401     5.111 r  core/gs_reg[3][31]_i_21/CO[3]
+                         net (fo=1, routed)           0.000     5.111    core/gs_reg[3][31]_i_21_n_0
+    SLICE_X15Y79         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.225 r  core/gs_reg[3][31]_i_27/CO[3]
+                         net (fo=1, routed)           0.000     5.225    core/gs_reg[3][31]_i_27_n_0
+    SLICE_X15Y80         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.339 r  core/gs_reg[3][31]_i_23/CO[3]
+                         net (fo=1, routed)           0.000     5.339    core/gs_reg[3][31]_i_23_n_0
+    SLICE_X15Y81         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.453 r  core/gs_reg[3][31]_i_25/CO[3]
+                         net (fo=1, routed)           0.000     5.453    core/gs_reg[3][31]_i_25_n_0
+    SLICE_X15Y82         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.567 r  core/gs_reg[3][31]_i_26/CO[3]
+                         net (fo=1, routed)           0.000     5.567    core/gs_reg[3][31]_i_26_n_0
+    SLICE_X15Y83         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.681 r  core/gs_reg[3][31]_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.681    core/gs_reg[3][31]_i_24_n_0
+    SLICE_X15Y84         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334     6.015 f  core/gs_reg[3][31]_i_22/O[1]
+                         net (fo=5, routed)           0.741     6.756    core/gs_reg[3][31]_i_22_n_6
+    SLICE_X13Y81         LUT6 (Prop_lut6_I1_O)        0.303     7.059 f  core/gs[3][31]_i_20/O
+                         net (fo=1, routed)           0.520     7.579    core/gs[3][31]_i_20_n_0
+    SLICE_X12Y81         LUT6 (Prop_lut6_I5_O)        0.124     7.703 f  core/gs[3][31]_i_10/O
+                         net (fo=58, routed)          3.983    11.686    core/gs[3][31]_i_10_n_0
+    SLICE_X42Y76         LUT5 (Prop_lut5_I2_O)        0.150    11.836 r  core/gs[0][7]_i_8/O
+                         net (fo=16, routed)          1.431    13.267    core/gs[0][7]_i_8_n_0
+    SLICE_X50Y83         LUT6 (Prop_lut6_I3_O)        0.328    13.595 r  core/gs[0][0]_i_5/O
+                         net (fo=1, routed)           0.816    14.410    core/gs[0][0]_i_5_n_0
+    SLICE_X49Y83         LUT6 (Prop_lut6_I5_O)        0.124    14.534 r  core/gs[0][0]_i_1/O
+                         net (fo=1, routed)           0.000    14.534    core/gs[0][0]_i_1_n_0
+    SLICE_X49Y83         FDRE                                         r  core/gs_reg[0][0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clock_unbuf rise edge)
+                                                    100.000   100.000 r  <hidden>
+    E3                                                0.000   100.000 r  clk100mhz
+                         net (fo=0)                   0.000   100.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411   101.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.162   102.573    clk100mhz_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.324    95.249 r  clock_manager/CLKOUT0
+                         net (fo=1, routed)           1.639    96.888    clock_unbuf
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    96.979 r  clock_buffer/O
+                         net (fo=18280, routed)       1.506    98.486    core/clk
+    SLICE_X49Y83         FDRE                                         r  core/gs_reg[0][0]/C
+                         clock pessimism              0.559    99.045    <hidden>
+                         clock uncertainty           -0.106    98.939    <hidden>
+    SLICE_X49Y83         FDRE (Setup_fdre_C_D)        0.029    98.968    core/gs_reg[0][0]
+  -------------------------------------------------------------------
+                         required time                         98.968    <hidden>
+                         arrival time                         -14.534    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 84.434    <hidden>
+
+
+
+

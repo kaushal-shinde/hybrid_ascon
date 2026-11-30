@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+fpga run/**/capture-*.npz
+fpga run/**/references/*.so
+fpga run/**/build/**/*.bit
+fpga run/**/acquisition.lock

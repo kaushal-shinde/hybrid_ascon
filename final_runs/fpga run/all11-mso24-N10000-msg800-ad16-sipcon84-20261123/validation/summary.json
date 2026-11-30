@@ -1,0 +1,8 @@
+{
+  "state": "passed",
+  "algorithms": 11,
+  "cases": 33,
+  "message_bytes": 800,
+  "ad_bytes": 16,
+  "checks": "C-reference encryption/decryption and modified-tag rejection using actual campaign core/adapters"
+}

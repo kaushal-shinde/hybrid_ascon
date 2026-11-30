@@ -1,0 +1,10 @@
+encrypt.c:45:13:xor_block	5	static
+encrypt.c:51:13:xor_topbar_block	27	static
+encrypt.c:65:13:double_half_block	17	static
+encrypt.c:77:13:triple_half_block	17	static
+encrypt.c:102:13:pho1	51	static
+encrypt.c:122:12:cofb_crypt	63	static
+encrypt.c:253:6:cofb_encrypt	11	static
+encrypt.c:261:5:cofb_decrypt	11	static
+encrypt.c:269:5:crypto_aead_encrypt	20	static
+encrypt.c:285:5:crypto_aead_decrypt	22	static

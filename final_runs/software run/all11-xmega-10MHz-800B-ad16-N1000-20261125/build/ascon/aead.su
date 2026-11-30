@@ -1,0 +1,6 @@
+round.h:12:20:ROUND	67	static
+permutations.h:11:20:P12	5	static
+permutations.h:26:20:P8	5	static
+word.h:19:24:LOADBYTES	14	static
+aead.c:8:5:crypto_aead_encrypt	112	static
+aead.c:119:5:crypto_aead_decrypt	141	static

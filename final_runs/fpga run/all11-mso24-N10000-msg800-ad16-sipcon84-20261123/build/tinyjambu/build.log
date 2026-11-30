@@ -1,0 +1,1184 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 07-aug-2027.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Mon Nov 23 23:53:47 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source {/home/nesec/Desktop/projects/ascon hybrid/final_runs/measurement/build_campaign.tcl}
+# if {$argc != 3} {error "Expected generated-source directory, XDC file and space-free work directory"}
+# set generated [file normalize [lindex $argv 0]]
+# set xdc [file normalize [lindex $argv 1]]
+# set work [file normalize [lindex $argv 2]]
+# file mkdir $work
+# cd $work
+# create_project -in_memory -part xc7a100tcsg324-1
+# set_param general.maxThreads 4
+# read_verilog [lsort [glob [file join $generated rtl *.v]]]
+# read_verilog [list [file join $generated cipher.v]]
+# read_verilog [list [file join $generated dataset_top.v]]
+# read_xdc [list $xdc]
+# synth_design -top dataset_top -part xc7a100tcsg324-1
+Command: synth_design -top dataset_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 754613
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2371.406 ; gain = 516.398 ; free physical = 7700 ; free virtual = 25457
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'dataset_top' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [/home/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95844]
+	Parameter CLKFBOUT_MULT_F bound to: 1.000000e+01 - type: double 
+	Parameter CLKIN1_PERIOD bound to: 1.000000e+01 - type: double 
+	Parameter CLKOUT0_DIVIDE_F bound to: 1.000000e+02 - type: double 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (0#1) [/home/2026.1/Vivado/scripts/rt/data/unisim_comp.v:95844]
+WARNING: [Synth 8-7071] port 'CLKFBOUTB' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT0B' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT1' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT1B' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT2' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT2B' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT3' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT3B' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT4' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT5' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7071] port 'CLKOUT6' of module 'MMCME2_BASE' is unconnected for instance 'clock_manager' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+WARNING: [Synth 8-7023] instance 'clock_manager' of module 'MMCME2_BASE' has 18 connections declared, but only 7 given [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:6]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [/home/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [/home/2026.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
+INFO: [Synth 8-6157] synthesizing module 'ODDR' [/home/2026.1/Vivado/scripts/rt/data/unisim_comp.v:117076]
+	Parameter DDR_CLK_EDGE bound to: SAME_EDGE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'ODDR' (0#1) [/home/2026.1/Vivado/scripts/rt/data/unisim_comp.v:117076]
+INFO: [Synth 8-6157] synthesizing module 'initialization_window' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/initialization_window.v:3]
+	Parameter HOLD_CYCLES bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'initialization_window' (0#1) [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/initialization_window.v:3]
+INFO: [Synth 8-6157] synthesizing module 'control' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/control.v:3]
+	Parameter ALGORITHM_ID bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/uart.v:2]
+	Parameter DIV bound to: 87 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/uart.v:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/uart.v:21]
+	Parameter DIV bound to: 87 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/uart.v:21]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/control.v:64]
+INFO: [Synth 8-6155] done synthesizing module 'control' (0#1) [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/control.v:3]
+INFO: [Synth 8-6157] synthesizing module 'lwc_adapter' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/lwc_adapter.v:2]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/lwc_adapter.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'lwc_adapter' (0#1) [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/lwc_adapter.v:2]
+INFO: [Synth 8-6157] synthesizing module 'tinyjambu_lwc' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/cipher.v:63]
+INFO: [Synth 8-6155] done synthesizing module 'tinyjambu_lwc' (0#1) [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/cipher.v:63]
+INFO: [Synth 8-6155] done synthesizing module 'dataset_top' (0#1) [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/dataset_top.v:1]
+WARNING: [Synth 8-6014] Unused sequential element key_loaded_reg was removed.  [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/cipher.v:219]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2544.547 ; gain = 689.539 ; free physical = 7541 ; free virtual = 25281
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2553.453 ; gain = 698.445 ; free physical = 7533 ; free virtual = 25278
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2553.453 ; gain = 698.445 ; free physical = 7533 ; free virtual = 25278
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.61 ; elapsed = 00:00:00.61 . Memory (MB): peak = 2556.422 ; gain = 0.000 ; free physical = 7479 ; free virtual = 25245
+INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc]
+INFO: [Timing 38-2] Deriving generated clocks [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc:16]
+Finished Parsing XDC File [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/dataset_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/dataset_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2831.863 ; gain = 0.000 ; free physical = 7349 ; free virtual = 25127
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.08 . Memory (MB): peak = 2831.898 ; gain = 0.000 ; free physical = 7341 ; free virtual = 25114
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:24 . Memory (MB): peak = 2831.898 ; gain = 976.891 ; free physical = 7249 ; free virtual = 25023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:24 . Memory (MB): peak = 2839.867 ; gain = 984.859 ; free physical = 7249 ; free virtual = 25023
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:24 . Memory (MB): peak = 2839.867 ; gain = 984.859 ; free physical = 7249 ; free virtual = 25023
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'initialization_window'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'lwc_adapter'
+INFO: [Synth 8-802] inferred FSM for state register 'fsm_reg' in module 'tinyjambu_lwc'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+                 iSTATE0 |                               01 |                               01
+                 iSTATE1 |                               10 |                               10
+                 iSTATE2 |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'initialization_window'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               01 |                              000
+                 iSTATE0 |                               11 |                              001
+                 iSTATE1 |                               10 |                              010
+                 iSTATE2 |                               00 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'lwc_adapter'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE | 00000000000000000000000000000010000 |                           000000
+               S_SDI_HDR | 00000000000000000000000000000000001 |                           000010
+               S_SDI_KEY | 00000000000000000000000000000000010 |                           000011
+                S_PDI_OP | 00000000000000000000000000000001000 |                           000101
+              S_PDI_NHDR | 00001000000000000000000000000000000 |                           000110
+             S_PDI_NDATA | 00000001000000000000000000000000000 |                           000111
+                S_KEYMIX | 00000010000000000000000000000000000 |                           001000
+              S_IV_FRAME | 00000000100000000000000000000000000 |                           001001
+              S_IV_STEPS | 00000100000000000000000000000000000 |                           001010
+                S_IV_XOR | 00000000010000000000000000000000000 |                           001011
+              S_PDI_AHDR | 00000000000010000000000000000000000 |                           001100
+               S_AD_WORD | 00000000000001000000000000000000000 |                           001101
+              S_AD_FRAME | 00000000000000100000000000000000000 |                           001110
+              S_AD_STEPS | 00000000000000000010000000000000000 |                           001111
+                S_AD_XOR | 00000000000000000100000000000000000 |                           010000
+              S_PDI_PHDR | 00000000000100000000000000000000000 |                           010001
+              S_DO_PTHDR | 00000000000000000000000000010000000 |                           100011
+               S_PT_WORD | 00000000000000000000000001000000000 |                           010010
+              S_PT_FRAME | 00000000001000000000000000000000000 |                           010011
+              S_PT_STEPS | 00000000000000001000000000000000000 |                           010100
+                S_PT_XOR | 00000000000000000001000000000000000 |                           010101
+                S_PT_OUT | 00000000000000000000001000000000000 |                           010110
+              S_F1_FRAME | 00000000000000000000000000100000000 |                           010111
+              S_F1_STEPS | 00000000000000000000000010000000000 |                           011000
+                S_F1_CAP | 00000000000000000000100000000000000 |                           011001
+              S_F2_FRAME | 00000000000000000000000100000000000 |                           011010
+              S_F2_STEPS | 00000000000000000000000000000100000 |                           011011
+                S_F2_CAP | 00000000000000000000000000001000000 |                           011100
+              S_PDI_THDR | 01000000000000000000000000000000000 |                           011101
+              S_TAG_WORD | 00100000000000000000000000000000000 |                           011110
+             S_DO_TAGHDR | 10000000000000000000000000000000000 |                           100100
+            S_OUT_TAG_LO | 00010000000000000000000000000000000 |                           011111
+            S_OUT_TAG_HI | 00000000000000010000000000000000000 |                           100000
+            S_OUT_STATUS | 00000000000000000000010000000000000 |                           100010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'fsm_reg' using encoding 'one-hot' in module 'tinyjambu_lwc'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:31 ; elapsed = 00:00:31 . Memory (MB): peak = 2839.867 ; gain = 984.859 ; free physical = 7374 ; free virtual = 25121
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   64 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 7     
+	   2 Input   20 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 4     
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    9 Bit       Adders := 3     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 4     
+	   2 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 10    
+	   5 Input     32 Bit         XORs := 1     
+	   2 Input     24 Bit         XORs := 1     
+	   2 Input     16 Bit         XORs := 142   
+	   2 Input      8 Bit         XORs := 6     
++---Registers : 
+	             8192 Bit    Registers := 1     
+	               80 Bit    Registers := 2     
+	               64 Bit    Registers := 2     
+	               32 Bit    Registers := 279   
+	               16 Bit    Registers := 4     
+	               10 Bit    Registers := 2     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 4     
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 12    
++---Muxes : 
+	   4 Input 8192 Bit        Muxes := 2     
+	   2 Input 8192 Bit        Muxes := 3     
+	   2 Input   80 Bit        Muxes := 5     
+	   4 Input   80 Bit        Muxes := 2     
+	   2 Input   64 Bit        Muxes := 20    
+	   6 Input   64 Bit        Muxes := 3     
+	   4 Input   64 Bit        Muxes := 2     
+	  34 Input   35 Bit        Muxes := 1     
+	   2 Input   35 Bit        Muxes := 8     
+	   4 Input   32 Bit        Muxes := 10    
+	   2 Input   32 Bit        Muxes := 27    
+	   3 Input   32 Bit        Muxes := 1     
+	   6 Input   32 Bit        Muxes := 3     
+	  34 Input   32 Bit        Muxes := 10    
+	   7 Input   32 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 1     
+	   4 Input   16 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 131   
+	  34 Input   16 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 2     
+	  34 Input   10 Bit        Muxes := 1     
+	   4 Input    9 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 9     
+	   6 Input    8 Bit        Muxes := 1     
+	   3 Input    7 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 4     
+	   3 Input    4 Bit        Muxes := 4     
+	   2 Input    4 Bit        Muxes := 6     
+	   2 Input    3 Bit        Muxes := 4     
+	   3 Input    3 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 1     
+	  34 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 4     
+	   6 Input    2 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 1     
+	  34 Input    2 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 34    
+	   2 Input    1 Bit        Muxes := 94    
+	   3 Input    1 Bit        Muxes := 1     
+	   6 Input    1 Bit        Muxes := 9     
+	  34 Input    1 Bit        Muxes := 21    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3886] merging instance 'count_reg[9]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[10]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[11]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[12]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[13]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[14]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[15]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[16]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[17]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[18]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[19]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[20]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[21]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[22]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[23]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[24]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[25]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[26]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[27]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[28]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[29]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3886] merging instance 'count_reg[30]' (FDRE) to 'count_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\count_reg[31] )
+INFO: [Synth 8-3886] merging instance 'error_reg[3]' (FDRE) to 'error_reg[4]'
+INFO: [Synth 8-3886] merging instance 'error_reg[4]' (FDRE) to 'error_reg[5]'
+INFO: [Synth 8-3886] merging instance 'error_reg[5]' (FDRE) to 'error_reg[6]'
+INFO: [Synth 8-3886] merging instance 'error_reg[6]' (FDRE) to 'error_reg[7]'
+INFO: [Synth 8-3886] merging instance 'error_reg[7]' (FDRE) to 'error_reg[8]'
+INFO: [Synth 8-3886] merging instance 'error_reg[8]' (FDRE) to 'error_reg[9]'
+INFO: [Synth 8-3886] merging instance 'error_reg[9]' (FDRE) to 'error_reg[10]'
+INFO: [Synth 8-3886] merging instance 'error_reg[10]' (FDRE) to 'error_reg[11]'
+INFO: [Synth 8-3886] merging instance 'error_reg[11]' (FDRE) to 'error_reg[12]'
+INFO: [Synth 8-3886] merging instance 'error_reg[12]' (FDRE) to 'error_reg[13]'
+INFO: [Synth 8-3886] merging instance 'error_reg[13]' (FDRE) to 'error_reg[14]'
+INFO: [Synth 8-3886] merging instance 'error_reg[14]' (FDRE) to 'error_reg[15]'
+INFO: [Synth 8-3886] merging instance 'error_reg[15]' (FDRE) to 'error_reg[16]'
+INFO: [Synth 8-3886] merging instance 'error_reg[16]' (FDRE) to 'error_reg[17]'
+INFO: [Synth 8-3886] merging instance 'error_reg[17]' (FDRE) to 'error_reg[18]'
+INFO: [Synth 8-3886] merging instance 'error_reg[18]' (FDRE) to 'error_reg[19]'
+INFO: [Synth 8-3886] merging instance 'error_reg[19]' (FDRE) to 'error_reg[20]'
+INFO: [Synth 8-3886] merging instance 'error_reg[20]' (FDRE) to 'error_reg[21]'
+INFO: [Synth 8-3886] merging instance 'error_reg[21]' (FDRE) to 'error_reg[22]'
+INFO: [Synth 8-3886] merging instance 'error_reg[22]' (FDRE) to 'error_reg[23]'
+INFO: [Synth 8-3886] merging instance 'error_reg[23]' (FDRE) to 'error_reg[24]'
+INFO: [Synth 8-3886] merging instance 'error_reg[24]' (FDRE) to 'error_reg[25]'
+INFO: [Synth 8-3886] merging instance 'error_reg[25]' (FDRE) to 'error_reg[26]'
+INFO: [Synth 8-3886] merging instance 'error_reg[26]' (FDRE) to 'error_reg[27]'
+INFO: [Synth 8-3886] merging instance 'error_reg[27]' (FDRE) to 'error_reg[28]'
+INFO: [Synth 8-3886] merging instance 'error_reg[28]' (FDRE) to 'error_reg[29]'
+INFO: [Synth 8-3886] merging instance 'error_reg[29]' (FDRE) to 'error_reg[30]'
+INFO: [Synth 8-3886] merging instance 'error_reg[30]' (FDRE) to 'error_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\error_reg[31] )
+INFO: [Synth 8-4471] merging register 'ri_reg[3:0]' into 'ri_reg[3:0]' [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/rtl/control.v:45]
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (controller/sender/\shift_reg[9] )
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[25]' (FDRE) to 'controller/seq_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[26]' (FDRE) to 'controller/seq_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[27]' (FDRE) to 'controller/seq_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[28]' (FDRE) to 'controller/seq_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[29]' (FDRE) to 'controller/seq_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[30]' (FDRE) to 'controller/seq_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[31]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[17]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[18]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[19]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[20]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[21]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[22]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[23]' (FDRE) to 'controller/seq_reg[24]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[10]' (FDRE) to 'controller/reply_reg[11]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[11]' (FDRE) to 'controller/reply_reg[12]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[12]' (FDRE) to 'controller/reply_reg[13]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[13]' (FDRE) to 'controller/reply_reg[14]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[14]' (FDRE) to 'controller/reply_reg[15]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[15]' (FDRE) to 'controller/reply_reg[2]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[3]' (FDRE) to 'controller/reply_reg[1]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[1]' (FDRE) to 'controller/reply_reg[4]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[2]' (FDRE) to 'controller/reply_reg[5]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[4]' (FDRE) to 'controller/reply_reg[6]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[5]' (FDRE) to 'controller/reply_reg[7]'
+INFO: [Synth 8-3886] merging instance 'controller/reply_reg[7]' (FDRE) to 'controller/reply_reg[0]'
+INFO: [Synth 8-3886] merging instance 'controller/seq_reg[24]' (FDRE) to 'controller/seq_reg[16]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (controller/\seq_reg[16] )
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[20]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[21]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[22]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[23]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[24]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[25]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[26]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[27]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[28]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[29]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3886] merging instance 'controller/age_reg[30]' (FDRE) to 'controller/age_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (controller/\age_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (controller/\reply_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (controller/\state_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (core/\FSM_onehot_fsm_reg[2] )
+WARNING: [Synth 8-3332] Sequential element (FSM_onehot_fsm_reg[2]) is unused and will be removed from module tinyjambu_lwc.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:20 ; elapsed = 00:01:38 . Memory (MB): peak = 2867.801 ; gain = 1012.793 ; free physical = 3582 ; free virtual = 21221
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:29 ; elapsed = 00:01:52 . Memory (MB): peak = 2867.801 ; gain = 1012.793 ; free physical = 2681 ; free virtual = 20344
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:11 ; elapsed = 00:02:35 . Memory (MB): peak = 3167.738 ; gain = 1312.730 ; free physical = 1815 ; free virtual = 19497
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:18 ; elapsed = 00:02:52 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 464 ; free virtual = 17870
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:27 ; elapsed = 00:03:01 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 594 ; free virtual = 18051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:27 ; elapsed = 00:03:01 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 594 ; free virtual = 18051
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:31 ; elapsed = 00:03:05 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 629 ; free virtual = 18086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:31 ; elapsed = 00:03:05 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 629 ; free virtual = 18085
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:32 ; elapsed = 00:03:06 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 614 ; free virtual = 18071
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:32 ; elapsed = 00:03:07 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 617 ; free virtual = 18073
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |BUFG        |     2|
+|2     |CARRY4      |   128|
+|3     |LUT1        |   123|
+|4     |LUT2        |   549|
+|5     |LUT3        |   198|
+|6     |LUT4        |  8698|
+|7     |LUT5        |  8779|
+|8     |LUT6        |  8027|
+|9     |MMCME2_BASE |     1|
+|10    |MUXF7       |  3197|
+|11    |MUXF8       |  1338|
+|12    |ODDR        |     1|
+|13    |FDPE        |     3|
+|14    |FDRE        | 17816|
+|15    |FDSE        |    12|
+|16    |IBUF        |     3|
+|17    |OBUF        |     3|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:32 ; elapsed = 00:03:07 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 617 ; free virtual = 18074
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:25 ; elapsed = 00:02:59 . Memory (MB): peak = 3179.664 ; gain = 1046.211 ; free physical = 7754 ; free virtual = 25211
+Synthesis Optimization Complete : Time (s): cpu = 00:02:35 ; elapsed = 00:03:07 . Memory (MB): peak = 3179.664 ; gain = 1324.656 ; free physical = 7769 ; free virtual = 25211
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.3 ; elapsed = 00:00:00.3 . Memory (MB): peak = 3179.664 ; gain = 0.000 ; free physical = 7782 ; free virtual = 25223
+INFO: [Netlist 29-17] Analyzing 4665 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc]
+INFO: [Timing 38-35] Done setting XDC timing constraints. [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc:16]
+INFO: [Timing 38-2] Deriving generated clocks [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc:16]
+get_clocks: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 3633.703 ; gain = 441.953 ; free physical = 7487 ; free virtual = 24929
+Finished Parsing XDC File [/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/tinyjambu/constraints.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3633.703 ; gain = 0.000 ; free physical = 7475 ; free virtual = 24916
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instance 
+
+Synth Design complete | Checksum: 1471d16f
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+146 Infos, 14 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:54 ; elapsed = 00:03:25 . Memory (MB): peak = 3633.738 ; gain = 1937.910 ; free physical = 7474 ; free virtual = 24916
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 9702.684; main = 2913.428; forked = 7658.882
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 16064.938; main = 3633.707; forked = 12889.191
+# opt_design
+Command: opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 4 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.61 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7467 ; free virtual = 24909
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.78 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7470 ; free virtual = 24912
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7502 ; free virtual = 24944
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7502 ; free virtual = 24944
+Phase 1 Initialization | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7502 ; free virtual = 24944
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Detect if minReqCache needed
+Phase 2.1 Detect if minReqCache needed | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.07 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7502 ; free virtual = 24944
+
+Phase 2.2 Timer Update
+Phase 2.2 Timer Update | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.7 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7486 ; free virtual = 24928
+
+Phase 2.3 Timing Data Collection
+Phase 2.3 Timing Data Collection | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.72 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7486 ; free virtual = 24928
+Phase 2 Timer Update And Timing Data Collection | Checksum: 26c70b9d7
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.73 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7486 ; free virtual = 24928
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-1566] Pulled 1 inverters resulting in an inversion of 2 pins
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 1 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 21453129a
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7477 ; free virtual = 24919
+Retarget | Checksum: 21453129a
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 1 cells
+INFO: [Opt 31-1021] In phase Retarget, 1 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 1ecdb6b02
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7465 ; free virtual = 24907
+Constant propagation | Checksum: 1ecdb6b02
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7465 ; free virtual = 24907
+Phase 5 Sweep | Checksum: 2687faf4b
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3633.738 ; gain = 0.000 ; free physical = 7471 ; free virtual = 24913
+Sweep | Checksum: 2687faf4b
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 2687faf4b
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7470 ; free virtual = 24912
+BUFG optimization | Checksum: 2687faf4b
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 2687faf4b
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7470 ; free virtual = 24912
+Shift Register Optimization | Checksum: 2687faf4b
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 2687faf4b
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7470 ; free virtual = 24912
+Post Processing Netlist | Checksum: 2687faf4b
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 27fd9dca2
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7470 ; free virtual = 24912
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.09 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7470 ; free virtual = 24912
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 27fd9dca2
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7470 ; free virtual = 24912
+Phase 9 Finalization | Checksum: 27fd9dca2
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7470 ; free virtual = 24912
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               1  |                                              1  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 27fd9dca2
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:03 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7470 ; free virtual = 24912
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 27fd9dca2
+
+Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7466 ; free virtual = 24908
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 27fd9dca2
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7466 ; free virtual = 24908
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7466 ; free virtual = 24908
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+22 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 3665.719 ; gain = 31.980 ; free physical = 7466 ; free virtual = 24908
+# place_design
+Command: place_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 4 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 4 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7484 ; free virtual = 24926
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 23d56b2bb
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7484 ; free virtual = 24926
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7484 ; free virtual = 24926
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 213cf6a62
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3665.719 ; gain = 0.000 ; free physical = 7512 ; free virtual = 24954
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 29d512d22
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:08 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7512 ; free virtual = 24954
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 29d512d22
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:08 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7512 ; free virtual = 24954
+Phase 1 Placer Initialization | Checksum: 29d512d22
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:08 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7511 ; free virtual = 24953
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: 2aef9ee5f
+
+Time (s): cpu = 00:00:21 ; elapsed = 00:00:10 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7474 ; free virtual = 24916
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 278cc6992
+
+Time (s): cpu = 00:00:26 ; elapsed = 00:00:12 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7479 ; free virtual = 24921
+
+Phase 2.3 Post-Processing in Floorplanning
+Phase 2.3 Post-Processing in Floorplanning | Checksum: 278cc6992
+
+Time (s): cpu = 00:00:27 ; elapsed = 00:00:12 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7478 ; free virtual = 24920
+
+Phase 2.4 Global Place Phase1
+Phase 2.4 Global Place Phase1 | Checksum: 23cbd2080
+
+Time (s): cpu = 00:00:44 ; elapsed = 00:00:20 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7474 ; free virtual = 24916
+
+Phase 2.5 Global Place Phase2
+
+Phase 2.5.1 UpdateTiming Before Physical Synthesis
+Phase 2.5.1 UpdateTiming Before Physical Synthesis | Checksum: 23cbd2080
+
+Time (s): cpu = 00:00:50 ; elapsed = 00:00:22 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7506 ; free virtual = 24948
+
+Phase 2.5.2 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 0 LUTNM shape to break, 374 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 0, two critical 0, total 0, new lutff created 0
+INFO: [Physopt 32-1138] End 1 Pass. Optimized 175 nets or LUTs. Breaked 0 LUT, combined 175 existing LUTs and moved 0 existing LUT
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-670] No setup violation found.  DSP Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register to Pipeline Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  Shift Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  BRAM Register Optimization was not performed.
+INFO: [Physopt 32-670] No setup violation found.  URAM Register Optimization was not performed.
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7481 ; free virtual = 24923
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            0  |            175  |                   175  |           0  |           1  |  00:00:01  |
+|  Retime                                           |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           0  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            0  |            175  |                   175  |           0  |           4  |  00:00:01  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.5.2 Physical Synthesis In Placer | Checksum: 28f87976f
+
+Time (s): cpu = 00:00:57 ; elapsed = 00:00:25 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7482 ; free virtual = 24924
+Phase 2.5 Global Place Phase2 | Checksum: 2cc345601
+
+Time (s): cpu = 00:01:04 ; elapsed = 00:00:29 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7473 ; free virtual = 24915
+Phase 2 Global Placement | Checksum: 2cc345601
+
+Time (s): cpu = 00:01:04 ; elapsed = 00:00:29 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7473 ; free virtual = 24915
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 292c2910c
+
+Time (s): cpu = 00:01:10 ; elapsed = 00:00:32 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7482 ; free virtual = 24924
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: 206768f83
+
+Time (s): cpu = 00:01:20 ; elapsed = 00:00:35 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7472 ; free virtual = 24914
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 17e9df859
+
+Time (s): cpu = 00:01:21 ; elapsed = 00:00:36 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7473 ; free virtual = 24915
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: 198730885
+
+Time (s): cpu = 00:01:21 ; elapsed = 00:00:36 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7473 ; free virtual = 24915
+
+Phase 3.5 Small Shape Detail Placement
+Phase 3.5 Small Shape Detail Placement | Checksum: 21cd9ffad
+
+Time (s): cpu = 00:01:38 ; elapsed = 00:00:51 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7495 ; free virtual = 24937
+
+Phase 3.6 Re-assign LUT pins
+Phase 3.6 Re-assign LUT pins | Checksum: 1c9e8d9bb
+
+Time (s): cpu = 00:01:40 ; elapsed = 00:00:53 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7540 ; free virtual = 24982
+
+Phase 3.7 Pipeline Register Optimization
+Phase 3.7 Pipeline Register Optimization | Checksum: 17095ea07
+
+Time (s): cpu = 00:01:40 ; elapsed = 00:00:53 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7540 ; free virtual = 24982
+Phase 3 Detail Placement | Checksum: 17095ea07
+
+Time (s): cpu = 00:01:40 ; elapsed = 00:00:53 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7540 ; free virtual = 24982
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 167ba44e9
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 4 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=41.950 | TNS=0.000 |
+Phase 1 Physical Synthesis Initialization | Checksum: e4575257
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.46 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7507 ; free virtual = 24950
+INFO: [Place 46-33] Processed net reset_sync[2], BUFG insertion was skipped due to placement/routing conflicts.
+INFO: [Place 46-56] BUFG insertion identified 1 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 1, Skipped due to Timing Degradation: 0, Skipped due to netlist editing failed: 0.
+Ending Physical Synthesis Task | Checksum: 11d7a7dea
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7506 ; free virtual = 24949
+Phase 4.1.1.1 BUFG Insertion | Checksum: 167ba44e9
+
+Time (s): cpu = 00:01:57 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7506 ; free virtual = 24949
+
+Phase 4.1.1.2 Post Placement Timing Optimization
+INFO: [Place 30-746] Post Placement Timing Summary WNS=41.950. For the most accurate timing information please run report_timing.
+Phase 4.1.1.2 Post Placement Timing Optimization | Checksum: 1d464538f
+
+Time (s): cpu = 00:01:58 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7506 ; free virtual = 24949
+
+Time (s): cpu = 00:01:58 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7506 ; free virtual = 24949
+Phase 4.1 Post Commit Optimization | Checksum: 1d464538f
+
+Time (s): cpu = 00:01:58 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7490 ; free virtual = 24933
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: 1d464538f
+
+Time (s): cpu = 00:01:58 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7491 ; free virtual = 24934
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                2x2|                2x2|
+|___________|___________________|___________________|
+|      South|                1x1|                1x1|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                2x2|                4x4|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: 1d464538f
+
+Time (s): cpu = 00:01:58 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7491 ; free virtual = 24934
+Phase 4.3 Placer Reporting | Checksum: 1d464538f
+
+Time (s): cpu = 00:01:59 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7485 ; free virtual = 24928
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7485 ; free virtual = 24928
+
+Time (s): cpu = 00:01:59 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7485 ; free virtual = 24928
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 256000264
+
+Time (s): cpu = 00:01:59 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7486 ; free virtual = 24929
+Ending Placer Task | Checksum: 15c9302d8
+
+Time (s): cpu = 00:01:59 ; elapsed = 00:01:01 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7486 ; free virtual = 24929
+27 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:02:03 ; elapsed = 00:01:03 . Memory (MB): peak = 3668.730 ; gain = 3.012 ; free physical = 7486 ; free virtual = 24929
+# phys_opt_design
+Command: phys_opt_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+
+Starting Initial Update Timing Task
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:04 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7526 ; free virtual = 24969
+INFO: [Vivado_Tcl 4-2279] Estimated Timing Summary | WNS= 41.950 | TNS= 0.000 | 
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. All physical synthesis setup optimizations will be skipped.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+5 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+# route_design
+Command: route_design
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+
+
+Starting Routing Task
+INFO: [Route 35-254] Multithreading enabled for route_design using a maximum of 4 CPUs
+
+Phase 1 Build RT Design
+Checksum: PlaceDB: 1413bce3 ConstDB: 0 ShapeSum: 96ace65f RouteDB: b1d25f96
+Post Restoration Checksum: NetGraph: c48468af | NumContArr: 6ad54307 | Constraints: c2a8fa9d | Timing: c2a8fa9d
+Phase 1 Build RT Design | Checksum: 2b4aba0f0
+
+Time (s): cpu = 00:00:42 ; elapsed = 00:00:30 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7343 ; free virtual = 24757
+
+Phase 2 Router Initialization
+
+Phase 2.1 Fix Topology Constraints
+Phase 2.1 Fix Topology Constraints | Checksum: 2b4aba0f0
+
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:30 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7350 ; free virtual = 24764
+
+Phase 2.2 Pre Route Cleanup
+Phase 2.2 Pre Route Cleanup | Checksum: 2b4aba0f0
+
+Time (s): cpu = 00:00:43 ; elapsed = 00:00:30 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7350 ; free virtual = 24764
+ Number of Nodes with overlaps = 0
+
+Phase 2.3 Update Timing
+Phase 2.3 Update Timing | Checksum: 25f49d178
+
+Time (s): cpu = 00:01:00 ; elapsed = 00:00:37 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7379 ; free virtual = 24791
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=42.338 | TNS=0.000  | WHS=-0.133 | THS=-353.476|
+
+
+Phase 2.4 Soft Constraint Pins - Fast Budgeting
+Phase 2.4 Soft Constraint Pins - Fast Budgeting | Checksum: 2650c50db
+
+Time (s): cpu = 00:01:06 ; elapsed = 00:00:39 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7394 ; free virtual = 24807
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 0 %
+  Global Horizontal Routing Utilization  = 0 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 30951
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 30951
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 2 Router Initialization | Checksum: 18e918fbf
+
+Time (s): cpu = 00:01:07 ; elapsed = 00:00:40 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7425 ; free virtual = 24840
+
+Phase 3 Global Routing
+Phase 3 Global Routing | Checksum: 18e918fbf
+
+Time (s): cpu = 00:01:07 ; elapsed = 00:00:40 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7425 ; free virtual = 24840
+
+Phase 4 Initial Routing
+
+Phase 4.1 Initial Net Routing Pass
+Phase 4.1 Initial Net Routing Pass | Checksum: 128044617
+
+Time (s): cpu = 00:01:26 ; elapsed = 00:00:47 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7390 ; free virtual = 24816
+Phase 4 Initial Routing | Checksum: 128044617
+
+Time (s): cpu = 00:01:26 ; elapsed = 00:00:47 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7390 ; free virtual = 24816
+
+Phase 5 Rip-up And Reroute
+
+Phase 5.1 Global Iteration 0
+ Number of Nodes with overlaps = 4255
+ Number of Nodes with overlaps = 37
+ Number of Nodes with overlaps = 2
+ Number of Nodes with overlaps = 0
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=42.338 | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 5.1 Global Iteration 0 | Checksum: 25078cb2c
+
+Time (s): cpu = 00:01:57 ; elapsed = 00:01:05 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7378 ; free virtual = 24834
+Phase 5 Rip-up And Reroute | Checksum: 25078cb2c
+
+Time (s): cpu = 00:01:57 ; elapsed = 00:01:05 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7378 ; free virtual = 24834
+
+Phase 6 Delay and Skew Optimization
+
+Phase 6.1 Delay CleanUp
+
+Phase 6.1.1 Update Timing
+Phase 6.1.1 Update Timing | Checksum: 25078cb2c
+
+Time (s): cpu = 00:02:00 ; elapsed = 00:01:06 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7424 ; free virtual = 24887
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=42.338 | TNS=0.000  | WHS=N/A    | THS=N/A    |
+
+Phase 6.1 Delay CleanUp | Checksum: 25078cb2c
+
+Time (s): cpu = 00:02:00 ; elapsed = 00:01:06 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7425 ; free virtual = 24888
+
+Phase 6.2 Clock Skew Optimization
+Phase 6.2 Clock Skew Optimization | Checksum: 25078cb2c
+
+Time (s): cpu = 00:02:00 ; elapsed = 00:01:06 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7425 ; free virtual = 24888
+Phase 6 Delay and Skew Optimization | Checksum: 25078cb2c
+
+Time (s): cpu = 00:02:00 ; elapsed = 00:01:06 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7425 ; free virtual = 24888
+
+Phase 7 Post Hold Fix
+
+Phase 7.1 Hold Fix Iter
+INFO: [Route 35-416] Intermediate Timing Summary | WNS=42.338 | TNS=0.000  | WHS=0.048  | THS=0.000  |
+
+Phase 7.1 Hold Fix Iter | Checksum: 2e9cd5e01
+
+Time (s): cpu = 00:02:04 ; elapsed = 00:01:07 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7400 ; free virtual = 24864
+Phase 7 Post Hold Fix | Checksum: 2e9cd5e01
+
+Time (s): cpu = 00:02:04 ; elapsed = 00:01:07 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7400 ; free virtual = 24864
+
+Phase 8 Route finalize
+
+Router Utilization Summary
+  Global Vertical Routing Utilization    = 11.1504 %
+  Global Horizontal Routing Utilization  = 12.0951 %
+  Routable Net Status*
+  *Does not include unroutable nets such as driverless and loadless.
+  Run report_route_status for detailed report.
+  Number of Failed Nets               = 0
+    (Failed Nets is the sum of unrouted and partially routed nets)
+  Number of Unrouted Nets             = 0
+  Number of Partially Routed Nets     = 0
+  Number of Node Overlaps             = 0
+
+Phase 8 Route finalize | Checksum: 2e9cd5e01
+
+Time (s): cpu = 00:02:04 ; elapsed = 00:01:07 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7400 ; free virtual = 24864
+
+Phase 9 Verifying routed nets
+
+ Verification completed successfully
+Phase 9 Verifying routed nets | Checksum: 2e9cd5e01
+
+Time (s): cpu = 00:02:05 ; elapsed = 00:01:07 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7401 ; free virtual = 24864
+
+Phase 10 Depositing Routes
+Phase 10 Depositing Routes | Checksum: 302a948fe
+
+Time (s): cpu = 00:02:09 ; elapsed = 00:01:10 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7338 ; free virtual = 24810
+
+Phase 11 Post Process Routing
+Phase 11 Post Process Routing | Checksum: 302a948fe
+
+Time (s): cpu = 00:02:10 ; elapsed = 00:01:11 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7339 ; free virtual = 24810
+
+Phase 12 Post Router Timing
+INFO: [Route 35-57] Estimated Timing Summary | WNS=42.338 | TNS=0.000  | WHS=0.048  | THS=0.000  |
+
+INFO: [Route 35-327] The final timing numbers are based on the router estimated timing analysis. For a complete and accurate timing signoff, please run report_timing_summary.
+Phase 12 Post Router Timing | Checksum: 302a948fe
+
+Time (s): cpu = 00:02:10 ; elapsed = 00:01:11 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7350 ; free virtual = 24814
+Total Elapsed time in route_design: 70.6 secs
+
+Phase 13 Post-Route Event Processing
+Phase 13 Post-Route Event Processing | Checksum: 20c7d4098
+
+Time (s): cpu = 00:02:10 ; elapsed = 00:01:11 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7351 ; free virtual = 24814
+INFO: [Route 35-16] Router Completed Successfully
+Ending Routing Task | Checksum: 20c7d4098
+
+Time (s): cpu = 00:02:10 ; elapsed = 00:01:11 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7351 ; free virtual = 24814
+
+Routing Is Done.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+10 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+route_design completed successfully
+route_design: Time (s): cpu = 00:02:11 ; elapsed = 00:01:11 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7350 ; free virtual = 24821
+# report_utilization -file utilization.rpt
+# report_utilization -hierarchical -file utilization-hierarchical.rpt
+# report_timing_summary -file timing-summary.rpt
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 4 CPUs
+report_timing_summary: Time (s): cpu = 00:00:18 ; elapsed = 00:00:07 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7362 ; free virtual = 24836
+# report_drc -file drc.rpt
+Command: report_drc -file drc.rpt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/2026.1/data/ip'.
+INFO: [DRC 23-27] Running DRC with 4 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file /tmp/mso24-final-N10000-msg800-20261123/tinyjambu/drc.rpt.
+report_drc completed successfully
+# set regs [filter [all_registers -cells] {NAME =~ core/*}]
+# set q [get_pins -of_objects $regs -filter {REF_PIN_NAME == Q || REF_PIN_NAME == QN}]
+# set d [get_pins -of_objects $regs -filter {REF_PIN_NAME == D}]
+# if {[llength $q] == 0 || [llength $d] == 0} {error "Missing core register data pins"}
+# set paths [get_timing_paths -from $q -to $d -delay_type max -max_paths 1 -nworst 1]
+# if {[llength $paths] != 1} {error "Missing core register path"}
+# set path [lindex $paths 0]
+# report_timing -from $q -to $d -delay_type max -max_paths 1 -file core-register-timing.rpt
+INFO: [Timing 38-78] ReportTimingParams: -from_pins  -to_pins  -max_paths 1 -nworst 1 -delay_type max -sort_by slack.
+# if {[get_property SLACK $path] < 0} {error "Core setup timing failed"}
+# if {[get_property SLACK [get_timing_paths -delay_type max -max_paths 1]] < 0} {error "Global setup timing failed"}
+# if {[get_property SLACK [get_timing_paths -delay_type min -max_paths 1]] < 0} {error "Global hold timing failed"}
+# set ff [llength [get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ FD*}]]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ RAMB36*}'.
+# set ram36 [llength [get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ RAMB36*}]]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ RAMB18*}'.
+# set ram18 [llength [get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ RAMB18*}]]
+WARNING: [Vivado 12-180] No cells matched 'get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ DSP48*}'.
+# set dsp [llength [get_cells -hier -filter {IS_PRIMITIVE && REF_NAME =~ DSP48*}]]
+# set util [report_utilization -return_string]
+# if {![regexp {\|\s*Slice LUTs\s*\|\s*([0-9,]+)} $util match luts]} {error "Cannot extract LUT count"}
+# set luts [string map {, ""} $luts]
+# set f [open metrics.json w]
+# puts $f "\{\"LUT_count\":$luts,\"flip_flop_count\":$ff,\"BRAM_36K_equivalents\":[expr {$ram36 + 0.5*$ram18}],\"DSP_count\":$dsp,\"critical_path_delay_ns\":[get_property DATAPATH_DELAY $path],\"core_setup_slack_ns\":[get_property SLACK $path]\}"
+# close $f
+# write_checkpoint -force routed.dcp
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7410 ; free virtual = 24868
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7410 ; free virtual = 24868
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.61 ; elapsed = 00:00:00.12 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7413 ; free virtual = 24876
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:02 ; elapsed = 00:00:00.42 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7409 ; free virtual = 24883
+Wrote PlaceStorage: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7330 ; free virtual = 24839
+Wrote Netlist Cache: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.05 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7323 ; free virtual = 24835
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7323 ; free virtual = 24835
+Write Physdb Complete: Time (s): cpu = 00:00:05 ; elapsed = 00:00:02 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7323 ; free virtual = 24835
+INFO: [Common 17-1381] The checkpoint '/tmp/mso24-final-N10000-msg800-20261123/tinyjambu/routed.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7273 ; free virtual = 24767
+# write_bitstream -force dataset.bit
+Command: write_bitstream -force dataset.bit
+Attempting to get a license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Implementation' and/or device 'xc7a100t'
+Running DRC as a precondition to command write_bitstream
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 4 threads
+INFO: [Vivado 12-3199] DRC finished with 0 Errors
+INFO: [Vivado 12-3200] Please refer to the DRC report (report_drc) for more information.
+Integrating Hard IP ELF/MEM with the PDI.
+INFO: [Designutils 20-2272] Running write_bitstream with 4 threads.
+Initializing bitstream generation complete. Time (s): cpu = 00:00:00.73 ; elapsed = 00:00:00.74 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7351 ; free virtual = 24859
+Loading data files...
+Loading site data...
+Loading route data...
+Processing options...
+Creating bitmap...
+Creating bitstream...
+Bitstream compression saved 10682560 bits.
+Writing bitstream ./dataset.bit...
+Generate Bitstream complete. Time (s): cpu = 00:00:56 ; elapsed = 00:00:19 . Memory (MB): peak = 3668.730 ; gain = 0.000 ; free physical = 7358 ; free virtual = 24836
+INFO: [Vivado 12-1842] Bitgen Completed Successfully.
+INFO: [Common 17-83] Releasing license: Vivado_Implementation
+8 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_bitstream completed successfully
+write_bitstream: Time (s): cpu = 00:01:03 ; elapsed = 00:00:50 . Memory (MB): peak = 3668.848 ; gain = 0.117 ; free physical = 7314 ; free virtual = 24792
+INFO: [Common 17-206] Exiting Vivado at Tue Nov 24 00:00:54 2026...

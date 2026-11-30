@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "state": "complete",
+  "pid": 1021524,
+  "started_utc": "2026-11-24T10:03:27.478642+00:00",
+  "supervisor_restarts": 0,
+  "policy": "Restart only VISA/network timeouts or connection loss, never user stops or data validation failures",
+  "last_check_utc": "2026-11-24T14:03:27.490915+00:00",
+  "accepted_total": 218576,
+  "algorithm": "romulus",
+  "mode": "dec",
+  "acquisition_pid": 1021091,
+  "updated_utc": "2026-11-24T14:33:27.492767+00:00"
+}

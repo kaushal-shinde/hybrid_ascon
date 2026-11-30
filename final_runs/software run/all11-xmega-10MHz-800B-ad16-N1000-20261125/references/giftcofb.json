@@ -1,0 +1,27 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb/encrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb/gift128.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb.so"
+  ],
+  "library_sha256": "145ff9621c64f8fad51fc67d177e09d0e53cd2d4a95ce8e207ccc87d1f3a72f6",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb/api.h": "85412554a6a1e937b2908a29f4ff21dc293b98fcd537d5279706fbe28a02756d",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb/gift128.c": "295942ff154afd4cac777061ea58fa76c471556ad4312452da4a888f66090785",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb/encrypt.c": "dd1ea9165349add88a327b4793dd72476ba8c4375b310a70608f366a46736a1f",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/giftcofb/gift128.h": "a909e6e496ff420ecb127f660edfa4d11fd9504c5c716b2b9079094b85bc533d"
+  }
+}

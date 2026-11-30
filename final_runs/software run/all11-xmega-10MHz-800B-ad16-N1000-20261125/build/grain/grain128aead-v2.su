@@ -1,0 +1,13 @@
+grain128aead-v2.c:93:6:init_data	19	static
+grain128aead-v2.c:102:15:next_lfsr_fb	5	static
+grain128aead-v2.c:108:15:next_nfsr_fb	3	static
+grain128aead-v2.c:117:15:next_h	3	static
+grain128aead-v2.c:134:15:shift	3	static
+grain128aead-v2.c:145:6:auth_shift	3	static
+grain128aead-v2.c:153:6:accumulate	3	static
+grain128aead-v2.c:160:15:next_z	19	static
+grain128aead-v2.c:25:6:init_grain	241	static
+grain128aead-v2.c:223:15:swapsb	3	static
+grain128aead-v2.c:193:5:encode_der	24	static
+grain128aead-v2.c:234:5:crypto_aead_encrypt	508	static
+grain128aead-v2.c:353:5:crypto_aead_decrypt	494	static

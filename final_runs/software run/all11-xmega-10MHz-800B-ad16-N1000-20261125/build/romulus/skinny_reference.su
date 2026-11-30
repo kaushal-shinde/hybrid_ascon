@@ -1,0 +1,7 @@
+skinny_reference.c:76:6:AddKey	68	static
+skinny_reference.c:129:6:AddConstants	3	static
+skinny_reference.c:137:6:SubCell8	3	static
+skinny_reference.c:148:6:ShiftRows	3	static
+skinny_reference.c:176:6:MixColumn	3	static
+skinny_reference.c:195:6:enc	73	static
+skinny_reference.c:243:6:skinny_128_384_plus_enc	3	static

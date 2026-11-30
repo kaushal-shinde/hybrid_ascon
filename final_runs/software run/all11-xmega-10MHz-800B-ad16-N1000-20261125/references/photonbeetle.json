@@ -1,0 +1,29 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/encrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/photon.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle.so"
+  ],
+  "library_sha256": "e414d65fc995e962d1963063813b86003ea966984ff5c2994c329454da0c7804",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/Makefile": "d4906b190d00b7e86fedb978ec6a4f4ee7c955c913c3da297761abb482685787",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/photon.c": "f0df4df79f44fcf021cb8c5740bc82f63a4e76fe0956748d8fae082ae1808cea",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/photon.h": "7e7238363742f71c4f1c8da1fe3d0deab4cebab38780d0057adb8fb708b1e9cb",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/api.h": "70529d34982bb95aeaeb9e0abcfe73ad5efb3a0b4bd8bd85d9611ff0579090d4",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/encrypt.c": "3d0629c7d5a47791b7de3be5043ecfd5f74488090176ccc84c4528edccc565d5",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/photonbeetle/beetle.h": "a2f9169e5dabc33256220e08c4fad57fae711404e2c078eb4386222439b9707a"
+  }
+}

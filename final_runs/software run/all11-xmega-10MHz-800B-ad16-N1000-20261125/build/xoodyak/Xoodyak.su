@@ -1,0 +1,11 @@
+Cyclist.inc:56:13:Xoodyak_Up	9	static
+Cyclist.inc:47:13:Xoodyak_Down	8	static
+Cyclist.inc:86:13:Xoodyak_AbsorbAny	14	static
+Cyclist.inc:123:13:Xoodyak_SqueezeAny	11	static
+Cyclist.inc:168:6:Xoodyak_Initialize	65	static
+Cyclist.inc:185:6:Xoodyak_Absorb	4	static
+Cyclist.inc:190:6:Xoodyak_Encrypt	41	static
+Cyclist.inc:196:6:Xoodyak_Decrypt	15	static
+Cyclist.inc:202:6:Xoodyak_Squeeze	3	static
+Cyclist.inc:207:6:Xoodyak_SqueezeKey	3	static
+Cyclist.inc:213:6:Xoodyak_Ratchet	24	static

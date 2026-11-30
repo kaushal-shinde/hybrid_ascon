@@ -1,0 +1,68 @@
+{
+  "ascon": {
+    "state": "built",
+    "flash_bytes": 12240,
+    "static_ram_bytes": 2506,
+    "firmware_sha256": "14158ca0b47f6491afc04791a60a84e2eafa2904504a87dbf5f12dbaffedcb6d"
+  },
+  "sipcon64": {
+    "state": "built",
+    "flash_bytes": 8162,
+    "static_ram_bytes": 2518,
+    "firmware_sha256": "169cfb28a7fe9729ef3e18539b99249f161d147a1f455c4ae82c5b362a86af55"
+  },
+  "tinyjambu": {
+    "state": "built",
+    "flash_bytes": 5350,
+    "static_ram_bytes": 2506,
+    "firmware_sha256": "35fefe760c15eecf57613f2930f6ea6d471c03428821b384521fa81db8ad5521"
+  },
+  "xoodyak": {
+    "state": "built",
+    "flash_bytes": 6096,
+    "static_ram_bytes": 2554,
+    "firmware_sha256": "7350bc6982d999f17271140e88799970635b475f4dbd0bf1c158da248c4d13bc"
+  },
+  "giftcofb": {
+    "state": "built",
+    "flash_bytes": 5504,
+    "static_ram_bytes": 2546,
+    "firmware_sha256": "26d8e8d9df67cfc7e4884b1d8b1d34d978bacf386e0050fc365111188fe682dd"
+  },
+  "grain": {
+    "state": "built",
+    "flash_bytes": 14492,
+    "static_ram_bytes": 2515,
+    "firmware_sha256": "b5487719553e155196b6577a626ee0780a10522f605f8c51c4f407a6e1bf2f2a"
+  },
+  "sparkle": {
+    "state": "built",
+    "flash_bytes": 10680,
+    "static_ram_bytes": 2610,
+    "firmware_sha256": "c15a708687ff384d5466e250464c3dcd151539a1745d65d7da1496217113de22"
+  },
+  "elephant": {
+    "state": "built",
+    "flash_bytes": 11390,
+    "static_ram_bytes": 3030,
+    "firmware_sha256": "001c8eb3e95696c9ae13f50d9262cd68f6a451bc931f2234dadc44a63224b12c"
+  },
+  "isap": {
+    "state": "built",
+    "flash_bytes": 9194,
+    "static_ram_bytes": 2530,
+    "firmware_sha256": "b171bd6e7a6a56f1a3d339b0b076a5186485c272bc1a20203f77cab14794ca36"
+  },
+  "photonbeetle": {
+    "state": "built",
+    "flash_bytes": 7774,
+    "static_ram_bytes": 2724,
+    "firmware_sha256": "6cda959178ac2ff7e4feb1f713207d4580546ec2940f856ac4667458f21fc9f4"
+  },
+  "romulus": {
+    "state": "built",
+    "flash_bytes": 7630,
+    "static_ram_bytes": 2840,
+    "firmware_sha256": "8b02a7acd5ca52da334ac5e3c6e49b63a51adea54da9cbcd61ba6b4121f548fa"
+  }
+}

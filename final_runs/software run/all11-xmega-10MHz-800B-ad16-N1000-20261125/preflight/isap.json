@@ -1,0 +1,17 @@
+{
+  "enc": {
+    "timer": 12843918,
+    "length": 816,
+    "hash": 545742561,
+    "stack": 471
+  },
+  "dec": {
+    "timer": 12844354,
+    "length": 800,
+    "hash": 3279642213,
+    "stack": 480
+  },
+  "state": "passed",
+  "utc": "2026-11-27T01:37:15.735660+00:00",
+  "firmware_sha256": "b171bd6e7a6a56f1a3d339b0b076a5186485c272bc1a20203f77cab14794ca36"
+}

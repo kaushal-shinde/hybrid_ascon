@@ -1,0 +1,10 @@
+{
+  "algorithm": "sipcon64",
+  "state": "ready",
+  "started_utc": "2026-11-23T18:14:58.887092+00:00",
+  "pid": 744142,
+  "source_sha256": "bf9cca869cfa98163e09a78b6d1b2f66ccb78bcc6b2f36ba0f116f1c6d87d44f",
+  "bitstream_sha256": "9464f03eb8772295963d14bf3ad122c3ddac6fc2d229448d317f057aed6b1a8a",
+  "build_seconds": 526.6771554730076,
+  "completed_utc": "2026-11-23T18:23:45.566205+00:00"
+}

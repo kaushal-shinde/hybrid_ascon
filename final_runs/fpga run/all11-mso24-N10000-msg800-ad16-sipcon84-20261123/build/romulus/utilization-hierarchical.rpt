@@ -1,0 +1,36 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Nov 24 01:15:29 2026
+| Host         : nesec-OptiPlex-7040 running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_utilization -hierarchical -file utilization-hierarchical.rpt
+| Design       : dataset_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|     Instance     |         Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| dataset_top      |                 (top) |      23033 |      23033 |       0 |    0 | 18716 |      0 |      8 |          0 |
+|   (dataset_top)  |                 (top) |          4 |          4 |       0 |    0 |     3 |      0 |      0 |          0 |
+|   adapter        |           lwc_adapter |      15471 |      15471 |       0 |    0 |  8392 |      0 |      0 |          0 |
+|   capture_window | initialization_window |         75 |         75 |       0 |    0 |    66 |      0 |      0 |          0 |
+|   controller     |               control |       6045 |       6045 |       0 |    0 |  8832 |      0 |      0 |          0 |
+|     (controller) |               control |       5904 |       5904 |       0 |    0 |  8763 |      0 |      0 |          0 |
+|     receiver     |               uart_rx |         98 |         98 |       0 |    0 |    39 |      0 |      0 |          0 |
+|   core           |         romulus_n_lwc |       1448 |       1448 |       0 |    0 |  1423 |      0 |      8 |          0 |
++------------------+-----------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

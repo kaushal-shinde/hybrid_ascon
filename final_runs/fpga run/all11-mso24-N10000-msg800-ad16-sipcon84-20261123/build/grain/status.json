@@ -1,0 +1,10 @@
+{
+  "algorithm": "grain",
+  "state": "ready",
+  "started_utc": "2026-11-23T18:53:05.550480+00:00",
+  "pid": 744142,
+  "source_sha256": "2ae38e6dc2c4852371fb76bde658ff5afaa7d96677bfbdba9c2897a6e9fb9415",
+  "bitstream_sha256": "5e08fa066f88ffb62be25bab971722c6c019d6900944d99e321f4dee621ffb25",
+  "build_seconds": 532.9640137780225,
+  "completed_utc": "2026-11-23T19:01:58.516260+00:00"
+}

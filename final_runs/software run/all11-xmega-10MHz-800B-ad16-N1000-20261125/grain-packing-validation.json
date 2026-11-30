@@ -1,0 +1,14 @@
+{
+  "state": "passed",
+  "lengths": [
+    0,
+    1,
+    7,
+    8,
+    16,
+    64,
+    800
+  ],
+  "method": "original vs packed ciphertext/tag; packed decrypt original ciphertext",
+  "message_storage": "msg_len+1 bytes instead of 8*msg_len+1"
+}

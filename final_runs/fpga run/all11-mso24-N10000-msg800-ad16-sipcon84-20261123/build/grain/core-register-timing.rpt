@@ -1,0 +1,87 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Tue Nov 24 00:30:55 2026
+| Host         : nesec-OptiPlex-7040 running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_timing -from [get_pins -of_objects [filter [all_registers -cells] {NAME =~ core/*}] -filter {REF_PIN_NAME == Q || REF_PIN_NAME == QN}] -to [get_pins -of_objects [filter [all_registers -cells] {NAME =~ core/*}] -filter {REF_PIN_NAME == D}] -delay_type max -max_paths 1 -file core-register-timing.rpt
+| Design       : dataset_top
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             92.774ns  (required time - arrival time)
+  Source:                 core/nfsr_reg[12]/C
+                            (rising edge-triggered cell FDRE clocked by clock_unbuf  {rise@0.000ns fall@50.000ns period=100.000ns})
+  Destination:            core/outbyte_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by clock_unbuf  {rise@0.000ns fall@50.000ns period=100.000ns})
+  Path Group:             clock_unbuf
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            100.000ns  (clock_unbuf rise@100.000ns - clock_unbuf rise@0.000ns)
+  Data Path Delay:        7.114ns  (logic 1.076ns (15.126%)  route 6.038ns (84.874%))
+  Logic Levels:           5  (LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.038ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    -1.517ns = ( 98.483 - 100.000 ) 
+    Source Clock Delay      (SCD):    -0.919ns
+    Clock Pessimism Removal (CPR):    0.560ns
+  Clock Uncertainty:      0.106ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.200ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clock_unbuf rise edge)
+                                                      0.000     0.000 r  <hidden>
+    E3                                                0.000     0.000 r  clk100mhz
+                         net (fo=0)                   0.000     0.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.233     2.715    clk100mhz_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.070    -4.355 r  clock_manager/CLKOUT0
+                         net (fo=1, routed)           1.719    -2.636    clock_unbuf
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096    -2.540 r  clock_buffer/O
+                         net (fo=18244, routed)       1.621    -0.919    core/clk
+    SLICE_X35Y111        FDRE                                         r  core/nfsr_reg[12]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y111        FDRE (Prop_fdre_C_Q)         0.456    -0.463 r  core/nfsr_reg[12]/Q
+                         net (fo=3, routed)           1.415     0.952    core/p_1_in23_in
+    SLICE_X41Y112        LUT5 (Prop_lut5_I2_O)        0.124     1.076 r  core/nfsr[127]_i_22/O
+                         net (fo=1, routed)           0.416     1.492    core/nfsr[127]_i_22_n_0
+    SLICE_X40Y113        LUT5 (Prop_lut5_I0_O)        0.124     1.616 r  core/nfsr[127]_i_10/O
+                         net (fo=1, routed)           0.982     2.597    core/nfsr[127]_i_10_n_0
+    SLICE_X48Y110        LUT6 (Prop_lut6_I5_O)        0.124     2.721 r  core/nfsr[127]_i_4/O
+                         net (fo=5, routed)           2.043     4.764    core/nfsr[127]_i_4_n_0
+    SLICE_X36Y106        LUT4 (Prop_lut4_I2_O)        0.124     4.888 r  core/outbyte[7]_i_2/O
+                         net (fo=8, routed)           1.182     6.071    core/outbyte[7]
+    SLICE_X32Y104        LUT6 (Prop_lut6_I0_O)        0.124     6.195 r  core/outbyte[6]_i_1/O
+                         net (fo=1, routed)           0.000     6.195    core/outbyte[6]_i_1_n_0
+    SLICE_X32Y104        FDRE                                         r  core/outbyte_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clock_unbuf rise edge)
+                                                    100.000   100.000 r  <hidden>
+    E3                                                0.000   100.000 r  clk100mhz
+                         net (fo=0)                   0.000   100.000    clk100mhz
+    E3                   IBUF (Prop_ibuf_I_O)         1.411   101.411 r  clk100mhz_IBUF_inst/O
+                         net (fo=1, routed)           1.162   102.573    clk100mhz_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                     -7.324    95.249 r  clock_manager/CLKOUT0
+                         net (fo=1, routed)           1.639    96.888    clock_unbuf
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    96.979 r  clock_buffer/O
+                         net (fo=18244, routed)       1.504    98.483    core/clk
+    SLICE_X32Y104        FDRE                                         r  core/outbyte_reg[6]/C
+                         clock pessimism              0.560    99.043    <hidden>
+                         clock uncertainty           -0.106    98.937    <hidden>
+    SLICE_X32Y104        FDRE (Setup_fdre_C_D)        0.032    98.969    core/outbyte_reg[6]
+  -------------------------------------------------------------------
+                         required time                         98.969    <hidden>
+                         arrival time                          -6.195    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 92.774    <hidden>
+
+
+
+

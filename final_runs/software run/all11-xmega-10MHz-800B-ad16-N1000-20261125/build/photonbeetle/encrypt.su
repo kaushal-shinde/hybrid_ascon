@@ -1,0 +1,7 @@
+encrypt.c:90:13:XOR	5	static
+encrypt.c:167:13:HASH	28	static
+encrypt.c:217:13:TAG	7	static
+encrypt.c:121:13:ShuffleXOR	23	static
+encrypt.c:191:13:ENCorDEC	30	static
+encrypt.c:235:5:crypto_aead_encrypt	69	dynamic,bounded
+encrypt.c:290:5:crypto_aead_decrypt	95	dynamic,bounded

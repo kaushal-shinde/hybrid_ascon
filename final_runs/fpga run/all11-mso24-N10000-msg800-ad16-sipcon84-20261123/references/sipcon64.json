@@ -1,0 +1,27 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sipcon64",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-DKEYBYTES=16",
+    "-DNPUBBYTES=16",
+    "-DABYTES=16",
+    "-DENCRYPT_FN=sipcon64_aead_encrypt",
+    "-DDECRYPT_FN=sipcon64_aead_decrypt",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sipcon64/sipcon64.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sipcon64.so"
+  ],
+  "library_sha256": "a8f117b06fee6a74bad57c768c20758d4f720dde56351d9fb6c4dd6da54d9d9d",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sipcon64/sipcon64.c": "ef327f45a51fedf572a918d7ef61faec5f20f84e177d52fa796183acc4c5fdce",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/sipcon64/sipcon64.h": "7a5d38ba2a93962d0e9a9f11c414abf210b320215064639f88c9e958dec90a6d"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "algorithm": "sipcon64",
+  "algorithm_id": 2,
+  "target_hz": 10000000,
+  "capture_phase": "full-operation-batch",
+  "initialization_definition": "State load, p8 and initial key injection",
+  "post_init_hold_cycles": 0,
+  "sources": {
+    "hardware/rtl/sipcon64_aead.v": "ca42c4db64f434fb6bc4120aefe9fe605ae7612d4c08a1e9f178e507399c3efc",
+    "chipwhisperer/fpga-experiment/batch/build/sipcon64/dataset_top.v": "1c48c5d302b9be8aa778291c4059da25a5f0ea53f4607f11d60b7ebbcb0c2d0d",
+    "chipwhisperer/fpga-experiment/batch/build/sipcon64/cipher.v": "d57d6b107f308593635126301e32b2e3c75732adeac7b954dcfc25bbd25a5408",
+    "dataset-generation/host/patches.py": "779b22c26492060386a4f8ea028b3bc099a357edb6d2ac1a050689ffc92b76a8",
+    "dataset-generation/host/prepare_fpga.py": "4a27e47ff9e2655cde64554c7b915856adf45538a5f441b0232e3a82bda36faa",
+    "dataset-generation/host/initialization.py": "92776ad977ded765cee1e79afdc8dad3b13566f89be3e09c28c5d0a20db811e8",
+    "dataset-generation/fpga/constraints/nexys-a7-100t.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+    "chipwhisperer/fpga-experiment/batch/build/sipcon64/rtl/lwc_adapter.v": "57fd10df113f2bc364c0bbafc1f924559209c127a14bac73ec34b6c9b99317d4",
+    "chipwhisperer/fpga-experiment/batch/build/sipcon64/rtl/block_adapter.v": "150497a49a1522a8479d5cadadcde1b206d681f17de803217459f38b4252b906",
+    "chipwhisperer/fpga-experiment/batch/build/sipcon64/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1",
+    "chipwhisperer/fpga-experiment/batch/build/sipcon64/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+    "chipwhisperer/fpga-experiment/batch/build/sipcon64/rtl/control.v": "2d1a85d98be8d389cf1edd7a2f8e7a802a3de1542af76ee15b0722424e6333e5",
+    "chipwhisperer/fpga-experiment/prepare.py": "dc3cf53ba9cd0f3cd2197477eb088e2a9110474a8f648966e15ebd45e2359fdd",
+    "chipwhisperer/fpga-experiment/prepare_batch.py": "7431c5fe27eca67771290de52239a8a9e70b8c728a9f3dbf710784bc22b76937"
+  },
+  "protocol": "BB-v3-800",
+  "message_bytes": 800,
+  "ad_bytes": 16,
+  "sipcon64_rounds": {
+    "outer": 8,
+    "inner": 4
+  },
+  "result_buffer_bytes": 1024,
+  "input_tag_word": 240,
+  "output_tag_word": 200,
+  "campaign_sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/cipher.v": "bc7472d42a7ef06317d3702e1f208f013173d57d40e6273f8b19121a70fda186",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/constraints.xdc": "1765ac5e0a5073da4308826bf3a5c3c087eb749e9fe25513031194d0449eb7dc",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/dataset_top.v": "e4bdd6685d6249d1036e0ace9fb3255e70f85c23a5b38295495b8b8e3c32331a",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/rtl/block_adapter.v": "62b7732c343bbeb6594d83e8e8f84ea7be573ffbe446cdb2a061548a14851294",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/rtl/control.v": "014847e3b079bfd6a0a5509624bf744e5ea69f7a9d513e3874eb1b99d1ce3328",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/rtl/initialization_window.v": "e984e8c35f695fbc4bacc4fb723a380fb27c94624169becf0b58fb939715e523",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/rtl/lwc_adapter.v": "030bd8ba548e5f6e5a6679949f2120646c52e6f484516aea940edd2f4d8243ee",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/build/sipcon64/rtl/uart.v": "508a45bf8e2d10b76952d50194697ef02bb35d7a40beef0b7c1f1b2a0e55c4c1"
+  },
+  "archived_sources_are_provenance_only": true
+}

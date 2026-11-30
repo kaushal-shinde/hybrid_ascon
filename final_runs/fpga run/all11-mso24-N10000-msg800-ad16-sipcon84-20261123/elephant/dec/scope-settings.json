@@ -1,0 +1,42 @@
+{
+  "identity": "TEKTRONIX,MSO24,SGVJ012690,CF:91.1CT FV:2.14.3.2448",
+  "samples": 1037000,
+  "sample_rate_hz": 125000000.0,
+  "trigger_source": "CH3",
+  "CH1": {
+    "coupling": "DC",
+    "scale": "200.0000E-3",
+    "offset": "1.8000",
+    "position": "0.0E+0",
+    "external_attenuation": "1.0",
+    "bandwidth": "20.0000E+6",
+    "termination": "1.0000E+6"
+  },
+  "CH2": {
+    "coupling": "DC",
+    "scale": "500.0000E-3",
+    "offset": "5.0000",
+    "position": "0.0E+0",
+    "external_attenuation": "10.0",
+    "bandwidth": "20.0000E+6",
+    "termination": "1.0000E+6"
+  },
+  "CH3": {
+    "coupling": "DC",
+    "scale": "2.0000",
+    "offset": "0.0E+0",
+    "position": "0.0E+0",
+    "external_attenuation": "10.0",
+    "bandwidth": "100.0000E+6",
+    "termination": "1.0000E+6"
+  },
+  "CH4": {
+    "coupling": "DC",
+    "scale": "2.0000",
+    "offset": "0.0E+0",
+    "position": "0.0E+0",
+    "external_attenuation": "10.0",
+    "bandwidth": "100.0000E+6",
+    "termination": "1.0000E+6"
+  }
+}

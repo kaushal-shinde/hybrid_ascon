@@ -1,0 +1,10 @@
+{
+  "algorithm": "tinyjambu",
+  "state": "ready",
+  "started_utc": "2026-11-23T18:23:45.566592+00:00",
+  "pid": 744142,
+  "source_sha256": "42bb6bfad4351814a8dc6361c5a0f9674a00e4654d92a9e9e293f6497c78c00a",
+  "bitstream_sha256": "ae1c4f6d6126918e788699528e4902fd859ce9ab8901c8dc0e5b0ed8c8fd670d",
+  "build_seconds": 429.2694477890036,
+  "completed_utc": "2026-11-23T18:30:54.837138+00:00"
+}

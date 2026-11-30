@@ -1,0 +1,12 @@
+encrypt.c:76:13:rho_whi_aut	47	static
+encrypt.c:109:13:rho_whi_enc	87	static
+encrypt.c:149:13:rho_whi_dec	151	static
+encrypt.c:208:6:Initialize	53	static
+encrypt.c:236:6:ProcessAssocData	9	static
+encrypt.c:267:6:ProcessPlainText	11	static
+encrypt.c:295:6:Finalize	13	static
+encrypt.c:312:6:GenerateTag	9	static
+encrypt.c:329:5:VerifyTag	9	static
+encrypt.c:353:6:ProcessCipherText	11	static
+encrypt.c:387:5:crypto_aead_encrypt	83	static
+encrypt.c:410:5:crypto_aead_decrypt	85	static

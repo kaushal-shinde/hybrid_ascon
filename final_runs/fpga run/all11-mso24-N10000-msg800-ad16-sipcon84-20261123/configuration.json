@@ -1,0 +1,61 @@
+{
+  "operations_per_direction": 10000,
+  "algorithms": [
+    "ascon",
+    "sipcon64",
+    "tinyjambu",
+    "xoodyak",
+    "giftcofb",
+    "grain",
+    "sparkle",
+    "elephant",
+    "isap",
+    "photonbeetle",
+    "romulus"
+  ],
+  "directions": [
+    "enc",
+    "dec"
+  ],
+  "message_bytes": 800,
+  "ad_bytes": 16,
+  "nominal_clock_hz": 10000000,
+  "requested_scope_sample_rate_hz": 125000000,
+  "max_batch_operations": 100,
+  "voltage_selection": "single CH2 sample at midpoint of each trigger-high window; no averaging across operations",
+  "scope_channels": {
+    "CH1": "CW501 output",
+    "CH2": "board-side input supply",
+    "CH3": "adapter busy trigger",
+    "CH4": "forwarded clock"
+  },
+  "electrical_assumptions": {
+    "CW501_powered_user_confirmed": true,
+    "CW501_DC_configuration_user_confirmed": true,
+    "gain": 10,
+    "output_offset_V": 0,
+    "shunt_ohms": 0.1,
+    "calibrated": false
+  },
+  "sipcon64_rounds": {
+    "outer": 8,
+    "inner": 4
+  },
+  "input_policy": "fixed inputs repeated for performance only; not nonce-use advice",
+  "correctness_policy": "C verification before capture and final result of every counted batch; hardware errors/completion count cover each operation; intermediate ciphertexts not individually read",
+  "raw_waveforms": "Only diagnostic/failure frames retained; one voltage sample and one metrics row per operation; calculation-inputs.csv retains moments for future gain/offset correction",
+  "scope_transport": "TCPIP0::192.168.0.100::4000::SOCKET",
+  "protocol": "BB-v3-800",
+  "request_bytes": 1024,
+  "result_bytes": 1024,
+  "input_tag_word": 240,
+  "output_tag_word": 200,
+  "maximum_frame_samples": 2500000,
+  "scope_acquisition_deadline_s": 60,
+  "scope_arming_deadline_s": 15,
+  "record_size_change_note": "After 42204 accepted rows, a scope acquisition-completion timeout occurred with a 7887000-point record. FPGA completed all 76 operations with zero errors. Reduced frame cap to 2500000 and extended wait deadline; sampling rate, workload and row schema unchanged.",
+  "minimum_CH1_scale_V_per_div": 0.2,
+  "CH3_CH4_scale_V_per_div": 2,
+  "range_change_note": "After 109084 accepted rows, scope reported clipping. Saved frame showed no ADC rails; later live flags were clear, so original flag channel/cause is unconfirmed. Rejected frame remains excluded. Increased CH1 minimum scale from 0.1 to 0.2 V/div and digital CH3/CH4 from 1 to 2 V/div. CH2 voltage scaling unchanged.",
+  "CH2_scale_V_per_div": 0.5
+}

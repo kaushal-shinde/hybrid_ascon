@@ -1,0 +1,29 @@
+{
+  "algorithm": "isap",
+  "state": "passed",
+  "source_sha256": "867b65aa57774977a9d39b0a307c0635867e381e07c6377b9a7e2484c9fac7fa",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 4435,
+      "result_words": 207
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 4435,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 4435,
+      "result_words": 202
+    }
+  ]
+}

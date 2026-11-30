@@ -1,0 +1,31 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/crypto_aead.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/isap.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/Ascon-reference.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap.so"
+  ],
+  "library_sha256": "71d9f9c90e6f711b41768af7fe411a91f1c3307ca0bafd74956087a57f6d40b1",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/Ascon-reference.c": "b6ee6e774f6977c231baafcdad18af6396041942ddfe715e965a24f3a0b7c042",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/isap.h": "aec3ea05a4c7a15ca8db50c816e8ea7ecd0fab5e58dc913ee4607abf21524b83",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/brg_endian.h": "5fbc8e476a28827e0fb764db47b4e94947fd9138cd9f26fce114cbc1ee507aa9",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/isap.c": "8c12e89f24309198c73f9cd8d0bcb89460d269790eff3d13fa0b5402ec98475a",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/Ascon-reference.h": "cc00a9a0f93bb70786639b9a157e071968b10e13b15b096ddbe3795f1f6b6b0e",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/api.h": "555deb1712c4ab68d4fc34bcd0f6af2efec4727b1b26ef114658951b0403e2d2",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/isap/crypto_aead.c": "01dbb6c0444a2d9b3f270f82bddf0425376b599020ba1b1656392b59467fb660"
+  }
+}

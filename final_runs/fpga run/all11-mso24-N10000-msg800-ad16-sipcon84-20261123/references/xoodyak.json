@@ -1,0 +1,35 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/encrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Xoodyak.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Xoodoo-reference.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak.so"
+  ],
+  "library_sha256": "cb22b26cb6e6db9c93c54f9a3de698a8a5a3127e35133fe3bff84444f6eccb3c",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Xoodyak.h": "29d92310bbe3c1356b3b5cde83be5d35d92c664a3e59289a96c79af365c86730",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Xoodyak.c": "2016fb676ffe1ca1cae3663ffb10da08a1c25c48681e4842923d77a8af2231c8",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/brg_endian.h": "3f819e75718565e36fbb1f6ed31e800b4bd274c81adc81f6da2a5bf51c29cf66",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Xoodoo.h": "d3162e8ed4221a2e6f5843b684376a94f1d8f229a29f39c7c56c702bb30f6a59",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Xoodoo-reference.c": "254c2e72f54031c17038ead70f5c34dd155a1b0736f7a2554bd1495aea62f087",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/api.h": "5c1eadd54c3846b3b899119e682395536599213244da301a8714f5b23054cb52",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Cyclist.inc": "c871e4dbf5375eda209d8a9c055117ed3867f29dfb224c833477c05eaf147f03",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/encrypt.c": "20dae99322733fd4b7d2df0233bac9ba5269bfd5d1ea5dad9f1f25c7092d5e6d",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Cyclist.h": "0a53732eae4a4e0c412d253df3c154a03844995aa570895d697dbf76528130f0",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/align.h": "9193fd4d95b2a1ac414a6c58c17f55bfbf08cbbf98fb4b5323c4a78ed4fc8d8b",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/xoodyak/Xoodoo-SnP.h": "9de46c0769e0855140250cd6809bbed845990798f52af72ff56a98307eb445a5"
+  }
+}

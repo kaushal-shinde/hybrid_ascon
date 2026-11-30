@@ -1,0 +1,10 @@
+{
+  "algorithm": "xoodyak",
+  "state": "ready",
+  "started_utc": "2026-11-23T18:30:54.837484+00:00",
+  "pid": 744142,
+  "source_sha256": "e9be4d53150a7cb09a8c04b5e2fa4bbe8e9dd6f4f82cea1e1a777cd3fc403595",
+  "bitstream_sha256": "7372c71e9b17bbb3193a39dcabeef4be704d021478824e2da850d67e5fe07c33",
+  "build_seconds": 696.4303046999848,
+  "completed_utc": "2026-11-23T18:42:31.269052+00:00"
+}

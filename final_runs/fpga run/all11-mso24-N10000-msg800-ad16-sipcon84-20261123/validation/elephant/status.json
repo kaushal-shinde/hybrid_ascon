@@ -1,0 +1,29 @@
+{
+  "algorithm": "elephant",
+  "state": "passed",
+  "source_sha256": "fe68deccf8eca7115c85cc93ba64d45293b90e88bde533e193b7210402029e86",
+  "pid": 744114,
+  "cases": [
+    {
+      "mode": "enc",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 7438,
+      "result_words": 205
+    },
+    {
+      "mode": "dec",
+      "bad_tag": false,
+      "error": 0,
+      "cycles": 7438,
+      "result_words": 202
+    },
+    {
+      "mode": "dec",
+      "bad_tag": true,
+      "error": 4,
+      "cycles": 7438,
+      "result_words": 202
+    }
+  ]
+}

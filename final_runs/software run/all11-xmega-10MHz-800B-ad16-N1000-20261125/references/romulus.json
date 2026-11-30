@@ -1,0 +1,33 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/encrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/decrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/romulus_n_reference.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/skinny_reference.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus.so"
+  ],
+  "library_sha256": "c73c51b2adc6dcf262950571e7bf67ed12d7d187cf40f4fe61e7852252d60dcc",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/skinny_reference.c": "820be542ffe280eb033e787c383c2d4f8e7910ce7118b76281dbcb346c84db1b",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/decrypt.c": "9267cfd4499be14e3e857727765909f66808ac6b9448ed86543383e7590e881b",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/romulus_n.h": "7dfc5d72c3c1aafe8d54fd553df008cc672dba24e804189fbc6cbfb779ba1c1a",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/api.h": "245f85f7dd8b06d3782d97751944bea526d66311a3b1334be0037127a9ae9add",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/variant.h": "130ec2252f0e48550497aea474cbf4730123d21c2d6be9ea463dbaccaee4c4d2",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/encrypt.c": "ca521b0cdc06efac0875f15e52aaa4b02c76dc9a8c9dfb5cf910f21ddf29917d",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/romulus_n_reference.c": "2c3230a87dc3ce7a414d77c58186c65c5077abe5de5273940e1514faa09648fe",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/romulus/skinny.h": "35f964aa1b5cd96b0413e1333cb60330594187e19febcfb29dd8ec0ec6a1c85f"
+  }
+}

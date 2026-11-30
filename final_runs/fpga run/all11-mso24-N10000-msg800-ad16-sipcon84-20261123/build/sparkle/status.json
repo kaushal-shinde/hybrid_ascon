@@ -1,0 +1,10 @@
+{
+  "algorithm": "sparkle",
+  "state": "ready",
+  "started_utc": "2026-11-23T19:01:58.516624+00:00",
+  "pid": 744142,
+  "source_sha256": "2c24b32bb2b01c64779e707044ec700a98adb229e19da19554a2f8f398665635",
+  "bitstream_sha256": "cb5f1356300071dd2e8739bba03e50d85c483fd93a975f6d676e55f6f327264b",
+  "build_seconds": 450.56642346299486,
+  "completed_utc": "2026-11-23T19:09:29.084787+00:00"
+}

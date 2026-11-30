@@ -1,0 +1,28 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/encrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/spongent.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant.so"
+  ],
+  "library_sha256": "afa45844df9144cb810eeae5050af83024328871ac328776f6c0178698de8efc",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/implementors": "6ea164b69ec7ce4c19cb9a44de2718d4d4857df090fb029d7cf0f29dfe815a03",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/api.h": "e3335c97a2604ede7f6988051d8d1291ba11abf1817a59255b681b26c24cb67e",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/encrypt.c": "6698709432d4fe6ae812ce110113e57d3102c91ba11113136f89778ffeb61017",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/elephant_160.h": "5a74c2675dd6c834e12d7ef69ebd02c58753e894436ef926434573c015cf199c",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/elephant/spongent.c": "b4fffb9b2635652e2829b83f18dc8ee82ed6a2acdbd4f512713e09af87e971d2"
+  }
+}

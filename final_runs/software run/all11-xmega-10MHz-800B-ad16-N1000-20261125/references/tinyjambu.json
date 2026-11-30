@@ -1,0 +1,24 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/tinyjambu",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/tinyjambu/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/tinyjambu/encrypt.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/tinyjambu.so"
+  ],
+  "library_sha256": "fa11e31896dc6c1eed7dcc13837121604cb9a001767a9656c5df4ce73d754994",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/tinyjambu/api.h": "e3335c97a2604ede7f6988051d8d1291ba11abf1817a59255b681b26c24cb67e",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/tinyjambu/encrypt.c": "12e413af5fd19b272650433a68d10dcf8a4f0d98f6d134c7b13973215727aab7"
+  }
+}

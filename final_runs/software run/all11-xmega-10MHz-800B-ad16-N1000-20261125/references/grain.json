@@ -1,0 +1,25 @@
+{
+  "command": [
+    "gcc",
+    "-shared",
+    "-fPIC",
+    "-O2",
+    "-std=gnu11",
+    "-Wno-implicit-function-declaration",
+    "-Wno-unused-result",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/grain",
+    "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+    "-include",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/grain/api.h",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/grain/grain128aead-v2.c",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/wrapper.c",
+    "-o",
+    "/home/nesec/Desktop/projects/ascon hybrid/final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/grain.so"
+  ],
+  "library_sha256": "d94aca67fe9187abb43adc92e1b53bff1d9bfaddda9c2e4ba818f753aff5a458",
+  "sources": {
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/grain/grain128aead-v2.h": "78b7c884cbdac56bf73b8fa268f30c4c36e33899262890ff2b6a9f30923dbaa9",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/grain/api.h": "7e116f2b9155d6038ddf71ee18f5f860d6af00e4a5381c69b80c592234912501",
+    "final_runs/runs/all11-mso24-N10000-msg800-ad16-sipcon84-20261123/references/grain/grain128aead-v2.c": "3b1b6903499972a21ff6a4884bd9f70cb4717290347d57aaba3a84dcbd63eb1e"
+  }
+}

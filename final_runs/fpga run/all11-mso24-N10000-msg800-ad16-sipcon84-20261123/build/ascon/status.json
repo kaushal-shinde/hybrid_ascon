@@ -1,0 +1,10 @@
+{
+  "algorithm": "ascon",
+  "state": "ready",
+  "started_utc": "2026-11-23T18:05:40.603455+00:00",
+  "pid": 744142,
+  "source_sha256": "1d675be43c924df87e47d1cf006e70bd827c736313098e479de922b1b2ebbfd9",
+  "bitstream_sha256": "c5e9bc7462682cf23845be8d30d4359264793d02dd48822a9e0d4cffd16f6dca",
+  "build_seconds": 558.2813921039924,
+  "completed_utc": "2026-11-23T18:14:58.886524+00:00"
+}

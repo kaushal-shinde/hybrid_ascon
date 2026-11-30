@@ -1,0 +1,10 @@
+{
+  "algorithm": "romulus",
+  "state": "ready",
+  "started_utc": "2026-11-23T19:39:40.072354+00:00",
+  "pid": 744142,
+  "source_sha256": "1e2e9f239a6a31b116f659d0a31c8ca89bf2b40765ef044b5db8471ec4abf30b",
+  "bitstream_sha256": "b679cb6840208cbf0a9a9ca9e286e2bafe7d8516708e77d32cd1f799eed9cc46",
+  "build_seconds": 411.75199538399465,
+  "completed_utc": "2026-11-23T19:46:31.825947+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "state": "complete_with_time_limits",
+  "pid": 1648185,
+  "target_total": 22000,
+  "accepted_toward_target": 20660,
+  "accepted_total": 31994,
+  "started_utc": "2026-11-26T06:09:44.865442+00:00",
+  "phase_limit_seconds": 18000,
+  "operations_per_direction": 1000,
+  "updated_utc": "2026-11-27T12:31:51.469733+00:00",
+  "algorithm": "romulus",
+  "mode": "dec",
+  "mode_accepted": 1000,
+  "phase_elapsed_seconds": 4549.670595601143,
+  "time_limited_phases": [
+    {
+      "algorithm": "elephant",
+      "mode": "enc",
+      "accepted_operations": 330
+    },
+    {
+      "algorithm": "elephant",
+      "mode": "dec",
+      "accepted_operations": 330
+    }
+  ],
+  "completed_utc": "2026-11-27T12:31:51.469712+00:00"
+}

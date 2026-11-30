@@ -1,0 +1,21 @@
+[
+  "/tmp/xmega-toolchain/root/usr/bin/avr-gcc",
+  "-mmcu=atxmega128d4",
+  "-DF_CPU=10000000UL",
+  "-Os",
+  "-fstack-usage",
+  "-Wl,-Map=firmware.map",
+  "/home/nesec/Desktop/projects/ascon hybrid/final_runs/software run/all11-xmega-10MHz-800B-ad16-N1000-20261125/firmware-main.c",
+  "-std=gnu11",
+  "-Wno-implicit-function-declaration",
+  "-Wno-unused-result",
+  "-I/home/nesec/Desktop/projects/ascon hybrid/final_runs/software run/all11-xmega-10MHz-800B-ad16-N1000-20261125/references/elephant",
+  "-I/home/nesec/Desktop/projects/ascon hybrid/messy_version/algorithms/lwc-finalists",
+  "-include",
+  "/home/nesec/Desktop/projects/ascon hybrid/final_runs/software run/all11-xmega-10MHz-800B-ad16-N1000-20261125/references/elephant/api.h",
+  "/home/nesec/Desktop/projects/ascon hybrid/final_runs/software run/all11-xmega-10MHz-800B-ad16-N1000-20261125/references/elephant/encrypt.c",
+  "/home/nesec/Desktop/projects/ascon hybrid/final_runs/software run/all11-xmega-10MHz-800B-ad16-N1000-20261125/references/elephant/spongent.c",
+  "/home/nesec/Desktop/projects/ascon hybrid/final_runs/software run/all11-xmega-10MHz-800B-ad16-N1000-20261125/references/wrapper.c",
+  "-o",
+  "firmware.elf"
+]

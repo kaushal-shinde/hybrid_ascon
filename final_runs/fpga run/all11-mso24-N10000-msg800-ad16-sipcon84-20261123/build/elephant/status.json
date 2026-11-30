@@ -1,0 +1,10 @@
+{
+  "algorithm": "elephant",
+  "state": "ready",
+  "started_utc": "2026-11-23T19:09:29.085185+00:00",
+  "pid": 744142,
+  "source_sha256": "fe68deccf8eca7115c85cc93ba64d45293b90e88bde533e193b7210402029e86",
+  "bitstream_sha256": "382b13916bc28960fd1441e915ae76277187a9e2bf1287ac6f1287a7c83feeee",
+  "build_seconds": 602.9512579000148,
+  "completed_utc": "2026-11-23T19:19:32.037681+00:00"
+}
